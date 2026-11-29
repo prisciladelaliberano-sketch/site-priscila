@@ -1,0 +1,2118 @@
+<title>December English Challenge</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: editorial app shell — top bar + reading column (max 1080px), bottom tab bar on phones.
+   Advent-style calendar grid of 21 "tickets"; activities set in a calm white reading surface. */
+:root{
+  --wine:#6F263D; --wine-deep:#561b2f; --wine-soft:#f1e3e6; --wine-ink:#ffffff;
+  --cream:#F6F1E8; --cream-2:#efe7da; --paper:#FFFDF9;
+  --brown:#352A26; --muted:#76665f; --line:rgba(53,42,38,.13); --line-strong:rgba(53,42,38,.24);
+  --ok:#2e6a4c; --ok-soft:#e3efe7; --bad:#a3362f; --bad-soft:#f7e4e1; --gold:#a67c3d; --gold-soft:#f3e8d4;
+  --shadow:0 1px 2px rgba(53,42,38,.06),0 8px 24px -12px rgba(53,42,38,.18);
+  --bg:var(--cream); --fg:var(--brown); --surface:var(--paper); --surface-2:var(--cream-2); --accent:var(--wine); --accent-text:var(--wine);
+  --f-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r:10px; --r-sm:7px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1b1513; --fg:#f2eae0; --surface:#251d1a; --surface-2:#2e2420; --muted:#b3a399; --line:rgba(242,234,224,.12); --line-strong:rgba(242,234,224,.24);
+  --accent:#8e3352; --accent-text:#e6a3b6; --wine-soft:#3a2229; --wine-ink:#fff;
+  --ok:#7cc59d; --ok-soft:#1f3329; --bad:#f09a90; --bad-soft:#3d2320; --gold:#d8b072; --gold-soft:#382c1b;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px -14px rgba(0,0,0,.6); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1b1513; --fg:#f2eae0; --surface:#251d1a; --surface-2:#2e2420; --muted:#b3a399; --line:rgba(242,234,224,.12); --line-strong:rgba(242,234,224,.24);
+  --accent:#8e3352; --accent-text:#e6a3b6; --wine-soft:#3a2229; --wine-ink:#fff;
+  --ok:#7cc59d; --ok-soft:#1f3329; --bad:#f09a90; --bad-soft:#3d2320; --gold:#d8b072; --gold-soft:#382c1b;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px -14px rgba(0,0,0,.6); color-scheme:dark}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--accent-text)}
+:focus-visible{outline:2px solid var(--accent-text);outline-offset:2px;border-radius:4px}
+h1,h2,h3{font-family:var(--f-display);font-weight:500;letter-spacing:-.01em;text-wrap:balance;margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.muted{color:var(--muted)}
+.num{font-variant-numeric:tabular-nums}
+
+/* Top bar */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);min-width:0}
+.brand-mark{width:30px;height:30px;flex:none;color:var(--accent-text)}
+.brand-name{font-family:var(--f-display);font-size:1.05rem;line-height:1.05;white-space:nowrap}
+.brand-name small{display:block;font-family:var(--f-body);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.nav{display:flex;gap:2px;margin-left:auto}
+.nav a{display:flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;text-decoration:none;color:var(--muted);font-size:.9rem;font-weight:500;white-space:nowrap}
+.nav a svg{width:17px;height:17px}
+.nav a:hover{color:var(--fg);background:var(--surface-2)}
+.nav a[aria-current="page"]{color:var(--fg);background:var(--surface)}
+.tabbar{display:none}
+@media (max-width:1180px){.nav a svg{display:none}.nav a{padding:7px 9px}}
+@media (max-width:1024px){
+  .nav{display:none}
+  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--surface);border-top:1px solid var(--line);
+    padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;font-size:.68rem;font-weight:600;color:var(--muted);text-decoration:none;border-radius:8px}
+  .tabbar a svg{width:22px;height:22px}
+  .tabbar a[aria-current="page"]{color:var(--accent-text)}
+  main{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+}
+.top-actions{display:flex;gap:6px;align-items:center}
+@media (min-width:1025px){.top-actions{margin-left:6px}}
+@media (max-width:1024px){.top-actions{margin-left:auto}}
+.icon-btn{width:38px;height:38px;display:grid;place-items:center;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+.icon-btn svg{width:18px;height:18px}
+
+main{padding-block:28px 64px}
+.view{display:flex;flex-direction:column;gap:28px;animation:rise .35s ease both}
+@keyframes rise{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:.95rem;text-decoration:none;transition:transform .12s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn svg{width:18px;height:18px}
+.btn-primary{background:var(--accent);color:var(--wine-ink)}
+.btn-primary:hover{background:var(--wine-deep)}
+.btn-ghost{background:transparent;border-color:var(--line-strong);color:var(--fg)}
+.btn-ghost:hover{background:var(--surface-2)}
+.btn-soft{background:var(--wine-soft);color:var(--accent-text)}
+.btn-sm{min-height:36px;padding:6px 13px;font-size:.86rem}
+.btn[disabled],.btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;transform:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+/* Cards & surfaces */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.pad{padding:22px}
+@media (max-width:560px){.pad{padding:18px}}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.section-head h2{font-size:1.5rem}
+
+/* Dashboard hero */
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:22px;align-items:stretch}
+@media (max-width:860px){.hero{grid-template-columns:1fr}}
+.welcome{position:relative;overflow:hidden;padding:30px;background:var(--accent);color:#fff;border-radius:var(--r);display:flex;flex-direction:column;gap:18px}
+.welcome::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.18) 1px,transparent 1.4px);background-size:22px 22px;mask-image:linear-gradient(110deg,transparent 45%,#000);-webkit-mask-image:linear-gradient(110deg,transparent 45%,#000);pointer-events:none}
+.welcome .eyebrow{color:rgba(255,255,255,.7)}
+.welcome h1{font-size:clamp(1.9rem,4.4vw,2.8rem);font-weight:400}
+.welcome h1 em{font-style:italic}
+.welcome p{max-width:46ch;color:rgba(255,255,255,.86)}
+.welcome .btn-primary{background:#fff;color:var(--wine)}
+.welcome .btn-primary:hover{background:var(--cream)}
+.welcome .btn-ghost{color:#fff;border-color:rgba(255,255,255,.4)}
+.welcome .btn-ghost:hover{background:rgba(255,255,255,.1)}
+.welcome > *{position:relative;z-index:1}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{padding:16px;display:flex;flex-direction:column;gap:4px}
+.stat b{font-family:var(--f-display);font-weight:500;font-size:2rem;line-height:1}
+.stat span{font-size:.82rem;color:var(--muted)}
+.ring-card{grid-column:1/-1;display:flex;align-items:center;gap:18px;padding:18px}
+.ring{width:84px;height:84px;flex:none}
+.ring circle{fill:none;stroke-width:8}
+.ring .track{stroke:var(--surface-2)}
+.ring .bar{stroke:var(--accent-text);stroke-linecap:round;transition:stroke-dashoffset .8s ease}
+.ring text{font-family:var(--f-display);font-size:20px;fill:var(--fg)}
+.progress{height:8px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.progress > i{display:block;height:100%;background:var(--accent-text);border-radius:99px;transition:width .6s ease}
+
+/* Next mission */
+.next{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center}
+@media (max-width:640px){.next{grid-template-columns:auto 1fr}.next .btn{grid-column:1/-1}}
+.daynum{font-family:var(--f-display);font-size:3.2rem;line-height:.9;color:var(--accent-text);font-weight:400}
+.daynum small{display:block;font-family:var(--f-body);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+
+/* Calendar */
+.cal{display:flex;flex-direction:column;gap:18px}
+.cal-week{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:start}
+@media (max-width:720px){.cal-week{grid-template-columns:1fr;gap:8px}}
+.cal-week h3{font-size:1rem;font-family:var(--f-body);font-weight:600}
+.cal-week p{font-size:.8rem}
+.tiles{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.tile{position:relative;aspect-ratio:1/1.08;max-width:100%;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;justify-content:space-between;padding:8px;text-decoration:none;color:var(--fg);transition:transform .15s ease,border-color .15s ease;min-width:0}
+.tile:hover{transform:translateY(-2px);border-color:var(--line-strong)}
+.tile .n{font-family:var(--f-display);font-size:clamp(1.15rem,2.6vw,1.6rem);line-height:1}
+.tile .t{font-size:.68rem;line-height:1.2;color:var(--muted);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.tile .st{position:absolute;top:7px;right:7px;width:16px;height:16px}
+.tile.done{background:var(--accent);border-color:var(--accent);color:#fff}
+.tile.done .t{color:rgba(255,255,255,.78)}
+.tile.progress-st{border-color:var(--accent-text);box-shadow:inset 0 0 0 1px var(--accent-text)}
+.tile.locked{background:var(--surface-2);color:var(--muted);border-style:dashed;cursor:not-allowed}
+.tile.locked:hover{transform:none}
+@media (max-width:560px){.tile .t{display:none}.tile{aspect-ratio:1/1;padding:6px}.tile .st{width:13px;height:13px;top:5px;right:5px}.tiles{gap:6px}}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:3px;border:1px solid var(--line-strong);display:inline-block}
+.legend .l-done{background:var(--accent);border-color:var(--accent)}
+.legend .l-prog{box-shadow:inset 0 0 0 2px var(--accent-text);border-color:var(--accent-text)}
+.legend .l-lock{background:var(--surface-2);border-style:dashed}
+
+/* Challenge list */
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.mission{display:flex;gap:14px;padding:16px;text-decoration:none;color:var(--fg);align-items:flex-start}
+.mission .n{font-family:var(--f-display);font-size:1.7rem;line-height:1;color:var(--accent-text);width:40px;flex:none}
+.mission h3{font-family:var(--f-body);font-size:1rem;font-weight:600}
+.mission p{font-size:.84rem;color:var(--muted)}
+.mission-body{min-width:0;display:flex;flex-direction:column;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--surface-2);color:var(--muted);width:max-content;max-width:100%}
+.chip svg{width:12px;height:12px}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}
+.chip.wine{background:var(--wine-soft);color:var(--accent-text)}
+.chip.gold{background:var(--gold-soft);color:var(--gold)}
+.mission.locked{opacity:.6;cursor:not-allowed}
+
+/* Day page */
+.day-head{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:end;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.day-head .big{font-family:var(--f-display);font-size:clamp(4rem,11vw,7rem);line-height:.8;color:var(--accent-text);font-weight:400}
+.day-head h1{font-size:clamp(1.8rem,4vw,2.7rem)}
+.day-head .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+@media (max-width:560px){.day-head{grid-template-columns:1fr;gap:8px}}
+.day-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start}
+@media (max-width:900px){.day-layout{grid-template-columns:1fr}.steps{display:none!important}}
+.steps{position:sticky;top:calc(80px + env(safe-area-inset-top,0px));display:flex;flex-direction:column;gap:2px;font-size:.88rem}
+.steps a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;color:var(--muted);text-decoration:none}
+.steps a:hover{background:var(--surface-2);color:var(--fg)}
+.steps .dot{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--line-strong);display:grid;place-items:center;font-size:.66rem;font-weight:700;flex:none}
+.steps a.is-done .dot{background:var(--ok);border-color:var(--ok);color:var(--surface)}
+.blocks{display:flex;flex-direction:column;gap:22px;min-width:0}
+.block{scroll-margin-top:90px}
+.block-label{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.block-label .k{font-family:var(--f-display);font-style:italic;color:var(--accent-text);font-size:1rem}
+.block-label h2{font-family:var(--f-body);font-weight:600;font-size:1.05rem;letter-spacing:0}
+.objective{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.objective p{font-size:1.06rem}
+.prose{display:flex;flex-direction:column;gap:12px;max-width:68ch}
+.prose ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.prose b{font-weight:600}
+.prose .en{font-weight:600;color:var(--accent-text)}
+.tip{padding:12px 14px;border-radius:8px;background:var(--gold-soft);color:var(--fg);font-size:.94rem;border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
+.tip b{color:var(--gold)}
+
+/* Vocabulary list */
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.word{padding:14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface);display:flex;flex-direction:column;gap:4px;min-width:0}
+.word-top{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.word .en{font-weight:700;font-size:1.02rem}
+.word .ipa{font-size:.82rem;color:var(--muted)}
+.word .pt{font-size:.9rem}
+.word .ex{font-size:.84rem;color:var(--muted);font-style:italic}
+.say{width:34px;height:34px;flex:none;border-radius:50%;border:1px solid var(--line-strong);background:transparent;display:grid;place-items:center;color:var(--accent-text)}
+.say svg{width:16px;height:16px}
+.say:hover{background:var(--wine-soft)}
+.say.speaking{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* Activities */
+.act{display:flex;flex-direction:column;gap:16px}
+.act-head{display:flex;justify-content:space-between;gap:12px;align-items:start;flex-wrap:wrap}
+.act-head h3{font-family:var(--f-body);font-weight:700;font-size:1.05rem;letter-spacing:0}
+.act-head p{font-size:.9rem;color:var(--muted);margin-top:2px}
+.items{display:flex;flex-direction:column;gap:14px;counter-reset:q}
+.item{display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:var(--r-sm);background:var(--bg);border:1px solid var(--line)}
+.item.is-ok{border-color:color-mix(in srgb,var(--ok) 55%,transparent);background:var(--ok-soft)}
+.item.is-bad{border-color:color-mix(in srgb,var(--bad) 55%,transparent);background:var(--bad-soft)}
+.q{font-weight:600;white-space:pre-line;display:flex;gap:10px}
+.q::before{counter-increment:q;content:counter(q);font-family:var(--f-display);font-weight:500;color:var(--accent-text);min-width:1.1em}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;padding:11px 14px;border-radius:8px;border:1px solid var(--line-strong);background:var(--surface);display:flex;gap:10px;align-items:center;min-height:44px}
+.opt:hover:not([disabled]){border-color:var(--accent-text)}
+.opt .mk{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line-strong);flex:none;display:grid;place-items:center}
+.opt[aria-pressed="true"]{border-color:var(--accent-text);box-shadow:inset 0 0 0 1px var(--accent-text)}
+.opt[aria-pressed="true"] .mk{border-color:var(--accent-text);background:radial-gradient(var(--accent-text) 45%,transparent 50%)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.right .mk{background:var(--ok);border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt[disabled]{cursor:default}
+.fb{font-size:.9rem;display:flex;gap:8px;align-items:flex-start}
+.fb svg{width:18px;height:18px;flex:none;margin-top:2px}
+.fb.ok{color:var(--ok)} .fb.bad{color:var(--bad)}
+.fb .key{color:var(--fg)}
+.sentence{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:1.02rem}
+.sentence input{width:9.5em;max-width:100%;padding:8px 10px;border-radius:7px;border:1px solid var(--line-strong);background:var(--surface);min-height:40px}
+.sentence input:focus{border-color:var(--accent-text);outline:none;box-shadow:0 0 0 3px var(--wine-soft)}
+.sentence input.ok{border-color:var(--ok)} .sentence input.bad{border-color:var(--bad)}
+.match-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px;align-items:center}
+.match-row select{width:100%;padding:9px 10px;border-radius:7px;border:1px solid var(--line-strong);background:var(--surface);min-height:42px}
+@media (max-width:480px){.match-row{grid-template-columns:1fr;gap:6px}}
+.bank,.built{display:flex;flex-wrap:wrap;gap:8px;min-height:48px;padding:8px;border-radius:8px}
+.built{border:1.5px dashed var(--line-strong);background:var(--surface)}
+.tok{padding:8px 12px;border-radius:7px;border:1px solid var(--line-strong);background:var(--surface);font-weight:500;min-height:40px}
+.built .tok{background:var(--wine-soft);border-color:transparent;color:var(--accent-text)}
+.tok[disabled]{cursor:default}
+.act-foot{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:4px}
+.score{font-weight:600;display:flex;gap:8px;align-items:center}
+.score b{font-family:var(--f-display);font-size:1.3rem;font-weight:500}
+.answer-key{padding:14px 16px;border-radius:8px;background:var(--surface-2);font-size:.92rem;display:flex;flex-direction:column;gap:6px}
+.answer-key h4{margin:0;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.answer-key ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:3px}
+
+/* Listening */
+.player{display:flex;flex-direction:column;gap:12px;padding:16px;border-radius:var(--r-sm);background:var(--surface-2)}
+.player audio{width:100%}
+.player-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.plays{font-size:.82rem;color:var(--muted)}
+.placeholder{font-size:.86rem;color:var(--muted);display:flex;gap:8px;align-items:flex-start}
+.placeholder svg{width:16px;height:16px;flex:none;margin-top:3px}
+.transcript{padding:14px 16px;border-radius:8px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;gap:6px;font-size:.95rem}
+.transcript .sp{font-weight:700;color:var(--accent-text);margin-right:6px}
+.seg{display:inline-flex;border:1px solid var(--line-strong);border-radius:99px;padding:3px}
+.seg button{border:0;background:transparent;padding:5px 12px;border-radius:99px;font-size:.82rem;font-weight:600;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--fg);box-shadow:var(--shadow)}
+
+/* Speaking */
+.phrase{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg)}
+.phrase .en{font-weight:600}
+.phrase .pt{font-size:.85rem;color:var(--muted)}
+.phrase.is-done{background:var(--ok-soft);border-color:color-mix(in srgb,var(--ok) 45%,transparent)}
+.check{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:600;padding:7px 11px;border-radius:99px;border:1px solid var(--line-strong);background:var(--surface);white-space:nowrap}
+.check svg{width:14px;height:14px}
+.check[aria-pressed="true"]{background:var(--ok);border-color:var(--ok);color:var(--surface)}
+@media (max-width:520px){.phrase{grid-template-columns:auto 1fr}.phrase .check{grid-column:1/-1;justify-self:start}}
+.dialogue{display:flex;flex-direction:column;gap:8px}
+.line{display:flex;gap:10px;align-items:flex-start;max-width:85%}
+.line.b{align-self:flex-end;flex-direction:row-reverse;text-align:right}
+.bubble{padding:10px 14px;border-radius:14px;background:var(--bg);border:1px solid var(--line);font-size:.96rem}
+.line.b .bubble{background:var(--wine-soft);border-color:transparent}
+.bubble small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.prompt-q{display:flex;flex-direction:column;gap:6px;padding:12px 14px;border-radius:8px;border:1px solid var(--line)}
+.honest{font-size:.82rem;color:var(--muted);border-left:2px solid var(--line-strong);padding-left:10px}
+
+/* Writing */
+textarea{width:100%;min-height:150px;resize:vertical;padding:14px;border-radius:8px;border:1px solid var(--line-strong);background:var(--surface);line-height:1.6}
+textarea:focus{border-color:var(--accent-text);outline:none;box-shadow:0 0 0 3px var(--wine-soft)}
+.wc{font-size:.82rem;color:var(--muted)}
+.wc.ok{color:var(--ok)}
+.checklist{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.checklist label{display:flex;gap:10px;align-items:flex-start;font-size:.94rem}
+.checklist input{width:18px;height:18px;margin-top:3px;accent-color:var(--accent)}
+.model{padding:14px 16px;border-radius:8px;background:var(--surface-2);font-style:italic}
+
+/* Flashcards */
+.deck{display:flex;flex-direction:column;gap:14px;align-items:center}
+.flash{width:100%;max-width:460px;aspect-ratio:1.45/1;perspective:1200px;border:0;background:transparent;padding:0}
+.flash-in{position:relative;width:100%;height:100%;transition:transform .55s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.flash.flipped .flash-in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:22px;text-align:center;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
+.face.back{transform:rotateY(180deg);background:var(--accent);color:#fff;border-color:var(--accent)}
+.face .w{font-family:var(--f-display);font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.1}
+.face .ipa{color:var(--muted)}
+.face.back .ex{font-style:italic;color:rgba(255,255,255,.85);font-size:.95rem}
+.face .hint{position:absolute;bottom:12px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.face.back .hint{color:rgba(255,255,255,.6)}
+.learned-flag{position:absolute;top:12px;left:12px}
+.deck-controls{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{padding:7px 13px;border-radius:99px;border:1px solid var(--line-strong);background:transparent;font-size:.85rem;font-weight:600;color:var(--muted)}
+.filter[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+
+/* Achievements */
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.badge{padding:18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.medal{width:56px;height:56px}
+.badge.off{opacity:.55}
+.badge.off .medal{filter:grayscale(1)}
+.badge h3{font-family:var(--f-body);font-size:1rem;font-weight:700}
+.badge p{font-size:.84rem;color:var(--muted)}
+.cert{position:relative;aspect-ratio:1.414/1;max-width:100%;border-radius:6px;background:#fbf7f0;color:#352A26;padding:clamp(16px,5%,48px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:clamp(4px,1.4vw,12px);border:1px solid rgba(53,42,38,.15);box-shadow:var(--shadow);overflow:hidden}
+.cert::before{content:"";position:absolute;inset:clamp(8px,2.2%,18px);border:1px solid #6F263D;border-radius:3px;pointer-events:none}
+.cert::after{content:"";position:absolute;inset:calc(clamp(8px,2.2%,18px) + 5px);border:.5px solid rgba(111,38,61,.4);pointer-events:none}
+.cert .k{font-size:clamp(.5rem,1.4vw,.75rem);letter-spacing:.22em;text-transform:uppercase;color:#6F263D;font-weight:600}
+.cert h3{font-family:var(--f-display);font-size:clamp(1rem,3.6vw,2rem);color:#352A26}
+.cert .who{font-family:var(--f-display);font-style:italic;font-size:clamp(1.3rem,5vw,2.8rem);color:#6F263D;border-bottom:1px solid rgba(53,42,38,.25);padding:0 .6em .1em}
+.cert p{font-size:clamp(.55rem,1.6vw,.92rem);max-width:52ch;color:#5a4a43}
+.cert .fine{font-size:clamp(.45rem,1.2vw,.7rem);color:#8a7a72}
+.cert.locked{filter:grayscale(.9);opacity:.6}
+
+/* Modal / overlay */
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(27,21,19,.55);display:grid;place-items:center;padding:20px max(16px,env(safe-area-inset-right,0px)) 20px max(16px,env(safe-area-inset-left,0px));animation:fade .2s ease}
+@keyframes fade{from{opacity:0}}
+.modal{width:min(480px,100%);max-height:90vh;overflow:auto;background:var(--surface);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5);animation:rise .3s ease}
+.modal h2{font-size:1.6rem}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:.84rem;font-weight:600}
+.field input,.field select,.field textarea{padding:11px 12px;border-radius:8px;border:1px solid var(--line-strong);background:var(--bg);min-height:44px}
+.field textarea{min-height:90px}
+.celebrate{text-align:center;align-items:center}
+.celebrate .burst{width:92px;height:92px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom,0px));z-index:60;background:var(--fg);color:var(--bg);padding:11px 18px;border-radius:99px;font-size:.9rem;font-weight:600;box-shadow:var(--shadow);animation:rise .25s ease;max-width:calc(100% - 32px);text-align:center}
+@media (min-width:1025px){.toast{bottom:28px}}
+
+/* Practice hub */
+.hub{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.hub a{padding:20px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--fg)}
+.hub svg{width:28px;height:28px;color:var(--accent-text)}
+.hub h3{font-size:1.25rem}
+.hub p{font-size:.88rem;color:var(--muted)}
+.area-item{display:flex;flex-direction:column;gap:12px}
+.area-item .from{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+
+/* Admin */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{border:0;background:transparent;padding:10px 14px;font-weight:600;font-size:.9rem;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent-text)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-sm)}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:560px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+.empty{padding:28px;text-align:center;color:var(--muted);display:flex;flex-direction:column;gap:8px;align-items:center}
+.notice{padding:12px 14px;border-radius:8px;border:1px solid var(--line-strong);background:var(--surface-2);font-size:.88rem;display:flex;gap:10px;align-items:flex-start}
+.notice svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--accent-text)}
+.switch{position:relative;width:44px;height:26px;border-radius:99px;border:0;background:var(--line-strong);flex:none;transition:background .2s}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.switch[aria-checked="true"]{background:var(--accent)}
+.switch[aria-checked="true"]::after{transform:translateX(18px)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.file-btn{position:relative;overflow:hidden}
+.file-btn input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+footer{padding-block:10px 30px;font-size:.78rem;color:var(--muted)}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="December English Challenge — início">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="16" cy="16" r="15"/><path d="M16 6v20M6 16h20M9 9l14 14M23 9 9 23"/><circle cx="16" cy="16" r="3.2" fill="currentColor" stroke="none"/></svg>
+      <span class="brand-name">December English<small>21-day challenge</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal"></nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="profileBtn" type="button" aria-label="Perfil e configurações" data-action="profile"></button>
+    </div>
+  </div>
+</header>
+<main class="wrap"><div id="view" class="view"></div></main>
+<div class="wrap"><footer>December English Challenge · versão de teste. Seu progresso fica salvo neste navegador e, quando disponível, na sua conta.</footer></div>
+<nav class="tabbar" id="tabbar" aria-label="Principal"></nav>
+<div id="layer"></div>
+
+<script>
+"use strict";
+/* =====================================================================
+   1. CONTEÚDO — 21 missões. Cada atividade tem um id estável (usado no
+   progresso e nos áudios). Tipos: mcq, fill, match, order, listening,
+   speaking, writing, cards.
+   ===================================================================== */
+const WEEKS = [
+  {n:1, title:"Let's get started", goal:"Retomar o contato com o inglês e construir confiança."},
+  {n:2, title:"English in real life", goal:"Usar o inglês em situações do dia a dia."},
+  {n:3, title:"Let's use English", goal:"Estimular a produção e a compreensão do idioma."}
+];
+
+const DAYS = [
+/* ---------------- WEEK 1 ---------------- */
+{n:1, w:1, title:"Introductions", pt:"Apresentações", min:12,
+ objective:"Apresentar-se em inglês dizendo nome, origem, cidade onde mora e profissão.",
+ vocab:[
+  {en:"name", ipa:"/neɪm/", pt:"nome", ex:"My name is Julia."},
+  {en:"nice to meet you", ipa:"/naɪs tə miːt juː/", pt:"prazer em te conhecer", ex:"Hi, Paulo! Nice to meet you."},
+  {en:"be from", ipa:"/bi frʌm/", pt:"ser de (origem)", ex:"I'm from Recife."},
+  {en:"live", ipa:"/lɪv/", pt:"morar, viver", ex:"I live in Porto Alegre."},
+  {en:"job", ipa:"/dʒɑːb/", pt:"trabalho, emprego", ex:"What's your job?"},
+  {en:"teacher", ipa:"/ˈtiːtʃər/", pt:"professor(a)", ex:"I'm a teacher."}
+ ],
+ explain:`<p>Para falar de você, use <span class="en">I'm</span>, a forma curta de <span class="en">I am</span>.</p>
+ <ul><li><span class="en">I'm Julia.</span> — Eu sou a Julia.</li><li><span class="en">I'm from Brazil.</span> — Eu sou do Brasil.</li><li><span class="en">I live in Curitiba.</span> — Eu moro em Curitiba.</li><li><span class="en">I'm a nurse.</span> / <span class="en">I'm an engineer.</span> — Sou enfermeira. / Sou engenheira.</li></ul>
+ <p class="tip"><b>Atenção:</b> em inglês, profissão no singular vem com <b>a</b> ou <b>an</b>: "I'm <b>a</b> teacher", e não "I'm teacher". Use <b>an</b> antes de som de vogal: <b>an</b> engineer, <b>an</b> architect.</p>`,
+ practice:{id:"d1-speak", type:"speaking", title:"Sua apresentação em 5 frases", intro:"Ouça cada frase, repita em voz alta e depois diga a sua versão com os seus dados.",
+  phrases:[["Hi, I'm Julia.","Oi, eu sou a Julia."],["I'm from Brazil.","Sou do Brasil."],["I live in Belo Horizonte.","Moro em Belo Horizonte."],["I'm a teacher.","Sou professora."],["Nice to meet you!","Prazer em te conhecer!"]],
+  questions:[{q:"What's your name?", s:"My name is … / I'm …"},{q:"Where are you from?", s:"I'm from …"},{q:"What do you do?", s:"I'm a/an … (profissão)"}]},
+ exercises:[
+  {id:"d1-mcq", type:"mcq", title:"Escolha a melhor resposta", intro:"Situações de primeira conversa.", items:[
+   {q:"— Nice to meet you!\n— ___", o:["Nice to meet you too.","Me too meet you.","Yes, I meet."], a:0, e:"A resposta natural repete a expressão e acrescenta \"too\"."},
+   {q:"— Where are you from?\n— ___", o:["I live from Brazil.","I'm from Brazil.","I'm Brazil."], a:1, e:"Para origem, use I'm from + lugar."},
+   {q:"— What do you do?\n— ___", o:["I'm fine, thanks.","I do my homework.","I'm a nurse."], a:2, e:"\"What do you do?\" pergunta a sua profissão."},
+   {q:"— How are you?\n— ___", o:["I'm fine, thanks. And you?","I'm thirty.","I'm from Curitiba."], a:0, e:"\"How are you?\" pergunta como você está."}
+  ]},
+  {id:"d1-fill", type:"fill", area:"writing", title:"Complete as frases", intro:"Escreva uma palavra em cada espaço.", items:[
+   {q:"I ___ from Salvador.", a:["am"], e:"I + am: I am from Salvador (I'm from Salvador)."},
+   {q:"We ___ in Lisbon.", a:["live"], e:"Morar = live: We live in Lisbon."},
+   {q:"I'm ___ engineer.", a:["an"], e:"\"an\" antes de som de vogal: an engineer."},
+   {q:"My ___ is Rafael.", a:["name"], e:"My name is… = Meu nome é…"}
+  ]}
+ ]},
+
+{n:2, w:1, title:"Everyday vocabulary", pt:"Vocabulário do dia a dia", min:10,
+ objective:"Nomear objetos do dia a dia e usar corretamente a e an.",
+ vocab:[
+  {en:"phone", ipa:"/foʊn/", pt:"celular, telefone", ex:"Where's my phone?"},
+  {en:"keys", ipa:"/kiːz/", pt:"chaves", ex:"My keys are in my bag."},
+  {en:"wallet", ipa:"/ˈwɑːlɪt/", pt:"carteira", ex:"I can't find my wallet."},
+  {en:"glasses", ipa:"/ˈɡlæsɪz/", pt:"óculos", ex:"My glasses are on the table."},
+  {en:"bag", ipa:"/bæɡ/", pt:"bolsa, sacola", ex:"This bag is new."},
+  {en:"umbrella", ipa:"/ʌmˈbrelə/", pt:"guarda-chuva", ex:"Take an umbrella. It's raining."},
+  {en:"laptop", ipa:"/ˈlæptɑːp/", pt:"notebook", ex:"I work on my laptop."},
+  {en:"charger", ipa:"/ˈtʃɑːrdʒər/", pt:"carregador", ex:"Do you have a phone charger?"}
+ ],
+ explain:`<p>Use <span class="en">a</span> e <span class="en">an</span> com substantivos no singular. A escolha depende do <b>som</b> da palavra, não da letra:</p>
+ <ul><li><span class="en">a</span> antes de som de consoante: a phone, a laptop, a bag.</li><li><span class="en">an</span> antes de som de vogal: an umbrella, an apple, an orange.</li></ul>
+ <p class="tip"><b>Casos especiais:</b> <b>an hour</b> (o h não é pronunciado) e <b>a university</b> (começa com o som "iu").</p>
+ <p><span class="en">glasses</span> (óculos) é sempre plural: "My glasses <b>are</b> on the table."</p>`,
+ practice:{id:"d2-cards", type:"cards", title:"Flashcards do dia", intro:"Toque no card para ver a tradução. Ouça a pronúncia e marque as palavras que você já sabe."},
+ exercises:[
+  {id:"d2-match", type:"match", title:"Ligue cada palavra à tradução", pairs:[["wallet","carteira"],["keys","chaves"],["glasses","óculos"],["umbrella","guarda-chuva"],["charger","carregador"],["laptop","notebook"]]},
+  {id:"d2-aan", type:"fill", area:"writing", title:"A ou an?", intro:"Escreva a ou an.", items:[
+   {q:"___ umbrella", a:["an"], e:"umbrella começa com som de vogal."},
+   {q:"___ phone", a:["a"], e:"phone começa com som de consoante (f)."},
+   {q:"___ hour", a:["an"], e:"O h de hour não é pronunciado: o som inicial é de vogal."},
+   {q:"___ university", a:["a"], e:"university começa com o som \"iu\", que funciona como consoante."},
+   {q:"___ orange", a:["an"], e:"orange começa com som de vogal."},
+   {q:"___ charger", a:["a"], e:"charger começa com som de consoante."}
+  ]}
+ ]},
+
+{n:3, w:1, title:"My daily routine", pt:"Minha rotina", min:14,
+ objective:"Descrever a rotina usando o presente simples.",
+ vocab:[
+  {en:"wake up", ipa:"/weɪk ʌp/", pt:"acordar", ex:"I wake up at seven."},
+  {en:"get up", ipa:"/ɡet ʌp/", pt:"levantar(-se)", ex:"I get up at seven fifteen."},
+  {en:"have breakfast", ipa:"/hæv ˈbrekfəst/", pt:"tomar café da manhã", ex:"We have breakfast at home."},
+  {en:"go to work", ipa:"/ɡoʊ tə wɜːrk/", pt:"ir para o trabalho", ex:"She goes to work by bus."},
+  {en:"have lunch", ipa:"/hæv lʌntʃ/", pt:"almoçar", ex:"I have lunch at noon."},
+  {en:"get home", ipa:"/ɡet hoʊm/", pt:"chegar em casa", ex:"I get home at six."},
+  {en:"take a shower", ipa:"/teɪk ə ˈʃaʊər/", pt:"tomar banho", ex:"I take a shower in the morning."},
+  {en:"go to bed", ipa:"/ɡoʊ tə bed/", pt:"ir dormir", ex:"I go to bed at eleven."}
+ ],
+ explain:`<p>Para falar de hábitos e rotina, usamos o <b>presente simples</b>.</p>
+ <ul><li>Com <span class="en">I, you, we, they</span>, o verbo fica na forma básica: <span class="en">I wake up at seven.</span></li>
+ <li>Com <span class="en">he, she, it</span>, o verbo ganha <b>-s</b>: <span class="en">She wakes up at seven.</span></li>
+ <li>Alguns verbos ganham <b>-es</b>: go → <span class="en">goes</span>, watch → <span class="en">watches</span>. E have vira <span class="en">has</span>.</li></ul>
+ <p class="tip"><b>Horários:</b> at seven, at noon, at night · in the morning, in the afternoon, in the evening.</p>`,
+ practice:{id:"d3-listen", type:"listening", title:"Ana's day", intro:"Ouça a Ana falando da rotina dela. Você pode ouvir quantas vezes quiser antes de responder.",
+  script:[["Ana","Hi, I'm Ana. I wake up at six thirty and I have breakfast at seven: coffee and bread."],["Ana","I go to work by bus. I have lunch at noon, and I get home at six."],["Ana","In the evening, I watch a series. I go to bed at eleven."]],
+  items:[
+   {q:"What time does Ana wake up?", o:["At six thirty.","At seven.","At eleven."], a:0, e:"\"I wake up at six thirty.\""},
+   {q:"How does she go to work?", o:["By car.","By bus.","On foot."], a:1, e:"\"I go to work by bus.\""},
+   {q:"What does she have for breakfast?", o:["Coffee and bread.","Tea and cake.","Juice and cheese."], a:0, e:"\"…coffee and bread.\""},
+   {q:"What does she do in the evening?", o:["She goes to the gym.","She cooks for friends.","She watches a series."], a:2, e:"\"In the evening, I watch a series.\""}
+  ]},
+ exercises:[
+  {id:"d3-fill", type:"fill", area:"writing", title:"Complete com o verbo correto", intro:"Use o verbo entre parênteses no presente simples.", items:[
+   {q:"She ___ (go) to work by bus.", a:["goes"], e:"she + go → goes."},
+   {q:"He ___ (have) lunch at noon.", a:["has"], e:"he + have → has."},
+   {q:"They ___ (watch) TV at night.", a:["watch"], e:"they: forma básica, sem -s."},
+   {q:"My brother ___ (wake) up at five.", a:["wakes"], e:"my brother = he → wakes."}
+  ]},
+  {id:"d3-order", type:"order", area:"writing", title:"Organize as palavras", intro:"Toque nas palavras na ordem certa para montar a frase.", items:[
+   {w:"I wake up at seven"},{w:"She has breakfast at home"},{w:"We go to bed at eleven"}
+  ]}
+ ]},
+
+{n:4, w:1, title:"Food and drinks", pt:"Comidas e bebidas", min:12,
+ objective:"Falar sobre comidas e bebidas de que você gosta e pedir algo com educação.",
+ vocab:[
+  {en:"bread", ipa:"/bred/", pt:"pão", ex:"I have bread for breakfast."},
+  {en:"cheese", ipa:"/tʃiːz/", pt:"queijo", ex:"I love cheese bread."},
+  {en:"rice and beans", ipa:"/raɪs ən biːnz/", pt:"arroz e feijão", ex:"Rice and beans is a classic in Brazil."},
+  {en:"chicken", ipa:"/ˈtʃɪkɪn/", pt:"frango", ex:"I'd like the chicken, please."},
+  {en:"juice", ipa:"/dʒuːs/", pt:"suco", ex:"An orange juice, please."},
+  {en:"coffee", ipa:"/ˈkɔːfi/", pt:"café", ex:"Do you like coffee?"},
+  {en:"tea", ipa:"/tiː/", pt:"chá", ex:"I drink tea at night."},
+  {en:"dessert", ipa:"/dɪˈzɜːrt/", pt:"sobremesa", ex:"What's for dessert?"}
+ ],
+ explain:`<ul><li><span class="en">I like coffee.</span> / <span class="en">I don't like coffee.</span></li>
+ <li>Com he/she: <span class="en">She likes tea.</span> / <span class="en">She doesn't like tea.</span></li>
+ <li>Pergunta: <span class="en">Do you like fish?</span> — <span class="en">Yes, I do.</span> / <span class="en">No, I don't.</span></li></ul>
+ <p>Para pedir algo com educação, use <span class="en">I'd like…</span> (= I would like), que é mais educado do que "I want…": <span class="en">I'd like a coffee, please.</span></p>
+ <p class="tip"><b>Cuidado:</b> <b>dessert</b> (sobremesa, "di-ZÂRT") é diferente de <b>desert</b> (deserto, "DÉ-zert").</p>`,
+ practice:{id:"d4-write", type:"writing", title:"Do que você gosta?", prompt:"Escreva 3 frases: uma comida ou bebida que você ama, uma de que gosta e uma de que não gosta.", min:12,
+  checklist:["Usei I love / I like / I don't like","Escrevi o nome das comidas em inglês","Comecei cada frase com letra maiúscula e terminei com ponto"],
+  model:"I love Brazilian coffee. I like rice and beans with chicken. I don't like spicy food."},
+ exercises:[
+  {id:"d4-mcq", type:"mcq", title:"Escolha a opção correta", items:[
+   {q:"I ___ like fish.", o:["don't","doesn't","not"], a:0, e:"I + don't."},
+   {q:"___ you like tea?", o:["Are","Does","Do"], a:2, e:"Perguntas com you: Do you…?"},
+   {q:"My sister ___ like cheese.", o:["don't","doesn't","isn't"], a:1, e:"my sister = she → doesn't."},
+   {q:"Garçom: What would you like?\nVocê: ___", o:["I'd like an orange juice, please.","I like orange juice.","I want juice now."], a:0, e:"I'd like… é a forma educada de pedir. \"I like\" fala de gosto em geral."},
+   {q:"Qual palavra significa \"sobremesa\"?", o:["desert","dessert","dinner"], a:1, e:"dessert = sobremesa; desert = deserto."}
+  ]},
+  {id:"d4-match", type:"match", title:"Ligue cada palavra à tradução", pairs:[["bread","pão"],["cheese","queijo"],["chicken","frango"],["juice","suco"],["tea","chá"],["dessert","sobremesa"]]}
+ ]},
+
+{n:5, w:1, title:"Describing people", pt:"Descrevendo pessoas", min:14,
+ objective:"Descrever a aparência e a personalidade de pessoas.",
+ vocab:[
+  {en:"tall", ipa:"/tɔːl/", pt:"alto(a)", ex:"My brother is very tall."},
+  {en:"short", ipa:"/ʃɔːrt/", pt:"baixo(a); curto(a)", ex:"She is short and has short hair."},
+  {en:"curly hair", ipa:"/ˈkɜːrli her/", pt:"cabelo cacheado", ex:"Laura has curly hair."},
+  {en:"straight hair", ipa:"/streɪt her/", pt:"cabelo liso", ex:"He has long straight hair."},
+  {en:"beard", ipa:"/bɪrd/", pt:"barba", ex:"My father has a beard."},
+  {en:"friendly", ipa:"/ˈfrendli/", pt:"simpático(a)", ex:"Our neighbors are friendly."},
+  {en:"funny", ipa:"/ˈfʌni/", pt:"engraçado(a)", ex:"My best friend is really funny."},
+  {en:"quiet", ipa:"/ˈkwaɪət/", pt:"quieto(a), calado(a)", ex:"He is quiet in class."}
+ ],
+ explain:`<ul><li>Use <span class="en">be</span> + adjetivo para características: <span class="en">She is tall.</span> <span class="en">He is funny.</span></li>
+ <li>Use <span class="en">have / has</span> para partes do corpo e detalhes: <span class="en">She has long hair.</span> <span class="en">He has a beard.</span></li>
+ <li>O adjetivo vem <b>antes</b> do substantivo e não vai para o plural: <span class="en">long hair</span>, <span class="en">two tall women</span> (e não "talls").</li></ul>
+ <p class="tip"><b>Dica:</b> <b>hair</b> (cabelo) normalmente fica no singular: "She has long hair", e não "long hairs".</p>`,
+ practice:{id:"d5-listen", type:"listening", title:"My best friend", intro:"Ouça a descrição e responda.",
+  script:[["Speaker","My best friend's name is Laura. She is tall and she has short, curly hair."],["Speaker","She has brown eyes and she wears glasses."],["Speaker","Laura is very friendly and funny, but she is quiet in the morning!"]],
+  items:[
+   {q:"Laura is…", o:["short.","tall.","old."], a:1, e:"\"She is tall.\""},
+   {q:"Her hair is…", o:["long and straight.","short and curly.","long and curly."], a:1, e:"\"…short, curly hair.\""},
+   {q:"What does she wear?", o:["A hat.","Glasses.","A watch."], a:1, e:"\"…she wears glasses.\""},
+   {q:"When is she quiet?", o:["In the morning.","At night.","At work."], a:0, e:"\"…she is quiet in the morning!\""}
+  ]},
+ exercises:[
+  {id:"d5-mcq", type:"mcq", title:"Is ou has?", items:[
+   {q:"She ___ long hair.", o:["is","has","have"], a:1, e:"Partes do corpo: she has."},
+   {q:"My father ___ very kind.", o:["is","has","have"], a:0, e:"Característica: is + adjetivo."},
+   {q:"They are ___.", o:["talls","tall","a tall"], a:1, e:"Adjetivos não vão para o plural."},
+   {q:"He has ___.", o:["blue eyes","eyes blue","blues eyes"], a:0, e:"Adjetivo antes do substantivo: blue eyes."}
+  ]},
+  {id:"d5-order", type:"order", area:"writing", title:"Organize a descrição", items:[{w:"She has long straight hair"},{w:"My brother is tall and funny"}]}
+ ]},
+
+{n:6, w:1, title:"Music and lyrics", pt:"Música e letras", min:12,
+ objective:"Usar vocabulário de música e treinar o ouvido com uma letra curta.",
+ vocab:[
+  {en:"song", ipa:"/sɔːŋ/", pt:"música, canção", ex:"This is my favorite song."},
+  {en:"lyrics", ipa:"/ˈlɪrɪks/", pt:"letra (de música)", ex:"I love the lyrics of this song."},
+  {en:"singer", ipa:"/ˈsɪŋər/", pt:"cantor(a)", ex:"She is a great singer."},
+  {en:"chorus", ipa:"/ˈkɔːrəs/", pt:"refrão", ex:"Everybody sings the chorus."},
+  {en:"beat", ipa:"/biːt/", pt:"batida, ritmo", ex:"I like the beat of this song."},
+  {en:"listen to", ipa:"/ˈlɪsən tuː/", pt:"escutar", ex:"I listen to music in the car."},
+  {en:"sing along", ipa:"/sɪŋ əˈlɔːŋ/", pt:"cantar junto", ex:"Sing along with me!"}
+ ],
+ explain:`<ul><li><span class="en">listen to</span> + algo: <span class="en">I listen to music every day.</span> (e não "listen music"). Sem objeto, fica só <span class="en">Listen!</span></li>
+ <li><span class="en">hear</span> = ouvir, perceber um som: <span class="en">Can you hear that?</span> · <span class="en">listen</span> = escutar com atenção.</li></ul>
+ <p class="tip"><b>Ortografia:</b> <b>favorite</b> (inglês americano) e <b>favourite</b> (inglês britânico) estão corretas.</p>`,
+ practice:{id:"d6-listen", type:"listening", title:"December Lights", intro:"Uma letra curta, escrita para este desafio. Ouça, acompanhe o ritmo e responda.",
+  script:[["Song","December lights are on the street,"],["Song","I hear a song, I feel the beat."],["Song","I sing along, I lose my fear,"],["Song","my English voice is growing here."],["Song","Day by day and word by word,"],["Song","my voice is ready to be heard."]],
+  items:[
+   {q:"Where are the lights?", o:["On the street.","In the house.","In the sky."], a:0, e:"\"December lights are on the street.\""},
+   {q:"What does the singer lose?", o:["Time.","Fear.","Money."], a:1, e:"\"I sing along, I lose my fear.\""},
+   {q:"Which word rhymes with \"street\"?", o:["beat","fear","word"], a:0, e:"street / beat terminam com o mesmo som."}
+  ]},
+ exercises:[
+  {id:"d6-fill", type:"fill", area:"writing", title:"Complete a letra", intro:"Se precisar, ouça a música de novo.", items:[
+   {q:"December lights are on the ___.", a:["street"], e:"street"},
+   {q:"I hear a song, I feel the ___.", a:["beat"], e:"beat"},
+   {q:"I sing ___, I lose my fear.", a:["along"], e:"sing along = cantar junto"},
+   {q:"Day by day and word by ___.", a:["word"], e:"word by word = palavra por palavra"}
+  ]},
+  {id:"d6-mcq", type:"mcq", title:"Listen, hear ou…?", items:[
+   {q:"I ___ to podcasts in the car.", o:["listen","hear","sing"], a:0, e:"listen to + algo."},
+   {q:"Can you ___ that noise?", o:["listen","hear","listen to"], a:1, e:"hear = perceber um som."},
+   {q:"What's your favorite ___?", o:["sing","song","sang"], a:1, e:"song = música, canção (substantivo)."},
+   {q:"The ___ is the part of the song that repeats.", o:["chorus","singer","band"], a:0, e:"chorus = refrão."}
+  ]}
+ ]},
+
+{n:7, w:1, title:"Weekly review", pt:"Revisão da semana", min:18,
+ objective:"Revisar a semana 1 e se apresentar com mais segurança.",
+ vocab:[
+  {en:"nice to meet you", ipa:"/naɪs tə miːt juː/", pt:"prazer em te conhecer", ex:"Nice to meet you, Carla!"},
+  {en:"umbrella", ipa:"/ʌmˈbrelə/", pt:"guarda-chuva", ex:"I have an umbrella in my bag."},
+  {en:"wake up", ipa:"/weɪk ʌp/", pt:"acordar", ex:"He wakes up early."},
+  {en:"I'd like", ipa:"/aɪd laɪk/", pt:"eu gostaria", ex:"I'd like a tea, please."},
+  {en:"curly hair", ipa:"/ˈkɜːrli her/", pt:"cabelo cacheado", ex:"She has curly hair."}
+ ],
+ explain:`<p>Revise as regras da semana:</p>
+ <ul><li><span class="en">I'm from…</span> (origem) · <span class="en">I live in…</span> (onde mora)</li>
+ <li><span class="en">a</span> / <span class="en">an</span> pelo som: a phone, an umbrella</li>
+ <li>he/she/it + <b>-s</b>: she works, he goes, she has</li>
+ <li><span class="en">I'd like…</span> para pedir com educação</li>
+ <li><span class="en">is</span> + adjetivo · <span class="en">has</span> + parte do corpo</li>
+ <li><span class="en">listen to</span> music</li></ul>`,
+ practice:{id:"d7-mcq", type:"mcq", title:"Revisão rápida", items:[
+  {q:"I'm ___ architect.", o:["a","an","the"], a:1, e:"an antes de som de vogal."},
+  {q:"She ___ to work at eight.", o:["go","goes","going"], a:1, e:"she + goes."},
+  {q:"— Do you like coffee?\n— Yes, I ___.", o:["like","am","do"], a:2, e:"Resposta curta: Yes, I do."},
+  {q:"He ___ a beard.", o:["is","has","have"], a:1, e:"he has a beard."},
+  {q:"I listen ___ music every day.", o:["—","to","at"], a:1, e:"listen to + algo."},
+  {q:"— Where do you live?\n— ___", o:["I live in Natal.","I'm from live Natal.","I living in Natal."], a:0, e:"I live in + cidade."}
+ ]},
+ exercises:[
+  {id:"d7-order", type:"order", area:"writing", title:"Monte as frases", items:[{w:"I'm from Brazil and I live in Recife"},{w:"She doesn't like coffee"},{w:"My best friend has curly hair"}]},
+  {id:"d7-write", type:"writing", title:"Minha apresentação", prompt:"Escreva uma apresentação sua (mínimo 35 palavras): nome, origem, onde mora, profissão, um pouco da rotina, uma comida favorita e uma característica sua.", min:35,
+   checklist:["Usei I'm from e I live in","Usei a ou an antes da profissão","Falei de um hábito da minha rotina","Usei pelo menos um adjetivo para me descrever"],
+   model:"Hi! My name is Julia. I'm from Brazil and I live in Belo Horizonte. I'm a teacher. I wake up at six and I go to work by bus. I love cheese bread and coffee. I'm friendly, but I'm quiet in the morning!"}
+ ]},
+
+/* ---------------- WEEK 2 ---------------- */
+{n:8, w:2, title:"At the restaurant", pt:"No restaurante", min:14,
+ objective:"Pedir mesa, fazer o pedido e pedir a conta em um restaurante.",
+ vocab:[
+  {en:"waiter", ipa:"/ˈweɪtər/", pt:"garçom", ex:"The waiter is very friendly."},
+  {en:"menu", ipa:"/ˈmenjuː/", pt:"cardápio", ex:"Can I have the menu, please?"},
+  {en:"order", ipa:"/ˈɔːrdər/", pt:"pedir; pedido", ex:"Are you ready to order?"},
+  {en:"main course", ipa:"/meɪn kɔːrs/", pt:"prato principal", ex:"For the main course, I'll have the fish."},
+  {en:"the check", ipa:"/ðə tʃek/", pt:"a conta (EUA)", ex:"Could we have the check, please?"},
+  {en:"the bill", ipa:"/ðə bɪl/", pt:"a conta (Reino Unido)", ex:"Can I have the bill, please?"},
+  {en:"tip", ipa:"/tɪp/", pt:"gorjeta", ex:"Is the tip included?"}
+ ],
+ explain:`<ul><li><span class="en">A table for two, please.</span> — Uma mesa para dois, por favor.</li>
+ <li><span class="en">Can I have the menu, please?</span> — Pode me trazer o cardápio?</li>
+ <li><span class="en">I'll have the chicken.</span> — Vou querer o frango. (decisão na hora)</li>
+ <li><span class="en">Could we have the check, please?</span> — Pode trazer a conta?</li></ul>
+ <p class="tip"><b>Could</b> soa mais educado que <b>can</b>. A conta é <b>the check</b> nos EUA e <b>the bill</b> no Reino Unido.</p>`,
+ practice:{id:"d8-speak", type:"speaking", title:"Diálogo no restaurante", intro:"Leia o diálogo, ouça e depois pratique as falas da cliente em voz alta.",
+  dialogue:[["Waiter","Good evening! A table for two?"],["Customer","Yes, please."],["Waiter","Here's the menu. Are you ready to order?"],["Customer","Yes. I'll have the grilled chicken, please."],["Waiter","Anything to drink?"],["Customer","A sparkling water, please."],["Customer","Could we have the check, please?"],["Waiter","Sure. Here you are."]],
+  phrases:[["A table for two, please.","Uma mesa para dois, por favor."],["I'll have the grilled chicken, please.","Vou querer o frango grelhado."],["A sparkling water, please.","Uma água com gás, por favor."],["Could we have the check, please?","Pode trazer a conta, por favor?"]],
+  questions:[{q:"Are you ready to order?", s:"Yes, I'll have the …, please. / Not yet, could we have a few more minutes?"}]},
+ exercises:[
+  {id:"d8-mcq", type:"mcq", title:"O que você diria?", items:[
+   {q:"O garçom pergunta \"Are you ready to order?\", mas você ainda não decidiu:", o:["Not yet. Could we have a few more minutes?","Yes, I'm not ready.","No, I'll have the soup."], a:0, e:"Not yet = ainda não."},
+   {q:"Para pedir a conta nos EUA:", o:["Could we have the account, please?","Could we have the check, please?","Could we pay the menu?"], a:1, e:"the check (EUA) / the bill (Reino Unido)."},
+   {q:"\"Tip\" significa:", o:["gorjeta","cardápio","prato principal"], a:0, e:"tip = gorjeta."},
+   {q:"I'll ___ the fish, please.", o:["have","to have","having"], a:0, e:"I'll (will) + verbo na forma básica."}
+  ]},
+  {id:"d8-order", type:"order", area:"writing", title:"Organize as frases", items:[{w:"Could we have the check please"},{w:"A table for two please"},{w:"Can I have the menu please"}]}
+ ]},
+
+{n:9, w:2, title:"Shopping", pt:"Compras", min:14,
+ objective:"Perguntar preços e tamanhos, experimentar roupas e pagar.",
+ vocab:[
+  {en:"How much is it?", ipa:"/haʊ mʌtʃ ɪz ɪt/", pt:"Quanto custa?", ex:"I love this bag. How much is it?"},
+  {en:"size", ipa:"/saɪz/", pt:"tamanho", ex:"Do you have this in a smaller size?"},
+  {en:"try on", ipa:"/traɪ ɑːn/", pt:"experimentar (roupa)", ex:"Can I try it on?"},
+  {en:"fitting room", ipa:"/ˈfɪtɪŋ ruːm/", pt:"provador", ex:"The fitting room is over there."},
+  {en:"receipt", ipa:"/rɪˈsiːt/", pt:"recibo, nota fiscal", ex:"Here's your receipt."},
+  {en:"on sale", ipa:"/ɑːn seɪl/", pt:"em promoção", ex:"These shoes are on sale."},
+  {en:"cheap", ipa:"/tʃiːp/", pt:"barato", ex:"This T-shirt is really cheap."},
+  {en:"expensive", ipa:"/ɪkˈspensɪv/", pt:"caro", ex:"That jacket is too expensive."}
+ ],
+ explain:`<ul><li><span class="en">How much is</span> + singular: <span class="en">How much is this shirt?</span></li>
+ <li><span class="en">How much are</span> + plural: <span class="en">How much are these shoes?</span></li>
+ <li><span class="en">this / these</span> = este(s), perto · <span class="en">that / those</span> = aquele(s), longe</li>
+ <li>Experimentar: <span class="en">Can I try it on?</span> · Pagamento: <span class="en">Do you take cards?</span></li></ul>
+ <p class="tip"><b>Falso cognato:</b> <b>receipt</b> é recibo (o p não é pronunciado: "ri-SÍT"). Receita de bolo é <b>recipe</b>.</p>`,
+ practice:{id:"d9-listen", type:"listening", title:"At the store", intro:"Ouça a conversa entre a vendedora e a cliente.",
+  script:[["Assistant","Hi! Can I help you?"],["Customer","Yes. How much is this jacket?"],["Assistant","It's sixty dollars, but it's on sale today. It's forty-five."],["Customer","Great. Can I try it on?"],["Assistant","Sure. The fitting room is over there."],["Customer","It's perfect! Do you take cards?"],["Assistant","Yes, we do. Here's your receipt."]],
+  items:[
+   {q:"What is the customer buying?", o:["A jacket.","Shoes.","A shirt."], a:0, e:"\"How much is this jacket?\""},
+   {q:"What's the sale price?", o:["$60","$45","$15"], a:1, e:"\"It's on sale today. It's forty-five.\""},
+   {q:"Where can she try it on?", o:["At the cashier.","In the fitting room.","At home."], a:1, e:"\"The fitting room is over there.\""},
+   {q:"How does she pay?", o:["In cash.","By card.","She doesn't buy it."], a:1, e:"\"Do you take cards?\" — \"Yes, we do.\""}
+  ]},
+ exercises:[
+  {id:"d9-fill", type:"fill", area:"writing", title:"Complete as perguntas", items:[
+   {q:"How much ___ these shoes?", a:["are"], e:"these shoes (plural) → are."},
+   {q:"How much ___ this bag?", a:["is"], e:"this bag (singular) → is."},
+   {q:"Can I try ___ on?", a:["it"], e:"try it on = experimentar (a peça)."},
+   {q:"___ jeans over there are cheap.", a:["those"], e:"longe + plural → those."}
+  ]},
+  {id:"d9-mcq", type:"mcq", title:"Vocabulário de compras", items:[
+   {q:"\"Receipt\" significa:", o:["receita","recibo / nota fiscal","recepção"], a:1, e:"receita de bolo = recipe."},
+   {q:"\"On sale\" geralmente significa:", o:["à venda","em promoção","esgotado"], a:1, e:"Em geral, on sale = em promoção; for sale = à venda."},
+   {q:"It's too ___. I can't buy it.", o:["cheap","expensive","small size"], a:1, e:"expensive = caro."}
+  ]}
+ ]},
+
+{n:10, w:2, title:"Travel expressions", pt:"Expressões de viagem", min:12,
+ objective:"Usar expressões essenciais no aeroporto e no hotel.",
+ vocab:[
+  {en:"passport", ipa:"/ˈpæspɔːrt/", pt:"passaporte", ex:"Can I see your passport, please?"},
+  {en:"flight", ipa:"/flaɪt/", pt:"voo", ex:"My flight is at nine."},
+  {en:"boarding pass", ipa:"/ˈbɔːrdɪŋ pæs/", pt:"cartão de embarque", ex:"Here's my boarding pass."},
+  {en:"gate", ipa:"/ɡeɪt/", pt:"portão (de embarque)", ex:"Where is gate twelve?"},
+  {en:"luggage", ipa:"/ˈlʌɡɪdʒ/", pt:"bagagem", ex:"My luggage is very heavy."},
+  {en:"delayed", ipa:"/dɪˈleɪd/", pt:"atrasado", ex:"The flight is delayed."},
+  {en:"aisle seat", ipa:"/aɪl siːt/", pt:"assento no corredor", ex:"Can I have an aisle seat?"},
+  {en:"round trip", ipa:"/raʊnd trɪp/", pt:"ida e volta", ex:"A round trip ticket, please."}
+ ],
+ explain:`<ul><li><span class="en">Where is…?</span> — Onde fica…? <span class="en">Where is gate twelve?</span></li>
+ <li><span class="en">Is there a … near here?</span> — Tem um(a) … aqui perto?</li>
+ <li><span class="en">There is</span> + singular · <span class="en">There are</span> + plural: <span class="en">There are two restaurants in the hotel.</span></li>
+ <li>No hotel: <span class="en">I have a reservation under the name Costa.</span></li></ul>
+ <p class="tip"><b>Pronúncia:</b> em <b>aisle</b> o s é mudo: soa como "ail".</p>`,
+ practice:{id:"d10-speak", type:"speaking", title:"Frases de sobrevivência", intro:"Ouça e repita. Depois responda às perguntas como se estivesse no aeroporto.",
+  phrases:[["Where is gate twelve?","Onde fica o portão 12?"],["Is there a pharmacy near here?","Tem uma farmácia aqui perto?"],["I have a reservation under the name Costa.","Tenho uma reserva no nome Costa."],["Can I have a window seat, please?","Pode me dar um assento na janela?"],["My flight is delayed.","Meu voo está atrasado."],["What time is check-out?","Que horas é o check-out?"]],
+  questions:[{q:"Window or aisle?", s:"An aisle seat, please. / Window, please."},{q:"Can I see your passport, please?", s:"Sure. Here you are."}]},
+ exercises:[
+  {id:"d10-match", type:"match", title:"Ligue as expressões", pairs:[["passport","passaporte"],["boarding pass","cartão de embarque"],["gate","portão de embarque"],["luggage","bagagem"],["delayed","atrasado"],["round trip","ida e volta"]]},
+  {id:"d10-mcq", type:"mcq", title:"No aeroporto e no hotel", items:[
+   {q:"\"My flight is delayed\" quer dizer:", o:["Meu voo foi cancelado.","Meu voo está atrasado.","Meu voo é direto."], a:1, e:"delayed = atrasado."},
+   {q:"I have a ___ under the name Lima.", o:["reservation","passport","gate"], a:0, e:"reservation = reserva."},
+   {q:"___ two restaurants in the hotel.", o:["There is","There are","There be"], a:1, e:"Plural → There are."},
+   {q:"Para perguntar se há um banco por perto:", o:["Is there a bank near here?","Have a bank here near?","There is bank near?"], a:0, e:"Is there a … near here?"}
+  ]}
+ ]},
+
+{n:11, w:2, title:"Talking about hobbies", pt:"Falando de hobbies", min:12,
+ objective:"Falar sobre hobbies e com que frequência você faz cada atividade.",
+ vocab:[
+  {en:"hobby", ipa:"/ˈhɑːbi/", pt:"passatempo", ex:"My hobby is photography."},
+  {en:"free time", ipa:"/friː taɪm/", pt:"tempo livre", ex:"What do you do in your free time?"},
+  {en:"enjoy", ipa:"/ɪnˈdʒɔɪ/", pt:"curtir, gostar de", ex:"I enjoy cooking for my friends."},
+  {en:"reading", ipa:"/ˈriːdɪŋ/", pt:"leitura, ler", ex:"I love reading at night."},
+  {en:"hiking", ipa:"/ˈhaɪkɪŋ/", pt:"trilha, caminhada", ex:"We go hiking on Sundays."},
+  {en:"gardening", ipa:"/ˈɡɑːrdnɪŋ/", pt:"jardinagem", ex:"My mother loves gardening."},
+  {en:"usually", ipa:"/ˈjuːʒuəli/", pt:"geralmente", ex:"I usually read before bed."},
+  {en:"sometimes", ipa:"/ˈsʌmtaɪmz/", pt:"às vezes", ex:"I sometimes go dancing."}
+ ],
+ explain:`<ul><li>Depois de <span class="en">love, like, enjoy, hate</span>, use o verbo com <b>-ing</b>: <span class="en">I love reading.</span> <span class="en">She enjoys cooking.</span></li>
+ <li>Com <span class="en">enjoy</span>, o -ing é obrigatório: "I enjoy swimming", e não "I enjoy swim".</li>
+ <li>Advérbios de frequência: <span class="en">always, usually, often, sometimes, never</span>. Eles vêm <b>antes</b> do verbo principal (<span class="en">I usually read at night</span>) e <b>depois</b> de be (<span class="en">I'm always tired on Mondays</span>).</li></ul>
+ <p class="tip"><b>Pergunta útil:</b> How often do you…? — Com que frequência você…? Resposta: every day, once a week, twice a month.</p>`,
+ practice:{id:"d11-write", type:"writing", title:"Meu tempo livre", prompt:"Responda em inglês: What do you do in your free time? How often? (mínimo 25 palavras)", min:25,
+  checklist:["Usei love / like / enjoy + -ing","Usei pelo menos um advérbio de frequência","Coloquei o advérbio antes do verbo principal"],
+  model:"In my free time, I love reading and I enjoy cooking for my family. I usually read at night, before bed. On weekends, I sometimes go hiking with my friends. I never watch TV in the morning."},
+ exercises:[
+  {id:"d11-mcq", type:"mcq", title:"Escolha a opção correta", items:[
+   {q:"I enjoy ___ in the park.", o:["walk","walking","to walking"], a:1, e:"enjoy + -ing."},
+   {q:"Qual frase está correta?", o:["She goes usually hiking.","She usually goes hiking.","Usually she hiking goes."], a:1, e:"O advérbio vem antes do verbo principal."},
+   {q:"Qual frase está correta?", o:["He always is late.","He is always late.","Always he late is."], a:1, e:"Com be, o advérbio vem depois: is always."},
+   {q:"— How often do you cook?\n— ___", o:["Yes, I cook.","Twice a week.","In the kitchen."], a:1, e:"How often pede uma frequência."}
+  ]},
+  {id:"d11-order", type:"order", area:"writing", title:"Organize as frases", items:[{w:"I usually read before bed"},{w:"We sometimes go hiking on Sundays"},{w:"She loves painting"}]}
+ ]},
+
+{n:12, w:2, title:"At home", pt:"Em casa", min:14,
+ objective:"Descrever a sua casa e falar sobre tarefas domésticas.",
+ vocab:[
+  {en:"living room", ipa:"/ˈlɪvɪŋ ruːm/", pt:"sala de estar", ex:"There's a big sofa in the living room."},
+  {en:"kitchen", ipa:"/ˈkɪtʃɪn/", pt:"cozinha", ex:"The kitchen is small."},
+  {en:"bedroom", ipa:"/ˈbedruːm/", pt:"quarto", ex:"My apartment has two bedrooms."},
+  {en:"bathroom", ipa:"/ˈbæθruːm/", pt:"banheiro", ex:"The bathroom is next to the bedroom."},
+  {en:"fridge", ipa:"/frɪdʒ/", pt:"geladeira", ex:"The milk is in the fridge."},
+  {en:"do the dishes", ipa:"/duː ðə ˈdɪʃɪz/", pt:"lavar a louça", ex:"I do the dishes after dinner."},
+  {en:"do the laundry", ipa:"/duː ðə ˈlɔːndri/", pt:"lavar a roupa", ex:"I do the laundry on Saturdays."},
+  {en:"make the bed", ipa:"/meɪk ðə bed/", pt:"arrumar a cama", ex:"I make the bed every morning."}
+ ],
+ explain:`<ul><li><span class="en">There is</span> (There's) + singular: <span class="en">There is a sofa in the living room.</span></li>
+ <li><span class="en">There are</span> + plural: <span class="en">There are two bedrooms.</span></li>
+ <li>Negativa: <span class="en">There isn't a balcony.</span> / <span class="en">There aren't any plants.</span></li>
+ <li>Pergunta: <span class="en">Is there a garage?</span> / <span class="en">Are there any windows?</span></li></ul>
+ <p class="tip"><b>Tarefas:</b> dizemos <b>make</b> the bed (e não "do the bed"), mas <b>do</b> the dishes e <b>do</b> the laundry. Tirar o lixo: <b>take out the trash</b>.</p>`,
+ practice:{id:"d12-listen", type:"listening", title:"My apartment", intro:"Ouça a descrição do apartamento.",
+  script:[["Speaker","Welcome to my apartment! It's small, but I love it."],["Speaker","There is a living room with a big sofa and a lot of plants. There are two bedrooms."],["Speaker","The kitchen is small, but there is a new fridge. There isn't a bathtub in the bathroom, only a shower."],["Speaker","On Saturdays, I do the laundry and my roommate does the dishes."]],
+  items:[
+   {q:"How many bedrooms are there?", o:["One.","Two.","Three."], a:1, e:"\"There are two bedrooms.\""},
+   {q:"What is in the living room?", o:["A big sofa and a lot of plants.","A TV and a desk.","A bed."], a:0, e:"\"…a big sofa and a lot of plants.\""},
+   {q:"Is there a bathtub?", o:["Yes, there is.","No, there isn't.","Yes, there are two."], a:1, e:"\"There isn't a bathtub… only a shower.\""},
+   {q:"Who does the dishes on Saturdays?", o:["The speaker.","The roommate.","Nobody."], a:1, e:"\"…my roommate does the dishes.\""}
+  ]},
+ exercises:[
+  {id:"d12-fill", type:"fill", area:"writing", title:"Complete as frases", items:[
+   {q:"There ___ a sofa in the living room.", a:["is","'s"], e:"singular → There is."},
+   {q:"There ___ three chairs in the kitchen.", a:["are"], e:"plural → There are."},
+   {q:"___ there a balcony?", a:["is"], e:"Pergunta no singular: Is there…?"},
+   {q:"I ___ the bed every morning.", a:["make"], e:"make the bed = arrumar a cama."}
+  ]},
+  {id:"d12-match", type:"match", title:"Tarefas de casa", pairs:[["do the dishes","lavar a louça"],["do the laundry","lavar a roupa"],["make the bed","arrumar a cama"],["take out the trash","tirar o lixo"],["vacuum","passar aspirador"],["fridge","geladeira"]]}
+ ]},
+
+{n:13, w:2, title:"Movies and series", pt:"Filmes e séries", min:12,
+ objective:"Falar sobre filmes e séries e fazer uma recomendação.",
+ vocab:[
+  {en:"series", ipa:"/ˈsɪriːz/", pt:"série", ex:"I'm watching a new series."},
+  {en:"episode", ipa:"/ˈepɪsoʊd/", pt:"episódio", ex:"Each episode is thirty minutes long."},
+  {en:"season", ipa:"/ˈsiːzən/", pt:"temporada", ex:"The second season is better."},
+  {en:"plot", ipa:"/plɑːt/", pt:"enredo, história", ex:"The plot is very interesting."},
+  {en:"character", ipa:"/ˈkærəktər/", pt:"personagem", ex:"Who is your favorite character?"},
+  {en:"subtitles", ipa:"/ˈsʌbtaɪtəlz/", pt:"legendas", ex:"I watch series with English subtitles."},
+  {en:"spoiler", ipa:"/ˈspɔɪlər/", pt:"spoiler", ex:"No spoilers, please!"},
+  {en:"boring", ipa:"/ˈbɔːrɪŋ/", pt:"chato, entediante", ex:"The movie was long and boring."}
+ ],
+ explain:`<ul><li><span class="en">What kind of movies do you like?</span> — <span class="en">I like comedies / thrillers / documentaries.</span></li>
+ <li><span class="en">It's about…</span> — É sobre…: <span class="en">It's about two sisters in Paris.</span></li>
+ <li>Recomendar: <span class="en">You should watch…</span> — Você deveria assistir…</li></ul>
+ <p class="tip"><b>-ing x -ed:</b> o filme <b>is boring</b> (é chato); você <b>is bored</b> (está entediada). Do mesmo jeito: interesting / interested.</p>`,
+ practice:{id:"d13-write", type:"writing", title:"Minha recomendação", prompt:"Recomende um filme ou série (mínimo 25 palavras): diga o nome, sobre o que é e por que a pessoa deveria assistir.", min:25,
+  checklist:["Usei It's about…","Usei You should watch…","Dei pelo menos um motivo com because"],
+  model:"You should watch a Brazilian comedy series about a big family in Rio. It's about three sisters and their crazy neighbors. The episodes are short and the characters are very funny. I recommend it because it's light and fun."},
+ exercises:[
+  {id:"d13-mcq", type:"mcq", title:"Escolha a opção correta", items:[
+   {q:"The movie is very long and nothing happens. It's ___.", o:["boring","bored","exciting"], a:0, e:"O filme é boring (causa tédio)."},
+   {q:"I'm ___. Let's watch something!", o:["boring","bored","scary"], a:1, e:"Eu estou bored (sinto tédio)."},
+   {q:"\"Season\", em uma série, é:", o:["temporada","episódio","legenda"], a:0, e:"season = temporada."},
+   {q:"Don't tell me the ending! No ___, please.", o:["subtitles","spoilers","seasons"], a:1, e:"spoilers = revelar a história."},
+   {q:"— What's it about?\n— ___", o:["It's about two sisters in Paris.","It's at nine o'clock.","Yes, it is."], a:0, e:"What's it about? = É sobre o quê?"}
+  ]},
+  {id:"d13-order", type:"order", area:"writing", title:"Organize as frases", items:[{w:"You should watch this series"},{w:"It's about a family in Rio"}]}
+ ]},
+
+{n:14, w:2, title:"Weekly challenge", pt:"Desafio da semana", min:18,
+ objective:"Combinar o que você aprendeu na semana 2 em situações reais.",
+ vocab:[
+  {en:"the check", ipa:"/ðə tʃek/", pt:"a conta (EUA)", ex:"Could we have the check, please?"},
+  {en:"How much is it?", ipa:"/haʊ mʌtʃ ɪz ɪt/", pt:"Quanto custa?", ex:"How much is it with the discount?"},
+  {en:"boarding pass", ipa:"/ˈbɔːrdɪŋ pæs/", pt:"cartão de embarque", ex:"Have your boarding pass ready."},
+  {en:"enjoy", ipa:"/ɪnˈdʒɔɪ/", pt:"curtir, gostar de", ex:"I enjoy watching movies outside."},
+  {en:"on the corner", ipa:"/ɑːn ðə ˈkɔːrnər/", pt:"na esquina", ex:"There's a café on the corner."}
+ ],
+ explain:`<p>Hoje você vai juntar tudo: restaurante, compras, viagem, hobbies, casa e séries.</p>
+ <ul><li>Ouça um diálogo e identifique as informações principais.</li><li>Responda a perguntas variadas da semana.</li><li>Pratique em voz alta frases que você usaria em uma viagem.</li></ul>`,
+ practice:{id:"d14-listen", type:"listening", title:"A day in New York", intro:"Duas amigas planejam o dia. Ouça e responda.",
+  script:[["Amy","So, what's the plan for today?"],["Bia","First, let's have breakfast near the hotel. There's a nice café on the corner."],["Amy","Great. Then can we go shopping? I need a new jacket."],["Bia","Sure. And tonight, there's a movie in the park. It's free!"],["Amy","Perfect. I love watching movies outside."]],
+  items:[
+   {q:"Where do they have breakfast?", o:["At the hotel.","At a café on the corner.","In the park."], a:1, e:"\"There's a nice café on the corner.\""},
+   {q:"What does Amy need?", o:["A new jacket.","A ticket.","A passport."], a:0, e:"\"I need a new jacket.\""},
+   {q:"How much is the movie?", o:["Ten dollars.","It's free.","It's on sale."], a:1, e:"\"It's free!\""},
+   {q:"What does Amy love?", o:["Shopping.","Watching movies outside.","Cooking."], a:1, e:"\"I love watching movies outside.\""}
+  ]},
+ exercises:[
+  {id:"d14-mcq", type:"mcq", title:"Revisão da semana 2", items:[
+   {q:"How much ___ these sunglasses?", o:["is","are","do"], a:1, e:"plural → are."},
+   {q:"I'll ___ the pasta, please.", o:["have","having","to have"], a:0, e:"I'll + forma básica."},
+   {q:"___ a pharmacy near here?", o:["Is there","Are there","There is"], a:0, e:"Pergunta no singular: Is there…?"},
+   {q:"She enjoys ___.", o:["dance","dancing","to dancing"], a:1, e:"enjoy + -ing."},
+   {q:"I ___ the dishes after dinner.", o:["make","do","take"], a:1, e:"do the dishes."},
+   {q:"The series is great. You ___ watch it!", o:["should","are","do"], a:0, e:"You should… = você deveria…"}
+  ]},
+  {id:"d14-speak", type:"speaking", title:"Role-play: um dia de viagem", intro:"Imagine que você está viajando. Diga cada frase em voz alta.",
+   phrases:[["A table for one, please.","Uma mesa para uma pessoa."],["How much are these shoes?","Quanto custam estes sapatos?"],["Can I try it on?","Posso experimentar?"],["Where is the subway station?","Onde fica a estação de metrô?"],["I enjoy walking around new cities.","Gosto de caminhar por cidades novas."]],
+   questions:[{q:"What do you like doing when you travel?", s:"I like / I love / I enjoy + -ing…"}]}
+ ]},
+
+/* ---------------- WEEK 3 ---------------- */
+{n:15, w:3, title:"Talking about the past", pt:"Falando do passado", min:16,
+ objective:"Contar o que você fez usando o passado simples.",
+ vocab:[
+  {en:"yesterday", ipa:"/ˈjestərdeɪ/", pt:"ontem", ex:"I worked a lot yesterday."},
+  {en:"last weekend", ipa:"/læst ˈwiːkend/", pt:"no último fim de semana", ex:"What did you do last weekend?"},
+  {en:"ago", ipa:"/əˈɡoʊ/", pt:"atrás (tempo)", ex:"I moved here two years ago."},
+  {en:"went", ipa:"/went/", pt:"fui, foi (go)", ex:"We went to the beach."},
+  {en:"had", ipa:"/hæd/", pt:"tive, teve (have)", ex:"I had a great day."},
+  {en:"saw", ipa:"/sɔː/", pt:"vi, viu (see)", ex:"I saw a good movie."},
+  {en:"bought", ipa:"/bɔːt/", pt:"comprei, comprou (buy)", ex:"She bought a new phone."},
+  {en:"made", ipa:"/meɪd/", pt:"fiz, fez (make)", ex:"I made a cake."}
+ ],
+ explain:`<ul><li>Verbos regulares ganham <b>-ed</b>: work → <span class="en">worked</span>, watch → <span class="en">watched</span>, study → <span class="en">studied</span>, stop → <span class="en">stopped</span>.</li>
+ <li>Verbos irregulares mudam de forma: go → <span class="en">went</span>, have → <span class="en">had</span>, see → <span class="en">saw</span>, buy → <span class="en">bought</span>, eat → <span class="en">ate</span>, make → <span class="en">made</span>.</li>
+ <li>Negativa: <span class="en">didn't</span> + verbo na forma básica: <span class="en">I didn't go.</span></li>
+ <li>Pergunta: <span class="en">Did you</span> + forma básica: <span class="en">Did you see the message?</span></li></ul>
+ <p class="tip"><b>Pronúncia do -ed:</b> soa como /t/ em worked, watched; como /d/ em played, cleaned; e como /ɪd/ só depois de t ou d: wanted, needed.</p>`,
+ practice:{id:"d15-listen", type:"listening", title:"Last weekend", intro:"Ouça o relato e responda.",
+  script:[["Speaker","Last weekend was great. On Saturday, I went to the beach with my sister."],["Speaker","We had lunch at a small restaurant and we ate fish. In the evening, I watched a movie at home."],["Speaker","On Sunday, I didn't go out. I stayed home, cooked pasta and called my parents."]],
+  items:[
+   {q:"Who went to the beach with the speaker?", o:["Their sister.","Their parents.","Nobody."], a:0, e:"\"…I went to the beach with my sister.\""},
+   {q:"What did they eat for lunch?", o:["Pasta.","Fish.","Chicken."], a:1, e:"\"…we ate fish.\""},
+   {q:"What did the speaker do on Saturday evening?", o:["Watched a movie at home.","Went to the cinema.","Cooked pasta."], a:0, e:"\"In the evening, I watched a movie at home.\""},
+   {q:"Did the speaker go out on Sunday?", o:["Yes, they did.","No, they didn't.","Yes, to the beach."], a:1, e:"\"On Sunday, I didn't go out.\""}
+  ]},
+ exercises:[
+  {id:"d15-fill", type:"fill", area:"writing", title:"Complete no passado", intro:"Use o verbo entre parênteses.", items:[
+   {q:"Yesterday I ___ (go) to the supermarket.", a:["went"], e:"go → went (irregular)."},
+   {q:"We ___ (watch) a series last night.", a:["watched"], e:"watch → watched (regular)."},
+   {q:"She ___ (study) English yesterday.", a:["studied"], e:"study → studied (y vira i)."},
+   {q:"I didn't ___ (see) the message.", a:["see"], e:"Depois de didn't, o verbo fica na forma básica."},
+   {q:"They ___ (buy) a new car last year.", a:["bought"], e:"buy → bought (irregular)."},
+   {q:"Last week, I ___ (have) a lot of work.", a:["had"], e:"have → had (irregular)."}
+  ]},
+  {id:"d15-mcq", type:"mcq", title:"Perguntas e negativas", items:[
+   {q:"___ you go to work yesterday?", o:["Do","Did","Were"], a:1, e:"Pergunta no passado: Did you…?"},
+   {q:"I ___ like the movie.", o:["didn't","not","wasn't"], a:0, e:"Negativa: didn't + forma básica."},
+   {q:"Em qual verbo o -ed soa como /ɪd/?", o:["worked","played","wanted"], a:2, e:"/ɪd/ só depois de t ou d: wanted."},
+   {q:"I saw her two days ___.", o:["ago","last","yesterday"], a:0, e:"two days ago = dois dias atrás."}
+  ]}
+ ]},
+
+{n:16, w:3, title:"Making plans", pt:"Fazendo planos", min:14,
+ objective:"Fazer planos, convidar alguém e aceitar ou recusar convites.",
+ vocab:[
+  {en:"tonight", ipa:"/təˈnaɪt/", pt:"hoje à noite", ex:"What are you doing tonight?"},
+  {en:"tomorrow", ipa:"/təˈmɑːroʊ/", pt:"amanhã", ex:"I'm going to call you tomorrow."},
+  {en:"free", ipa:"/friː/", pt:"livre, disponível", ex:"Are you free on Saturday?"},
+  {en:"busy", ipa:"/ˈbɪzi/", pt:"ocupado(a)", ex:"Sorry, I'm busy tonight."},
+  {en:"invite", ipa:"/ɪnˈvaɪt/", pt:"convidar", ex:"I want to invite you to my party."},
+  {en:"Let's…", ipa:"/lets/", pt:"Vamos…", ex:"Let's meet at the café."},
+  {en:"Sounds great!", ipa:"/saʊndz ɡreɪt/", pt:"Parece ótimo!", ex:"Dinner on Friday? Sounds great!"}
+ ],
+ explain:`<ul><li>Planos: <span class="en">be going to</span> + verbo: <span class="en">I'm going to visit my parents.</span> <span class="en">Are you going to travel?</span></li>
+ <li>Convidar: <span class="en">Let's</span> + verbo (<span class="en">Let's go to the beach!</span>), <span class="en">How about</span> + -ing (<span class="en">How about watching a movie?</span>), <span class="en">Would you like to</span> + verbo.</li>
+ <li>Aceitar: <span class="en">Sounds great!</span> / <span class="en">I'd love to.</span> · Recusar: <span class="en">Sorry, I can't. I'm busy on Friday.</span></li></ul>
+ <p class="tip"><b>Compromissos marcados</b> também usam o presente contínuo: "I'm meeting Ana tomorrow" (já está combinado).</p>`,
+ practice:{id:"d16-speak", type:"speaking", title:"Combinando um almoço", intro:"Ouça o diálogo e pratique as frases em voz alta.",
+  dialogue:[["Ana","Are you free on Saturday?"],["Leo","Yes, I am. Why?"],["Ana","How about having lunch at the new Italian restaurant?"],["Leo","Sounds great! What time?"],["Ana","Let's meet at one."],["Leo","Perfect. See you on Saturday!"]],
+  phrases:[["Are you free on Saturday?","Você está livre no sábado?"],["How about having lunch together?","Que tal almoçarmos juntas?"],["Sounds great! What time?","Ótimo! Que horas?"],["Sorry, I can't. I'm busy.","Desculpe, não posso. Estou ocupada."]],
+  questions:[{q:"What are you going to do this weekend?", s:"I'm going to …"},{q:"Would you like to have coffee tomorrow?", s:"I'd love to! / Sorry, I can't. I'm busy."}]},
+ exercises:[
+  {id:"d16-mcq", type:"mcq", title:"Escolha a opção correta", items:[
+   {q:"I ___ going to visit my grandmother.", o:["am","is","do"], a:0, e:"I am going to…"},
+   {q:"How about ___ a movie tonight?", o:["watch","watching","to watch"], a:1, e:"How about + -ing."},
+   {q:"Let's ___ at the café.", o:["meet","meeting","to meet"], a:0, e:"Let's + forma básica."},
+   {q:"Para recusar com educação:", o:["No.","Sorry, I can't. I'm busy tonight.","I don't want you."], a:1, e:"Desculpe + motivo."},
+   {q:"— Would you like to come?\n— ___", o:["I'd love to!","I like.","Yes, I would like come."], a:0, e:"I'd love to! = Adoraria!"}
+  ]},
+  {id:"d16-order", type:"order", area:"writing", title:"Organize as perguntas", items:[{w:"What are you going to do tonight"},{w:"Are you free on Saturday"},{w:"Let's meet at one"}]}
+ ]},
+
+{n:17, w:3, title:"Expressing opinions", pt:"Dando opinião", min:14,
+ objective:"Dar opinião, concordar e discordar com educação.",
+ vocab:[
+  {en:"I think", ipa:"/aɪ θɪŋk/", pt:"eu acho", ex:"I think it's a good idea."},
+  {en:"in my opinion", ipa:"/ɪn maɪ əˈpɪnjən/", pt:"na minha opinião", ex:"In my opinion, the book is better."},
+  {en:"agree", ipa:"/əˈɡriː/", pt:"concordar", ex:"I agree with you."},
+  {en:"disagree", ipa:"/ˌdɪsəˈɡriː/", pt:"discordar", ex:"Sorry, I disagree."},
+  {en:"I'm not sure", ipa:"/aɪm nɑːt ʃʊr/", pt:"não tenho certeza", ex:"I'm not sure about that."},
+  {en:"because", ipa:"/bɪˈkɔːz/", pt:"porque", ex:"I like it because it's simple."},
+  {en:"actually", ipa:"/ˈæktʃuəli/", pt:"na verdade", ex:"Actually, I prefer tea."}
+ ],
+ explain:`<ul><li>Opinião: <span class="en">I think…</span> / <span class="en">In my opinion,…</span></li>
+ <li>Concordar e discordar: <span class="en">I agree.</span> / <span class="en">I disagree.</span> / <span class="en">I see your point, but…</span></li>
+ <li><span class="en">agree</span> já é verbo: diga "I agree", e não "I'm agree".</li>
+ <li>Para opinião negativa, o mais natural é <span class="en">I don't think it's a good idea</span> (em vez de "I think it isn't…").</li></ul>
+ <p class="tip"><b>Falso cognato:</b> <b>actually</b> = na verdade. "Atualmente" em inglês é <b>currently</b> ou <b>nowadays</b>.</p>`,
+ practice:{id:"d17-write", type:"writing", title:"Qual é a sua opinião?", prompt:"Is it better to study English a little every day or a lot once a week? Dê sua opinião com pelo menos um motivo (mínimo 30 palavras).", min:30,
+  checklist:["Usei I think ou In my opinion","Expliquei com because","Usei agree, disagree ou I'm not sure"],
+  model:"In my opinion, it's better to study a little every day. I think short practice is easier to keep because I'm busy during the week. Some people study a lot on Saturdays, and I see their point, but I don't think it works for me."},
+ exercises:[
+  {id:"d17-mcq", type:"mcq", title:"Escolha a opção correta", items:[
+   {q:"I ___ with you.", o:["am agree","agree","agreeing"], a:1, e:"agree é verbo: I agree."},
+   {q:"\"Actually\" significa:", o:["atualmente","na verdade","atualizado"], a:1, e:"Atualmente = currently / nowadays."},
+   {q:"Qual é a forma mais natural?", o:["I don't think it's expensive.","I think it isn't expensive.","I not think it's expensive."], a:0, e:"Em inglês, a negação costuma ficar em think: I don't think…"},
+   {q:"Qual é a forma mais educada de discordar?", o:["You're wrong.","I see your point, but I disagree.","No, no, no."], a:1, e:"Reconhecer o ponto do outro suaviza a discordância."},
+   {q:"In my opinion, ___ is important to rest.", o:["it","this is","—"], a:0, e:"Em inglês a frase precisa de sujeito: it is important…"}
+  ]},
+  {id:"d17-order", type:"order", area:"writing", title:"Organize as frases", items:[{w:"In my opinion it is a good idea"},{w:"I don't think so"}]}
+ ]},
+
+{n:18, w:3, title:"Listening challenge", pt:"Desafio de listening", min:16,
+ objective:"Entender mensagens e avisos curtos, identificando informações específicas.",
+ vocab:[
+  {en:"message", ipa:"/ˈmesɪdʒ/", pt:"mensagem", ex:"I left a message for you."},
+  {en:"appointment", ipa:"/əˈpɔɪntmənt/", pt:"consulta, horário marcado", ex:"I have a dentist appointment."},
+  {en:"call back", ipa:"/kɔːl bæk/", pt:"retornar a ligação", ex:"Please call me back."},
+  {en:"announcement", ipa:"/əˈnaʊnsmənt/", pt:"anúncio, aviso", ex:"Listen to the announcement."},
+  {en:"departure", ipa:"/dɪˈpɑːrtʃər/", pt:"partida, embarque", ex:"The departure time is 6:45."},
+  {en:"boarding", ipa:"/ˈbɔːrdɪŋ/", pt:"embarcando", ex:"Flight 413 is now boarding."}
+ ],
+ explain:`<p>Estratégias para entender áudios curtos:</p>
+ <ul><li>Leia as perguntas <b>antes</b> de ouvir: você já sabe o que procurar.</li>
+ <li>Preste atenção em números, horários, nomes e lugares.</li>
+ <li>Você não precisa entender todas as palavras. Ouça de novo quantas vezes quiser.</li></ul>
+ <p class="tip"><b>Números parecidos:</b> em <b>thirTEEN</b> (13) a força está no final; em <b>THIRty</b> (30), no início. O mesmo vale para fifteen/fifty.</p>`,
+ practice:{id:"d18-listen1", type:"listening", title:"A voicemail", intro:"Uma mensagem de voz de uma clínica. Leia as perguntas antes de ouvir.",
+  script:[["Carol","Hi, this is Carol from Bright Dental. I'm calling about your appointment on Thursday."],["Carol","Unfortunately, the dentist can't see you at ten thirty. Can you come at two fifteen instead?"],["Carol","Please call me back at 555-308-2291. Thanks, bye!"]],
+  items:[
+   {q:"Where does Carol work?", o:["At a dental clinic.","At a hotel.","At a school."], a:0, e:"\"…Carol from Bright Dental.\""},
+   {q:"What day is the appointment?", o:["Tuesday.","Thursday.","Friday."], a:1, e:"\"…your appointment on Thursday.\""},
+   {q:"What's the new time?", o:["10:30","2:15","2:50"], a:1, e:"\"Can you come at two fifteen instead?\""},
+   {q:"What does Carol want?", o:["A call back.","An email.","A payment."], a:0, e:"\"Please call me back…\""}
+  ]},
+ exercises:[
+  {id:"d18-listen2", type:"listening", title:"Airport announcement", intro:"Agora um aviso no aeroporto.",
+   script:[["Announcer","Attention, please. Flight 413 to Chicago is now boarding at gate fifteen."],["Announcer","Passengers in groups one and two, please have your boarding pass and passport ready."],["Announcer","Flight 207 to Miami is delayed. The new departure time is 6:45 p.m. Thank you."]],
+   items:[
+    {q:"Where is flight 413 going?", o:["Miami.","Chicago.","Denver."], a:1, e:"\"Flight 413 to Chicago…\""},
+    {q:"Which gate?", o:["Fifty.","Fifteen.","Five."], a:1, e:"\"…at gate fifteen.\""},
+    {q:"What's the problem with flight 207?", o:["It's cancelled.","It's delayed.","It's full."], a:1, e:"\"Flight 207 to Miami is delayed.\""},
+    {q:"What's the new departure time?", o:["6:45 p.m.","6:15 p.m.","7:45 p.m."], a:0, e:"\"The new departure time is 6:45 p.m.\""}
+   ]},
+  {id:"d18-numbers", type:"fill", title:"Ouça e escreva o número", intro:"Toque no botão de áudio de cada item e escreva o número em algarismos.", items:[
+   {say:"thirteen", q:"Número: ___", a:["13","thirteen"], e:"thirteen = 13 (força no final)."},
+   {say:"thirty", q:"Número: ___", a:["30","thirty"], e:"thirty = 30 (força no início)."},
+   {say:"fifteen", q:"Número: ___", a:["15","fifteen"], e:"fifteen = 15."},
+   {say:"fifty", q:"Número: ___", a:["50","fifty"], e:"fifty = 50."}
+  ]}
+ ]},
+
+{n:19, w:3, title:"Real-life conversation", pt:"Conversa de verdade", min:14,
+ objective:"Manter uma conversa e pedir ajuda quando não entender.",
+ vocab:[
+  {en:"repeat", ipa:"/rɪˈpiːt/", pt:"repetir", ex:"Could you repeat that, please?"},
+  {en:"slowly", ipa:"/ˈsloʊli/", pt:"devagar", ex:"Could you speak more slowly?"},
+  {en:"mean", ipa:"/miːn/", pt:"significar", ex:"What does this word mean?"},
+  {en:"spell", ipa:"/spel/", pt:"soletrar", ex:"How do you spell your name?"},
+  {en:"I didn't catch that", ipa:"/aɪ ˈdɪdənt kætʃ ðæt/", pt:"não entendi (o que você disse)", ex:"Sorry, I didn't catch that."},
+  {en:"How's it going?", ipa:"/haʊz ɪt ˈɡoʊɪŋ/", pt:"Como vão as coisas?", ex:"Hey! How's it going?"}
+ ],
+ explain:`<p>Não entender faz parte da conversa. O importante é saber pedir ajuda:</p>
+ <ul><li><span class="en">Sorry, could you repeat that?</span> — Pode repetir?</li>
+ <li><span class="en">Could you speak more slowly, please?</span> — Pode falar mais devagar?</li>
+ <li><span class="en">What does "cozy" mean?</span> — O que significa "cozy"?</li>
+ <li><span class="en">How do you say "saudade" in English?</span> — Como se diz…?</li>
+ <li><span class="en">How do you spell that?</span> — Como se soletra?</li></ul>
+ <p class="tip"><b>Mantenha a conversa viva:</b> And you? · Really? · That's interesting! · Me too!</p>`,
+ practice:{id:"d19-speak", type:"speaking", title:"Ligando para um hotel", intro:"Ouça o diálogo. Depois pratique as falas da hóspede em voz alta.",
+  dialogue:[["Receptionist","Good morning, Sunset Hotel. How can I help you?"],["Guest","Hi! I'd like to book a room for two nights."],["Receptionist","Sure. What's your name, please?"],["Guest","Mariana Alves."],["Receptionist","How do you spell your last name?"],["Guest","A-L-V-E-S."],["Receptionist","Thank you. The room is one hundred and twenty dollars per night."],["Guest","Sorry, could you repeat that, please?"],["Receptionist","Of course. One hundred and twenty dollars per night."]],
+  phrases:[["I'd like to book a room for two nights.","Gostaria de reservar um quarto por duas noites."],["Sorry, could you repeat that, please?","Desculpe, pode repetir?"],["Could you speak more slowly, please?","Pode falar mais devagar?"],["How do you spell that?","Como se soletra?"]],
+  questions:[{q:"How do you spell your name?", s:"Soletre seu nome em inglês: A (ei), E (í), I (ai)…"},{q:"How's it going?", s:"Not bad, thanks! And you?"}]},
+ exercises:[
+  {id:"d19-mcq", type:"mcq", title:"O que você diria?", items:[
+   {q:"Você não entendeu o que a pessoa disse:", o:["Sorry, I didn't catch that.","What?! Speak English!","I don't understand nothing."], a:0, e:"I didn't catch that = não entendi."},
+   {q:"Para perguntar o significado de \"cozy\":", o:["What means cozy?","What does \"cozy\" mean?","What is mean cozy?"], a:1, e:"Estrutura: What does … mean?"},
+   {q:"Para pedir que falem mais devagar:", o:["Could you speak more slowly, please?","Could you speak more slow, please?","Can you slowly speak?"], a:0, e:"slowly (advérbio) modifica o verbo speak."},
+   {q:"\"How do you spell that?\" pede para você:", o:["soletrar","repetir","traduzir"], a:0, e:"spell = soletrar."},
+   {q:"— How's it going?\n— ___", o:["Not bad, thanks!","It's going to the beach.","I'm going."], a:0, e:"How's it going? = Como vão as coisas?"}
+  ]},
+  {id:"d19-order", type:"order", area:"writing", title:"Organize as perguntas", items:[{w:"Could you repeat that please"},{w:"What does this word mean"},{w:"How do you spell your name"}]}
+ ]},
+
+{n:20, w:3, title:"Writing challenge", pt:"Desafio de escrita", min:20,
+ objective:"Escrever mensagens curtas, claras e organizadas em inglês.",
+ vocab:[
+  {en:"first", ipa:"/fɜːrst/", pt:"primeiro", ex:"First, we had breakfast."},
+  {en:"then", ipa:"/ðen/", pt:"depois, então", ex:"Then we went to the park."},
+  {en:"after that", ipa:"/ˈæftər ðæt/", pt:"depois disso", ex:"After that, we watched a movie."},
+  {en:"finally", ipa:"/ˈfaɪnəli/", pt:"por fim", ex:"Finally, we went home."},
+  {en:"so", ipa:"/soʊ/", pt:"então, por isso", ex:"It was cold, so I stayed home."},
+  {en:"but", ipa:"/bʌt/", pt:"mas", ex:"I like tea, but I don't like coffee."},
+  {en:"Best wishes", ipa:"/best ˈwɪʃɪz/", pt:"Abraços, felicidades", ex:"Best wishes, Julia"}
+ ],
+ explain:`<p>Uma boa mensagem curta tem quatro partes:</p>
+ <ul><li><b>Saudação:</b> <span class="en">Hi Ana,</span> (informal) · <span class="en">Dear Ms. Lima,</span> (formal)</li>
+ <li><b>Motivo</b> da mensagem</li><li><b>Detalhes</b>, organizados com <span class="en">first, then, after that, finally</span></li>
+ <li><b>Despedida:</b> <span class="en">See you soon!</span> · <span class="en">Best wishes,</span> · <span class="en">Best regards,</span></li></ul>
+ <p class="tip"><b>Letra maiúscula:</b> em inglês, o pronome <b>I</b>, os dias da semana e os meses sempre começam com maiúscula: I, Monday, December.</p>`,
+ practice:{id:"d20-mcq", type:"mcq", area:"writing", title:"Qual frase está correta?", items:[
+  {q:"Escolha a frase correta:", o:["i love december.","I love December.","I love december."], a:1, e:"I e December com maiúscula."},
+  {q:"Escolha a frase correta:", o:["She don't like coffee.","She doesn't like coffee.","She doesn't likes coffee."], a:1, e:"she + doesn't + forma básica."},
+  {q:"Escolha a frase correta:", o:["I went to the beach yesterday.","I go to the beach yesterday.","I goed to the beach yesterday."], a:0, e:"go → went (passado irregular)."},
+  {q:"Escolha a frase correta:", o:["My birthday is on monday.","My birthday is on Monday.","my birthday is on Monday."], a:1, e:"Dias da semana com maiúscula."},
+  {q:"Escolha a frase correta:", o:["I'm agree with you.","I agree with you.","I am agree with you."], a:1, e:"agree é verbo."}
+ ]},
+ exercises:[
+  {id:"d20-fill", type:"fill", area:"writing", title:"Complete com o conector", intro:"Use so, but, because ou finally.", items:[
+   {q:"I was tired, ___ I went to bed early.", a:["so"], e:"so = por isso (consequência)."},
+   {q:"I like tea, ___ I don't like coffee.", a:["but"], e:"but = mas (contraste)."},
+   {q:"She is happy ___ she passed the test.", a:["because"], e:"because = porque (motivo)."},
+   {q:"___, we said goodbye and went home.", a:["finally"], e:"finally = por fim."}
+  ]},
+  {id:"d20-write", type:"writing", title:"Mensagem para uma amiga", prompt:"Escreva uma mensagem (mínimo 50 palavras) para uma amiga contando como foi seu fim de semana. Use first, then, after that e finally, e termine com uma despedida.", min:50,
+   checklist:["Comecei com uma saudação (Hi …,)","Usei first, then, after that e finally","Usei verbos no passado","Terminei com uma despedida"],
+   model:"Hi Carla,\nHow are you? My weekend was great! First, I had breakfast with my family. Then we went to a street market and I bought some fruit. After that, we had lunch at my grandmother's house. Finally, in the evening, I watched a movie and went to bed early. See you soon!\nBest wishes,\nJulia"}
+ ]},
+
+{n:21, w:3, title:"Final challenge", pt:"Desafio final", min:22,
+ objective:"Mostrar tudo o que você praticou em 21 dias.",
+ vocab:[
+  {en:"actually", ipa:"/ˈæktʃuəli/", pt:"na verdade", ex:"Actually, it was easier than I thought."},
+  {en:"I'd love to", ipa:"/aɪd lʌv tuː/", pt:"eu adoraria", ex:"Dinner on Friday? I'd love to!"},
+  {en:"New Year's Eve", ipa:"/nuː jɪrz iːv/", pt:"véspera de Ano-Novo", ex:"What are you doing on New Year's Eve?"},
+  {en:"fireworks", ipa:"/ˈfaɪərwɜːrks/", pt:"fogos de artifício", ex:"We watched the fireworks on the beach."},
+  {en:"proud", ipa:"/praʊd/", pt:"orgulhoso(a)", ex:"I'm proud of my progress."}
+ ],
+ explain:`<p>Você chegou ao último dia. Em 21 dias você praticou:</p>
+ <ul><li><b>Semana 1:</b> apresentações, rotina, comida, descrições e música.</li>
+ <li><b>Semana 2:</b> restaurante, compras, viagem, hobbies, casa e séries.</li>
+ <li><b>Semana 3:</b> passado, planos, opiniões, listening, conversa e escrita.</li></ul>
+ <p class="tip"><b>Para continuar depois do desafio:</b> 10 minutos por dia, séries com legenda em inglês, uma música nova por semana e três frases por dia em um diário.</p>`,
+ practice:{id:"d21-listen", type:"listening", title:"A message from a friend", intro:"Sua amiga mandou um áudio. Ouça e responda.",
+  script:[["Friend","Hey! I'm so happy you finished the challenge!"],["Friend","So, what are you going to do on New Year's Eve? I'm going to have dinner with my family, and after that we're going to watch the fireworks on the beach."],["Friend","Do you want to come? Let me know by Friday!"]],
+  items:[
+   {q:"Why is your friend happy?", o:["You finished the challenge.","It's her birthday.","She got a new job."], a:0, e:"\"I'm so happy you finished the challenge!\""},
+   {q:"What is she going to do after dinner?", o:["Go to bed.","Watch the fireworks on the beach.","Travel to Chile."], a:1, e:"\"…we're going to watch the fireworks on the beach.\""},
+   {q:"When should you answer?", o:["By Friday.","On New Year's Eve.","Tomorrow morning."], a:0, e:"\"Let me know by Friday!\""}
+  ]},
+ exercises:[
+  {id:"d21-mcq", type:"mcq", title:"Desafio final: 8 perguntas", items:[
+   {q:"I'm ___ engineer.", o:["a","an","—"], a:1, e:"an antes de som de vogal."},
+   {q:"He ___ breakfast at seven.", o:["have","has","having"], a:1, e:"he + has."},
+   {q:"Could we have the ___, please? (para pagar, nos EUA)", o:["check","menu","tip"], a:0, e:"the check = a conta."},
+   {q:"How much ___ these jeans?", o:["is","are","does"], a:1, e:"plural → are."},
+   {q:"Yesterday I ___ a great movie.", o:["see","saw","seed"], a:1, e:"see → saw."},
+   {q:"How about ___ dinner together?", o:["have","having","to have"], a:1, e:"How about + -ing."},
+   {q:"I ___ with you. It's a great idea.", o:["agree","am agree","agreeing"], a:0, e:"I agree."},
+   {q:"Sorry, I didn't ___ that. Could you repeat it?", o:["catch","take","hear to"], a:0, e:"I didn't catch that = não entendi."}
+  ]},
+  {id:"d21-write", type:"writing", title:"Responda à sua amiga", prompt:"Responda ao áudio da sua amiga (mínimo 40 palavras): aceite ou recuse o convite, explique por quê e conte uma coisa que você aprendeu no desafio.", min:40,
+   checklist:["Aceitei (I'd love to!) ou recusei com educação (Sorry, I can't…)","Expliquei com because","Usei going to para falar de um plano","Contei uma coisa que aprendi"],
+   model:"Hi! Thank you so much! I'd love to come. I'm going to have dinner with my parents early, so I can meet you at the beach at eleven. In this challenge, I learned to ask for help in English: \"Sorry, could you repeat that?\" I'm proud of my progress! See you on Friday!"},
+  {id:"d21-speak", type:"speaking", title:"Seu minuto final", intro:"Fale por cerca de 1 minuto sobre você, usando as perguntas como roteiro. Se quiser, grave no seu celular para comparar com o Dia 1.",
+   phrases:[["Hi, my name is … and I'm from …","Oi, meu nome é … e sou de …"],["I usually … in the morning.","Eu geralmente … de manhã."],["Last weekend, I …","No último fim de semana, eu …"],["Next year, I'm going to …","No ano que vem, eu vou …"],["In my opinion, English is …","Na minha opinião, o inglês é …"]],
+   questions:[{q:"What did you learn in this challenge?", s:"I learned to … / I learned that …"},{q:"What are you going to do next?", s:"I'm going to …"}]}
+ ]}
+];
+
+/* =====================================================================
+   2. ESTADO E PERSISTÊNCIA
+   - Progresso: localStorage (sempre) + db por participante, quando a
+     conta permite (progress/<id>).
+   - Configuração da professora (bloqueios, edições, áudios): db
+     compartilhado em config/*, só editoras escrevem.
+   ===================================================================== */
+const LS_KEY = "dec-english-progress-v1";
+const LS_REG = "dec-english-admin-registry-v1";
+const ls = {
+  get(k){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : null; }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+const fresh = () => ({v:1, name:"", acts:{}, done:{}, study:[], learned:{}, updatedAt:0});
+let S = Object.assign(fresh(), ls.get(LS_KEY) || {});
+let CFG = {locked:{}, edits:{}, daily:false, start:"2026-12-01"};
+let AUDIO = {};
+const DRAFT = {};
+const RT = {db:null, user:null, uid:null, tts:null, assets:null, downloads:null, canEdit:false, remote:"local", adminTab:"overview"};
+
+const todayISO = () => { const d = new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); };
+function save(){
+  S.updatedAt = Date.now();
+  ls.set(LS_KEY, S);
+  queueRemote();
+}
+function markStudy(){ const t = todayISO(); if(!S.study.includes(t)){ S.study.push(t); S.study.sort(); } }
+
+let remoteTimer = null, remoteBusy = false, remoteAgain = false;
+function queueRemote(){
+  if(!RT.db || !RT.uid) return;
+  clearTimeout(remoteTimer);
+  remoteTimer = setTimeout(pushRemote, 1200);
+}
+async function pushRemote(){
+  if(remoteBusy){ remoteAgain = true; return; }
+  remoteBusy = true;
+  try{
+    await RT.db.doc("progress/"+RT.uid).set({state:S, name:S.name||"", completed:completedCount(), points:points(), lastActive:Date.now()});
+    RT.remote = "synced";
+  }catch(e){ RT.remote = "local"; }
+  remoteBusy = false;
+  if(remoteAgain){ remoteAgain = false; pushRemote(); }
+}
+
+/* =====================================================================
+   3. LÓGICA DE PROGRESSO E GAMIFICAÇÃO
+   ===================================================================== */
+const dayActs = d => [d.practice, ...d.exercises];
+const ALL_ACTS = DAYS.flatMap(d => dayActs(d).map(a => ({act:a, day:d})));
+const actById = id => ALL_ACTS.find(x => x.act.id === id);
+const A = id => S.acts[id] || null;
+
+function isDone(act){
+  const s = A(act.id); if(!s) return false;
+  if(act.type === "speaking") return (s.practiced||[]).length >= act.phrases.length;
+  if(act.type === "writing") return !!s.text;
+  if(act.type === "cards") return !!s.done;
+  return !!s.checked;
+}
+const isStarted = act => !!A(act.id);
+function dayState(d){
+  if(S.done[d.n]) return "done";
+  if(isLocked(d)) return "locked";
+  if(dayActs(d).some(isStarted)) return "progress";
+  return "open";
+}
+function isLocked(d){
+  if(CFG.locked && CFG.locked[d.n]) return true;
+  if(CFG.daily && CFG.start){
+    const start = new Date(CFG.start+"T00:00:00"); const rel = new Date(start); rel.setDate(start.getDate()+d.n-1);
+    if(new Date() < rel) return true;
+  }
+  return false;
+}
+function releaseDate(d){
+  if(!(CFG.daily && CFG.start)) return null;
+  const start = new Date(CFG.start+"T00:00:00"); const rel = new Date(start); rel.setDate(start.getDate()+d.n-1);
+  return rel;
+}
+const completedCount = () => Object.keys(S.done).length;
+function points(){
+  let p = 0;
+  for(const {act} of ALL_ACTS){
+    const s = A(act.id); if(!s) continue;
+    if(s.first) p += s.first.c * 10;
+    if(act.type === "writing" && s.text) p += 20;
+    if(act.type === "speaking" && isDone(act)) p += 20;
+    if(act.type === "cards" && s.done) p += 10;
+  }
+  p += completedCount() * 50;
+  p += Object.keys(S.learned).length * 2;
+  return p;
+}
+function streaks(){
+  const set = new Set(S.study); const days = [...set].sort();
+  let best = 0, run = 0, prev = null;
+  for(const d of days){
+    const cur = new Date(d+"T12:00:00");
+    if(prev && Math.round((cur - prev)/864e5) === 1) run++; else run = 1;
+    best = Math.max(best, run); prev = cur;
+  }
+  let current = 0; const c = new Date(); c.setHours(12,0,0,0);
+  const iso = x => x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0");
+  if(!set.has(iso(c))) c.setDate(c.getDate()-1);
+  while(set.has(iso(c))){ current++; c.setDate(c.getDate()-1); }
+  return {current, best};
+}
+function nextDay(){
+  return DAYS.find(d => !S.done[d.n] && !isLocked(d)) || null;
+}
+const ALL_WORDS = (() => {
+  const seen = new Map();
+  DAYS.forEach(d => d.vocab.forEach(v => { const k = v.en.toLowerCase(); if(!seen.has(k)) seen.set(k, {...v, key:k, day:d.n, week:d.w}); }));
+  return [...seen.values()];
+})();
+const BADGES = [
+  {id:"first", title:"Primeiro passo", desc:"Conclua a sua primeira missão.", test:() => completedCount() >= 1},
+  {id:"streak3", title:"Ritmo de três", desc:"Estude em 3 dias seguidos.", test:() => streaks().best >= 3},
+  {id:"d7", title:"Conquista de 7 dias", desc:"Conclua 7 missões.", test:() => completedCount() >= 7},
+  {id:"d14", title:"Conquista de 14 dias", desc:"Conclua 14 missões.", test:() => completedCount() >= 14},
+  {id:"d21", title:"21 dias completos", desc:"Conclua todas as 21 missões.", test:() => completedCount() >= 21},
+  {id:"perfect", title:"Pontaria perfeita", desc:"Acerte tudo de primeira em um exercício com 4 ou mais questões.", test:() => ALL_ACTS.some(({act}) => { const s=A(act.id); return s && s.first && s.first.t >= 4 && s.first.c === s.first.t; })},
+  {id:"ears", title:"Bons ouvidos", desc:"Conclua todas as atividades de listening.", test:() => ALL_ACTS.filter(x=>x.act.type==="listening").every(x=>isDone(x.act))},
+  {id:"words", title:"30 palavras", desc:"Marque 30 palavras como aprendidas.", test:() => Object.keys(S.learned).length >= 30},
+  {id:"writer", title:"Escrita em movimento", desc:"Envie 5 produções escritas.", test:() => ALL_ACTS.filter(x=>x.act.type==="writing" && isDone(x.act)).length >= 5}
+];
+const CHEERS = [
+  "Mais um dia de inglês em movimento. Continue assim!",
+  "Pequenas missões, grandes resultados. Até amanhã!",
+  "Você está construindo um hábito. Isso vale muito.",
+  "Missão cumprida! Seu inglês agradece.",
+  "Cada frase dita em voz alta conta. Parabéns!",
+  "Mais perto da linha de chegada. Keep going!"
+];
+
+/* =====================================================================
+   4. UTILITÁRIOS
+   ===================================================================== */
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s||"").toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?;:"“”]/g,"").replace(/\s+/g," ").trim();
+function seeded(str){ let h = 2166136261; for(const ch of str){ h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h>>>0) % 10000)/10000; }; }
+function shuffle(arr, seed){ const r = seeded(seed); const a = arr.slice(); for(let i=a.length-1;i>0;i--){ const j = Math.floor(r()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function shuffleNotSame(arr, seed){ let a = shuffle(arr, seed); let k=0; while(a.length>1 && a.every((x,i)=>x===arr[i]) && k<5){ a = shuffle(arr, seed+k); k++; } return a; }
+const dayTitle = d => (CFG.edits && CFG.edits[d.n] && CFG.edits[d.n].title) || d.title;
+const dayObjective = d => (CFG.edits && CFG.edits[d.n] && CFG.edits[d.n].objective) || d.objective;
+const words = t => (String(t).trim().match(/[A-Za-zÀ-ÿ0-9'’-]+/g) || []).length;
+function toast(msg){ const el = document.createElement("div"); el.className="toast"; el.setAttribute("role","status"); el.textContent = msg; document.body.appendChild(el); setTimeout(()=>el.remove(), 2600); }
+
+const I = {
+  home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>',
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
+  cards:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12"/></svg>',
+  ear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>',
+  mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+  pen:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>',
+  award:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 21l5-2.5L17 21l-1.5-7"/></svg>',
+  spark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M6 6l12 12M18 6 6 18"/></svg>',
+  admin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>',
+  user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+  play:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>',
+  stop:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+  speaker:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>',
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>',
+  x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  lock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  arrowR:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  arrowL:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
+  info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>',
+  dot:'<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4" fill="currentColor"/></svg>',
+  flame:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4 0-7-2.7-7-6.5 0-3 2-5 3.5-6.5.3 2 1.3 3 2.5 3.5C11 8 12 5 14.5 3c.3 3 5.5 5.5 5.5 11.5 0 3.8-3.5 6.5-8 6.5z"/></svg>'
+};
+
+/* =====================================================================
+   5. ÁUDIO (pronúncia e listening)
+   Usa a voz do Claude (tts) quando disponível; senão, a síntese de voz
+   do navegador. Sem nenhuma das duas, os botões ficam ocultos.
+   ===================================================================== */
+const VOICES = ["buttery","airy","glassy","rounded"];
+let speakingKey = null, RATE = 1;
+const canSpeak = () => !!RT.tts || ("speechSynthesis" in window);
+async function speak(lines, key){
+  // lines: [[speaker, text], ...] ou string
+  if(typeof lines === "string") lines = [["", lines]];
+  if(speakingKey === key){ stopSpeak(); return; }
+  stopSpeak();
+  speakingKey = key; paintSpeaking();
+  const speakers = [...new Set(lines.map(l=>l[0]))];
+  try{
+    if(RT.tts){
+      await RT.tts.speak(lines.map(([sp,t]) => ({text:t, voice:VOICES[speakers.indexOf(sp) % VOICES.length], language:"en", rate:RATE})));
+    }else if("speechSynthesis" in window){
+      await new Promise((res) => {
+        let i = 0;
+        const next = () => {
+          if(speakingKey !== key || i >= lines.length) return res();
+          const u = new SpeechSynthesisUtterance(lines[i][1]); u.lang = "en-US"; u.rate = RATE * 0.95;
+          const vs = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang));
+          if(vs.length) u.voice = vs[speakers.indexOf(lines[i][0]) % vs.length];
+          u.onend = () => { i++; next(); }; u.onerror = () => res();
+          speechSynthesis.speak(u);
+        };
+        next();
+      });
+    }
+  }catch(e){}
+  if(speakingKey === key){ speakingKey = null; paintSpeaking(); }
+}
+function stopSpeak(){
+  speakingKey = null;
+  try{ if(RT.tts) RT.tts.stop(); }catch(e){}
+  try{ if("speechSynthesis" in window) speechSynthesis.cancel(); }catch(e){}
+  paintSpeaking();
+}
+function paintSpeaking(){
+  document.querySelectorAll("[data-say-key]").forEach(b => {
+    const on = b.dataset.sayKey === speakingKey;
+    b.classList.toggle("speaking", on);
+    if(b.dataset.label){ b.innerHTML = (on ? I.stop : I.play) + " " + (on ? "Parar" : esc(b.dataset.label)); }
+  });
+}
+const sayBtn = (text, key, label) => canSpeak()
+  ? `<button type="button" class="say" data-action="say" data-text="${esc(text)}" data-say-key="${esc(key)}" aria-label="Ouvir: ${esc(text)}">${I.speaker}</button>` : "";
+
+/* =====================================================================
+   6. COMPONENTES DE ATIVIDADE (reutilizáveis em dias e áreas)
+   ===================================================================== */
+function actHeader(act, extra=""){
+  const s = A(act.id);
+  const badge = isDone(act) ? `<span class="chip ok">${I.check} Concluída</span>` : (s ? `<span class="chip wine">Em andamento</span>` : "");
+  return `<div class="act-head"><div><h3>${esc(act.title)}</h3>${act.intro?`<p>${esc(act.intro)}</p>`:""}</div><div class="row">${extra}${badge}</div></div>`;
+}
+function renderActivity(act){
+  const r = {mcq:rMcq, listening:rListening, fill:rFill, match:rMatch, order:rOrder, speaking:rSpeaking, writing:rWriting, cards:rCards}[act.type];
+  return `<div class="act card pad" id="act-${act.id}" data-act="${act.id}">${r(act)}</div>`;
+}
+function rerender(id){
+  const el = document.getElementById("act-"+id); const x = actById(id);
+  if(el && x){ el.outerHTML = renderActivity(x.act); }
+  document.querySelectorAll("[data-act='"+id+"']").forEach(()=>{});
+  refreshDayFooter();
+}
+function draft(id){ return DRAFT[id] || (DRAFT[id] = {ans:{}, ord:{}}); }
+
+function footer(act, ready, s){
+  if(!s || !s.checked){
+    return `<div class="act-foot"><span class="muted" style="font-size:.86rem">${ready?"Tudo pronto para verificar.":"Responda todas as questões para verificar."}</span>
+      <button class="btn btn-primary" type="button" data-action="check" data-id="${act.id}" ${ready?"":"disabled"}>Verificar respostas</button></div>`;
+  }
+  const msg = s.c === s.t ? "Excelente! Tudo certo." : (s.c >= s.t/2 ? "Bom trabalho! Revise o gabarito." : "Continue tentando. O gabarito ajuda!");
+  return `<div class="act-foot"><div class="score"><b class="num">${s.c}/${s.t}</b> ${esc(msg)}</div>
+    <div class="row"><button class="btn btn-ghost btn-sm" type="button" data-action="reveal" data-id="${act.id}" aria-expanded="${!!s.revealed}">${s.revealed?"Ocultar gabarito":"Ver gabarito"}</button>
+    <button class="btn btn-ghost btn-sm" type="button" data-action="retry" data-id="${act.id}">Refazer</button></div></div>`;
+}
+function fbLine(ok, text){
+  return `<div class="fb ${ok?"ok":"bad"}">${ok?I.check:I.x}<span>${ok?"Correto.":"Ainda não."} ${esc(text||"")}</span></div>`;
+}
+
+/* --- Múltipla escolha --- */
+function mcqItems(act){
+  const s = A(act.id); const d = draft(act.id); const ans = s && s.checked ? s.ans : d.ans;
+  return `<div class="items">${act.items.map((it,i)=>{
+    const chosen = ans[i]; const checked = s && s.checked; const ok = checked && chosen === it.a;
+    return `<div class="item ${checked?(ok?"is-ok":"is-bad"):""}">
+      <div class="q">${esc(it.q)}</div>
+      <div class="opts" role="group" aria-label="Questão ${i+1}">${it.o.map((o,j)=>{
+        let cls = ""; if(checked){ if(j===it.a && (ok || s.revealed)) cls="right"; else if(j===chosen && !ok) cls="wrong"; }
+        return `<button type="button" class="opt ${cls}" data-action="pick" data-id="${act.id}" data-i="${i}" data-j="${j}" aria-pressed="${chosen===j}" ${checked?"disabled":""}><span class="mk"></span><span>${esc(o)}</span></button>`;
+      }).join("")}</div>
+      ${checked ? fbLine(ok, ok ? it.e : (s.revealed ? "Resposta: "+it.o[it.a]+". "+it.e : "Tente rever a explicação ou veja o gabarito.")) : ""}
+    </div>`;}).join("")}</div>`;
+}
+function rMcq(act){
+  const s = A(act.id); const d = draft(act.id);
+  const ready = act.items.every((_,i)=> d.ans[i] !== undefined);
+  return actHeader(act) + mcqItems(act) + footer(act, ready, s) + keyBox(act, s);
+}
+function keyBox(act, s){
+  if(!s || !s.checked || !s.revealed) return "";
+  let rows = "";
+  if(act.type==="mcq"||act.type==="listening") rows = act.items.map(it=>`<li><b>${esc(it.o[it.a])}</b> — ${esc(it.e)}</li>`).join("");
+  if(act.type==="fill") rows = act.items.map(it=>`<li><b>${esc(it.a[0])}</b> — ${esc(it.e)}</li>`).join("");
+  if(act.type==="match") rows = act.pairs.map(p=>`<li><b>${esc(p[0])}</b> = ${esc(p[1])}</li>`).join("");
+  if(act.type==="order") rows = act.items.map(it=>`<li><b>${esc(it.w)}.</b></li>`).join("");
+  return `<div class="answer-key"><h4>Gabarito</h4><ol>${rows}</ol></div>`;
+}
+
+/* --- Listening --- */
+function rListening(act){
+  const s = A(act.id); const d = draft(act.id);
+  const ready = act.items.every((_,i)=> d.ans[i] !== undefined);
+  const plays = (s && s.plays) || d.plays || 0;
+  const au = AUDIO[act.id];
+  const lines = act.script;
+  const player = `<div class="player">
+    ${au ? `<audio controls preload="none" src="/_blob/${esc(au.asset)}" data-action-audio="${act.id}"></audio><p class="plays">Áudio gravado pela professora.</p>`
+         : `<div class="placeholder">${I.info}<span>O áudio gravado pela professora será inserido aqui. Enquanto isso, você pode ouvir uma versão sintetizada do texto.</span></div>`}
+    <div class="player-row">
+      ${canSpeak() ? `<button type="button" class="btn btn-soft btn-sm" data-action="listen" data-id="${act.id}" data-say-key="L-${act.id}" data-label="${au?"Ouvir versão sintetizada":"Ouvir áudio"}">${I.play} ${au?"Ouvir versão sintetizada":"Ouvir áudio"}</button>
+      <div class="seg" role="group" aria-label="Velocidade"><button type="button" data-action="rate" data-rate="1" aria-pressed="${RATE===1}">Normal</button><button type="button" data-action="rate" data-rate="0.8" aria-pressed="${RATE!==1}">Devagar</button></div>` : (au ? "" : `<span class="plays">A síntese de voz não está disponível neste navegador.</span>`)}
+      <span class="plays num" id="plays-${act.id}">${plays ? `Ouvido ${plays} ${plays===1?"vez":"vezes"}` : "Ouça quantas vezes quiser"}</span>
+    </div></div>`;
+  const transcript = s && s.checked
+    ? `<details class="transcript" ${s.revealed?"open":""}><summary><b>Transcrição</b> (liberada após a tentativa)</summary>${lines.map(l=>`<p><span class="sp">${esc(l[0])}:</span>${esc(l[1])}</p>`).join("")}</details>`
+    : `<p class="honest">A transcrição é liberada depois que você verificar as respostas.</p>`;
+  return actHeader(act) + player + mcqItems(act) + footer(act, ready, s) + transcript + keyBox(act, s);
+}
+
+/* --- Completar --- */
+function rFill(act){
+  const s = A(act.id); const d = draft(act.id); const checked = s && s.checked;
+  const ans = checked ? s.ans : d.ans;
+  const items = act.items.map((it,i)=>{
+    const val = ans[i] || ""; const ok = checked && it.a.some(a => norm(a) === norm(val));
+    const parts = it.q.split("___");
+    const input = `<input type="text" id="in-${act.id}-${i}" data-fill="${act.id}" data-i="${i}" value="${esc(val)}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Resposta ${i+1}" class="${checked?(ok?"ok":"bad"):""}" ${checked?"readonly":""}>`;
+    const say = it.say ? (canSpeak() ? sayBtn(it.say, "F-"+act.id+"-"+i) : `<span class="chip">Áudio indisponível: "${esc(it.say)}"</span>`) : "";
+    return `<div class="item ${checked?(ok?"is-ok":"is-bad"):""}"><div class="sentence">${say}<span class="q" style="display:contents"></span>${esc(parts[0])}${input}${esc(parts[1]||"")}</div>
+      ${checked ? fbLine(ok, ok ? it.e : (s.revealed ? "Resposta: "+it.a[0]+". "+it.e : "Confira a explicação ou veja o gabarito.")) : ""}</div>`;
+  }).join("");
+  const ready = act.items.every((_,i)=> (d.ans[i]||"").trim());
+  return actHeader(act) + `<div class="items">${items}</div>` + footer(act, ready, s) + keyBox(act, s);
+}
+
+/* --- Associação --- */
+function rMatch(act){
+  const s = A(act.id); const d = draft(act.id); const checked = s && s.checked;
+  const ans = checked ? s.ans : d.ans;
+  const opts = shuffle(act.pairs.map(p=>p[1]), act.id);
+  const rows = act.pairs.map((p,i)=>{
+    const val = ans[i]; const ok = checked && val === p[1];
+    return `<div class="item ${checked?(ok?"is-ok":"is-bad"):""}"><div class="match-row"><label for="m-${act.id}-${i}" style="font-weight:600">${esc(p[0])}</label>
+      <select id="m-${act.id}-${i}" data-match="${act.id}" data-i="${i}" ${checked?"disabled":""}><option value="">Escolha…</option>${opts.map(o=>`<option value="${esc(o)}" ${val===o?"selected":""}>${esc(o)}</option>`).join("")}</select></div>
+      ${checked ? fbLine(ok, ok ? "" : (s.revealed ? p[0]+" = "+p[1] : "")) : ""}</div>`;
+  }).join("");
+  const ready = act.pairs.every((_,i)=> d.ans[i]);
+  return actHeader(act) + `<div class="items">${rows}</div>` + footer(act, ready, s) + keyBox(act, s);
+}
+
+/* --- Ordenar palavras --- */
+function rOrder(act){
+  const s = A(act.id); const d = draft(act.id); const checked = s && s.checked;
+  const rows = act.items.map((it,i)=>{
+    const toks = it.w.split(" ");
+    const order = shuffleNotSame(toks.map((_,k)=>k), act.id+i);
+    const built = checked ? (s.ans[i]||[]) : (d.ord[i]||[]);
+    const sentence = built.map(k=>toks[k]).join(" ");
+    const ok = checked && norm(sentence) === norm(it.w);
+    return `<div class="item ${checked?(ok?"is-ok":"is-bad"):""}">
+      <div class="built" aria-label="Sua frase">${built.length?built.map((k,pos)=>`<button type="button" class="tok" data-action="unpick" data-id="${act.id}" data-i="${i}" data-pos="${pos}" ${checked?"disabled":""}>${esc(toks[k])}</button>`).join(""):`<span class="muted" style="font-size:.86rem;align-self:center">Toque nas palavras abaixo</span>`}</div>
+      ${checked?"":`<div class="bank">${order.filter(k=>!built.includes(k)).map(k=>`<button type="button" class="tok" data-action="tok" data-id="${act.id}" data-i="${i}" data-k="${k}">${esc(toks[k])}</button>`).join("")}</div>`}
+      ${checked ? fbLine(ok, ok ? "" : (s.revealed ? "Resposta: "+it.w+"." : "")) : ""}</div>`;
+  }).join("");
+  const ready = act.items.every((it,i)=> (d.ord[i]||[]).length === it.w.split(" ").length);
+  return actHeader(act) + `<div class="items">${rows}</div>` + footer(act, ready, s) + keyBox(act, s);
+}
+
+/* --- Speaking --- */
+function rSpeaking(act){
+  const s = A(act.id) || {}; const pr = s.practiced || [];
+  const au = AUDIO[act.id];
+  const dlg = act.dialogue ? `<div class="dialogue">${(()=>{ const sp=[...new Set(act.dialogue.map(l=>l[0]))]; return act.dialogue.map(l=>`<div class="line ${sp.indexOf(l[0])%2?"b":""}"><div class="bubble"><small>${esc(l[0])}</small>${esc(l[1])}</div></div>`).join(""); })()}</div>
+     ${canSpeak()?`<div class="row"><button type="button" class="btn btn-soft btn-sm" data-action="listen" data-id="${act.id}" data-say-key="L-${act.id}" data-label="Ouvir o diálogo">${I.play} Ouvir o diálogo</button></div>`:""}` : "";
+  const teacher = au ? `<div class="player"><p class="plays">Modelo gravado pela professora</p><audio controls preload="none" src="/_blob/${esc(au.asset)}"></audio></div>`
+    : `<div class="placeholder">${I.info}<span>Espaço reservado para a gravação-modelo da professora.</span></div>`;
+  const phrases = act.phrases.map((p,i)=>`<div class="phrase ${pr.includes(i)?"is-done":""}">${sayBtn(p[0], "S-"+act.id+"-"+i) || `<span></span>`}<div><div class="en">${esc(p[0])}</div><div class="pt">${esc(p[1])}</div></div>
+     <button type="button" class="check" data-action="practiced" data-id="${act.id}" data-i="${i}" aria-pressed="${pr.includes(i)}">${I.check} ${pr.includes(i)?"Pratiquei":"Marcar como praticada"}</button></div>`).join("");
+  const qs = (act.questions||[]).map((q,i)=>`<div class="prompt-q"><div class="row" style="justify-content:space-between"><b>${esc(q.q)}</b>${sayBtn(q.q,"Q-"+act.id+"-"+i)}</div>
+     <details><summary class="muted" style="font-size:.86rem;cursor:pointer">Ver modelo de resposta</summary><p style="margin-top:6px">${esc(q.s)}</p></details></div>`).join("");
+  return actHeader(act, `<span class="chip">${pr.length}/${act.phrases.length} praticadas</span>`) + dlg + teacher +
+    `<div class="items" style="gap:8px">${phrases}</div>` +
+    (qs ? `<div class="block-label" style="margin:4px 0 0"><span class="k">e</span><h2>Responda em voz alta</h2></div><div class="items" style="gap:8px">${qs}</div>` : "") +
+    `<p class="honest">Esta versão não faz reconhecimento de voz: você marca as frases que praticou. Uma boa dica é gravar a sua voz no celular e comparar com o modelo.</p>`;
+}
+
+/* --- Writing --- */
+function rWriting(act){
+  const s = A(act.id); const d = draft(act.id);
+  const text = s && s.text ? s.text : (d.text || "");
+  const n = words(text);
+  if(s && s.text){
+    return actHeader(act) + `<p><b>Proposta:</b> ${esc(act.prompt)}</p>
+      <div class="transcript"><b>Seu texto</b><p style="white-space:pre-wrap">${esc(s.text)}</p><span class="wc num">${words(s.text)} palavras</span></div>
+      <div><b style="font-size:.9rem">Autoavaliação</b><ul class="checklist" style="margin-top:8px">${act.checklist.map((c,i)=>`<li><label><input type="checkbox" data-action="selfcheck" data-id="${act.id}" data-i="${i}" ${(s.self||[]).includes(i)?"checked":""}> ${esc(c)}</label></li>`).join("")}</ul></div>
+      <div><b style="font-size:.9rem">Modelo de resposta</b><p class="model" style="margin-top:8px;white-space:pre-wrap">${esc(act.model)}</p></div>
+      <p class="honest">A correção automática de textos livres não está disponível nesta versão. Use o modelo e a autoavaliação para revisar.</p>
+      <div class="act-foot"><span></span><button type="button" class="btn btn-ghost btn-sm" data-action="rewrite" data-id="${act.id}">Reescrever</button></div>`;
+  }
+  return actHeader(act) + `<p><b>Proposta:</b> ${esc(act.prompt)}</p>
+    <label class="sr" for="w-${act.id}">Seu texto</label>
+    <textarea id="w-${act.id}" data-write="${act.id}" placeholder="Write here…">${esc(text)}</textarea>
+    <div class="act-foot"><span class="wc num ${n>=act.min?"ok":""}" id="wc-${act.id}">${n} de ${act.min} palavras mínimas</span>
+    <button type="button" class="btn btn-primary" data-action="submitw" data-id="${act.id}" ${n>=act.min?"":"disabled"}>Enviar e ver modelo</button></div>`;
+}
+
+/* --- Flashcards --- */
+const CARD_POS = {};
+function rCards(act){
+  const day = actById(act.id).day; const list = day.vocab;
+  return actHeader(act) + deckHTML(act.id, list, true);
+}
+function deckHTML(deckId, list, isDay){
+  if(!list.length) return `<div class="empty">Nenhuma palavra neste filtro.</div>`;
+  const st = CARD_POS[deckId] || (CARD_POS[deckId] = {i:0, flipped:false, seen:{}});
+  if(st.i >= list.length) st.i = 0;
+  const w = list[st.i]; const k = w.en.toLowerCase(); const learned = !!S.learned[k];
+  st.seen[st.i] = st.seen[st.i] || st.flipped;
+  const allSeen = list.every((_,i)=>st.seen[i]);
+  const s = isDay ? A(deckId) : null;
+  return `<div class="deck">
+    <button type="button" class="flash ${st.flipped?"flipped":""}" data-action="flip" data-deck="${deckId}" aria-label="Virar card: ${esc(w.en)}">
+      <div class="flash-in">
+        <div class="face front">${learned?`<span class="chip ok learned-flag">${I.check} Aprendida</span>`:""}<span class="w">${esc(w.en)}</span><span class="ipa">${esc(w.ipa)}</span><span class="hint">Toque para virar</span></div>
+        <div class="face back"><span class="w">${esc(w.pt)}</span><span class="ex">"${esc(w.ex)}"</span><span class="hint">Toque para voltar</span></div>
+      </div>
+    </button>
+    <div class="deck-controls">
+      <button type="button" class="icon-btn" data-action="cardnav" data-deck="${deckId}" data-d="-1" aria-label="Card anterior">${I.arrowL}</button>
+      <span class="num muted" style="min-width:60px;text-align:center">${st.i+1} / ${list.length}</span>
+      <button type="button" class="icon-btn" data-action="cardnav" data-deck="${deckId}" data-d="1" aria-label="Próximo card">${I.arrowR}</button>
+    </div>
+    <div class="row" style="justify-content:center">
+      ${sayBtn(w.en, "C-"+deckId)}
+      <button type="button" class="btn ${learned?"btn-soft":"btn-ghost"} btn-sm" data-action="learn" data-key="${esc(k)}" data-deck="${deckId}" aria-pressed="${learned}">${learned?I.check+" Aprendida":"Marcar como aprendida"}</button>
+    </div>
+    ${isDay ? (s && s.done ? `<span class="chip ok">${I.check} Revisão concluída</span>` :
+      `<button type="button" class="btn btn-primary" data-action="cardsdone" data-id="${deckId}" ${allSeen?"":"disabled"}>${allSeen?"Concluir revisão":"Vire todos os cards para concluir ("+Object.values(st.seen).filter(Boolean).length+"/"+list.length+")"}</button>`) : ""}
+  </div>`;
+}
+
+/* =====================================================================
+   7. TELAS
+   ===================================================================== */
+const ROUTES = [
+  {id:"home", label:"Início", icon:"home"},
+  {id:"challenges", label:"Desafios", icon:"cal"},
+  {id:"vocabulary", label:"Vocabulary", icon:"cards"},
+  {id:"listening", label:"Listening", icon:"ear"},
+  {id:"speaking", label:"Speaking", icon:"mic"},
+  {id:"writing", label:"Writing", icon:"pen"},
+  {id:"achievements", label:"Conquistas", icon:"award"}
+];
+function route(){
+  const h = (location.hash || "#home").slice(1);
+  const m = h.match(/^day-(\d{1,2})$/);
+  if(m){ const n = +m[1]; if(n>=1 && n<=21) return {id:"day", n}; }
+  if(h === "admin") return {id: RT.canEdit ? "admin" : "home"};
+  if(h === "practice" || ROUTES.some(r=>r.id===h)) return {id:h};
+  return {id:"home"};
+}
+function renderNav(r){
+  const active = r.id === "day" ? "challenges" : r.id;
+  const items = ROUTES.slice();
+  if(RT.canEdit) items.push({id:"admin", label:"Professora", icon:"admin"});
+  document.getElementById("nav").innerHTML = items.map(x=>`<a href="#${x.id}" ${active===x.id?'aria-current="page"':""}>${I[x.icon]}<span>${x.label}</span></a>`).join("");
+  const tab = [ROUTES[0], ROUTES[1], ROUTES[2], {id:"practice", label:"Prática", icon:"mic"}, ROUTES[6]];
+  const tabActive = ["listening","speaking","writing","practice"].includes(active) ? "practice" : active;
+  document.getElementById("tabbar").innerHTML = tab.map(x=>`<a href="#${x.id}" ${tabActive===x.id?'aria-current="page"':""}>${I[x.icon]}<span>${x.label}</span></a>`).join("");
+  document.getElementById("profileBtn").innerHTML = I.user;
+}
+let lastRouteKey = "";
+function render(){
+  const r = route();
+  renderNav(r);
+  const v = document.getElementById("view");
+  const html = ({home:vHome, challenges:vChallenges, day:vDay, vocabulary:vVocab, listening:vListening, speaking:vSpeaking, writing:vWriting, achievements:vAchievements, practice:vPractice, admin:vAdmin}[r.id])(r);
+  v.innerHTML = html;
+  const key = r.id + (r.n||"");
+  if(key !== lastRouteKey){ window.scrollTo(0,0); v.style.animation="none"; void v.offsetWidth; v.style.animation=""; lastRouteKey = key; }
+  document.title = r.id === "day" ? "Dia " + r.n + " · December English Challenge" : "December English Challenge";
+  if(r.id === "admin") afterAdminRender();
+}
+
+function greeting(){ const h = new Date().getHours(); return h < 12 ? "Good morning" : (h < 18 ? "Good afternoon" : "Good evening"); }
+function ring(pct){
+  const R = 34, C = 2*Math.PI*R;
+  return `<svg class="ring" viewBox="0 0 84 84" role="img" aria-label="${pct}% concluído"><circle class="track" cx="42" cy="42" r="${R}"/><circle class="bar" cx="42" cy="42" r="${R}" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${(C*(1-pct/100)).toFixed(1)}" transform="rotate(-90 42 42)"/><text x="42" y="49" text-anchor="middle">${pct}%</text></svg>`;
+}
+function calendar(){
+  return `<div class="cal">${WEEKS.map(w=>`<div class="cal-week"><div><h3>Semana ${w.n}</h3><p class="muted">${esc(w.title)}</p></div>
+    <div class="tiles">${DAYS.filter(d=>d.w===w.n).map(tile).join("")}</div></div>`).join("")}
+    <div class="legend"><span><i></i>Disponível</span><span><i class="l-prog"></i>Em andamento</span><span><i class="l-done"></i>Concluído</span><span><i class="l-lock"></i>Bloqueado</span></div></div>`;
+}
+function tile(d){
+  const st = dayState(d);
+  const stIcon = st==="done" ? I.check : st==="locked" ? I.lock : st==="progress" ? I.dot : "";
+  const label = `Dia ${d.n}: ${dayTitle(d)} — ${({done:"concluído",locked:"bloqueado",progress:"em andamento",open:"disponível"})[st]}`;
+  const cls = {done:"done", locked:"locked", progress:"progress-st", open:""}[st];
+  if(st === "locked") return `<span class="tile ${cls}" role="img" aria-label="${esc(label)}"><span class="n">${d.n}</span>${stIcon?`<span class="st">${stIcon}</span>`:""}<span class="t">${esc(dayTitle(d))}</span></span>`;
+  return `<a class="tile ${cls}" href="#day-${d.n}" aria-label="${esc(label)}" title="${esc(dayTitle(d))}"><span class="n">${d.n}</span>${stIcon?`<span class="st">${stIcon}</span>`:""}<span class="t">${esc(dayTitle(d))}</span></a>`;
+}
+
+function vHome(){
+  const done = completedCount(); const pct = Math.round(done/21*100); const st = streaks(); const nd = nextDay();
+  const name = S.name ? esc(S.name) : "";
+  const msg = done === 0 ? "Sua primeira missão leva cerca de 12 minutos. Que tal começar agora?" :
+              done === 21 ? "Você completou os 21 dias. Seu certificado de participação está pronto!" :
+              done >= 14 ? "Reta final! Você já está usando o inglês de verdade." :
+              done >= 7 ? "Uma semana inteira de inglês em movimento. Continue!" : "Bom ritmo. Um pouquinho por dia faz diferença.";
+  const ndActs = nd ? dayActs(nd) : [];
+  const ndDone = ndActs.filter(isDone).length;
+  return `
+  <section class="hero">
+    <div class="welcome">
+      <span class="eyebrow">December English Challenge · 21 dias</span>
+      <h1>${greeting()}${name?`, <em>${name}</em>`:""}.</h1>
+      <p>${esc(msg)}</p>
+      <div class="row">
+        ${nd ? `<a class="btn btn-primary" href="#day-${nd.n}">${done||ndDone?"Continuar desafio":"Começar desafio"} ${I.arrowR}</a>` : `<a class="btn btn-primary" href="#achievements">Ver meu certificado ${I.arrowR}</a>`}
+        <a class="btn btn-ghost" href="#challenges">Ver os 21 dias</a>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="card ring-card">${ring(pct)}<div style="display:flex;flex-direction:column;gap:4px"><b style="font-size:1rem">Progresso geral</b><span class="muted num" style="font-size:.88rem">${done} de 21 missões concluídas</span></div></div>
+      <div class="card stat"><b class="num">${done}</b><span>dias concluídos</span></div>
+      <div class="card stat"><b class="num">${st.current}</b><span>${st.current===1?"dia seguido":"dias seguidos"} de estudo</span></div>
+      <div class="card stat"><b class="num">${points()}</b><span>pontos</span></div>
+      <div class="card stat"><b class="num">${BADGES.filter(b=>b.test()).length}/${BADGES.length}</b><span>medalhas</span></div>
+    </div>
+  </section>
+  ${nd ? `<section class="card pad next">
+    <div class="daynum"><small>Próxima missão</small>${nd.n}</div>
+    <div style="min-width:0;display:flex;flex-direction:column;gap:6px"><h2 style="font-size:1.45rem">${esc(dayTitle(nd))}</h2><p class="muted">${esc(dayObjective(nd))}</p>
+      <div class="row"><span class="chip">${I.clock} ${nd.min} min</span><span class="chip">${ndDone}/${ndActs.length} atividades</span><span class="chip">Semana ${nd.w}</span></div></div>
+    <a class="btn btn-primary" href="#day-${nd.n}">Continuar desafio ${I.arrowR}</a>
+  </section>` : ""}
+  <section class="card pad" style="display:flex;flex-direction:column;gap:18px">
+    <div class="section-head"><div><span class="eyebrow">Calendário</span><h2>Seus 21 dias</h2></div><a href="#challenges" class="btn btn-ghost btn-sm">Lista completa</a></div>
+    ${calendar()}
+  </section>`;
+}
+
+function vChallenges(){
+  return `<div class="section-head"><div><span class="eyebrow">Desafios</span><h1 style="font-size:2.2rem">Os 21 dias</h1></div><span class="muted num">${completedCount()}/21 concluídos</span></div>
+  ${WEEKS.map(w=>`<section style="display:flex;flex-direction:column;gap:12px"><div><span class="eyebrow">Semana ${w.n}</span><h2 style="font-size:1.5rem">${esc(w.title)}</h2><p class="muted">${esc(w.goal)}</p></div>
+    <div class="list">${DAYS.filter(d=>d.w===w.n).map(d=>{
+      const st = dayState(d); const acts = dayActs(d); const dn = acts.filter(isDone).length; const rel = releaseDate(d);
+      const chip = st==="done"?`<span class="chip ok">${I.check} Concluído</span>`:st==="locked"?`<span class="chip">${I.lock} ${rel&&new Date()<rel?"Libera em "+rel.toLocaleDateString("pt-BR",{day:"2-digit",month:"short"}):"Bloqueado"}</span>`:st==="progress"?`<span class="chip wine">Em andamento · ${dn}/${acts.length}</span>`:`<span class="chip">Disponível</span>`;
+      const inner = `<span class="n">${d.n}</span><div class="mission-body"><h3>${esc(dayTitle(d))}</h3><p>${esc(d.pt)} · ${d.min} min</p>${chip}</div>`;
+      return st==="locked" ? `<div class="card mission locked" aria-disabled="true">${inner}</div>` : `<a class="card mission" href="#day-${d.n}">${inner}</a>`;
+    }).join("")}</div></section>`).join("")}`;
+}
+
+function vDay(r){
+  const d = DAYS[r.n-1];
+  if(isLocked(d) && !RT.canEdit){
+    const rel = releaseDate(d);
+    return `<div class="card pad empty" style="padding:48px">${I.lock.replace("<svg","<svg width='36' height='36'")}<h2>Dia ${d.n} ainda está bloqueado</h2><p>${rel&&new Date()<rel?"Esta missão será liberada em "+rel.toLocaleDateString("pt-BR",{day:"2-digit",month:"long"})+".":"A professora vai liberar esta missão em breve."}</p><a class="btn btn-primary" href="#home">Voltar ao início</a></div>`;
+  }
+  const acts = dayActs(d); const allDone = acts.every(isDone); const done = !!S.done[d.n];
+  const steps = [["obj","Objetivo"],["vocab","Vocabulário"],["exp","Explicação"],["prac","Prática"],["ex","Exercícios"],["fin","Concluir"]];
+  const stepDone = {obj:true, vocab:true, exp:true, prac:isDone(d.practice), ex:d.exercises.every(isDone), fin:done};
+  const prev = DAYS[r.n-2], next = DAYS[r.n];
+  return `
+  ${isLocked(d) ? `<div class="notice">${I.info}<span>Você está vendo um dia bloqueado porque é editora deste app. Participantes não conseguem abri-lo.</span></div>` : ""}
+  <header class="day-head">
+    <div class="big num">${String(d.n).padStart(2,"0")}</div>
+    <div><span class="eyebrow">Semana ${d.w} · ${esc(WEEKS[d.w-1].title)}</span><h1>${esc(dayTitle(d))}</h1>
+      <div class="meta"><span class="chip">${esc(d.pt)}</span><span class="chip">${I.clock} ${d.min} min</span>${done?`<span class="chip ok">${I.check} Missão concluída</span>`:`<span class="chip wine">${acts.filter(isDone).length}/${acts.length} atividades</span>`}</div></div>
+  </header>
+  <div class="day-layout">
+    <nav class="steps" aria-label="Etapas da missão">${steps.map(([k,l],i)=>`<a href="#day-${d.n}" data-action="jump" data-target="b-${k}" class="${stepDone[k]?"is-done":""}"><span class="dot">${stepDone[k]?I.check.replace('stroke-width="2.4"','stroke-width="3" width="12" height="12"'):i+1}</span>${l}</a>`).join("")}</nav>
+    <div class="blocks">
+      <section class="block card pad objective" id="b-obj"><div><div class="block-label"><span class="k">1</span><h2>Objetivo de aprendizagem</h2></div><p>${esc(dayObjective(d))}</p></div><span class="chip">${I.clock} ${d.min} min</span></section>
+      <section class="block" id="b-vocab"><div class="block-label"><span class="k">2</span><h2>Vocabulário em contexto</h2></div>
+        <div class="vocab">${d.vocab.map((v,i)=>`<div class="word"><div class="word-top"><div><div class="en">${esc(v.en)}</div><div class="ipa">${esc(v.ipa)}</div></div>${sayBtn(v.en+". "+v.ex, "V-"+d.n+"-"+i)}</div><div class="pt">${esc(v.pt)}</div><div class="ex">${esc(v.ex)}</div></div>`).join("")}</div></section>
+      <section class="block card pad" id="b-exp"><div class="block-label"><span class="k">3</span><h2>Explicação</h2></div><div class="prose">${d.explain}</div></section>
+      <section class="block" id="b-prac"><div class="block-label"><span class="k">4</span><h2>Prática</h2></div>${renderActivity(d.practice)}</section>
+      <section class="block" id="b-ex"><div class="block-label"><span class="k">5</span><h2>Exercícios interativos</h2></div><div style="display:flex;flex-direction:column;gap:18px">${d.exercises.map(renderActivity).join("")}</div></section>
+      <section class="block card pad" id="b-fin" style="display:flex;flex-direction:column;gap:14px"><div class="block-label" style="margin:0"><span class="k">6</span><h2>Concluir missão</h2></div><div id="day-footer">${dayFooter(d)}</div></section>
+      <div class="row" style="justify-content:space-between">
+        ${prev?`<a class="btn btn-ghost btn-sm" href="#day-${prev.n}">${I.arrowL} Dia ${prev.n}</a>`:"<span></span>"}
+        ${next?`<a class="btn btn-ghost btn-sm" href="#day-${next.n}">Dia ${next.n} ${I.arrowR}</a>`:`<a class="btn btn-ghost btn-sm" href="#achievements">Conquistas ${I.arrowR}</a>`}
+      </div>
+    </div>
+  </div>`;
+}
+function dayFooter(d){
+  const acts = dayActs(d); const n = acts.filter(isDone).length; const allDone = n === acts.length;
+  if(S.done[d.n]) return `<p>Você concluiu esta missão em ${new Date(S.done[d.n]).toLocaleDateString("pt-BR",{day:"2-digit",month:"long"})}. Pode voltar e refazer as atividades quando quiser.</p>
+    <div class="row">${DAYS[d.n] ? `<a class="btn btn-primary" href="#day-${d.n+1}">Ir para o Dia ${d.n+1} ${I.arrowR}</a>` : `<a class="btn btn-primary" href="#achievements">Ver certificado ${I.arrowR}</a>`}<a class="btn btn-ghost" href="#home">Voltar ao início</a></div>`;
+  return `<div class="progress" aria-hidden="true"><i style="width:${Math.round(n/acts.length*100)}%"></i></div>
+    <p class="muted num">${n} de ${acts.length} atividades concluídas.${allDone?" Tudo pronto!":" Conclua todas as atividades para fechar a missão."}</p>
+    <div><button type="button" class="btn btn-primary" data-action="complete" data-n="${d.n}" ${allDone?"":"disabled"}>Concluir missão do Dia ${d.n}</button></div>`;
+}
+function refreshDayFooter(){
+  const r = route(); if(r.id !== "day") return;
+  const el = document.getElementById("day-footer"); if(el) el.innerHTML = dayFooter(DAYS[r.n-1]);
+  const d = DAYS[r.n-1];
+  const map = {"b-prac":isDone(d.practice), "b-ex":d.exercises.every(isDone)};
+  document.querySelectorAll(".steps a").forEach(a=>{ if(a.dataset.target in map) a.classList.toggle("is-done", map[a.dataset.target]); });
+}
+
+function areaPage(type, eyebrow, title, lead, filter){
+  const list = ALL_ACTS.filter(filter);
+  const groups = WEEKS.map(w=>({w, items:list.filter(x=>x.day.w===w.n)}));
+  const doneN = list.filter(x=>isDone(x.act)).length;
+  return `<div class="section-head"><div><span class="eyebrow">${eyebrow}</span><h1 style="font-size:2.2rem">${title}</h1><p class="muted" style="max-width:60ch;margin-top:6px">${lead}</p></div><span class="chip ${doneN===list.length?"ok":""} num">${doneN}/${list.length} concluídas</span></div>
+  ${groups.map(g=>g.items.length?`<section style="display:flex;flex-direction:column;gap:14px"><h2 style="font-size:1.3rem">Semana ${g.w.n} · ${esc(g.w.title)}</h2>
+    ${g.items.map(({act,day})=>{
+      const locked = isLocked(day) && !RT.canEdit;
+      return `<div class="area-item"><div class="from"><span class="eyebrow">Dia ${day.n} · ${esc(dayTitle(day))}</span><a href="#day-${day.n}" class="btn btn-ghost btn-sm">Abrir missão ${I.arrowR}</a></div>
+      ${locked?`<div class="card pad muted">${I.lock.replace("<svg","<svg width='16' height='16' style='vertical-align:-3px'")} Disponível quando o Dia ${day.n} for liberado.</div>`:renderActivity(act)}</div>`;
+    }).join("")}</section>`:"").join("")}`;
+}
+const vListening = () => areaPage("listening","Listening","Treine o ouvido","Áudios curtos com perguntas de compreensão. Ouça quantas vezes quiser; a transcrição é liberada depois da sua tentativa.", x=>x.act.type==="listening" || (x.act.type==="fill" && x.act.items.some(i=>i.say)));
+const vSpeaking = () => areaPage("speaking","Speaking","Fale em voz alta","Repetição de frases, perguntas e pequenos diálogos de situações do dia a dia. Você marca o que praticou.", x=>x.act.type==="speaking");
+const vWriting = () => areaPage("writing","Writing","Escreva em inglês","Completar frases, organizar palavras e produzir pequenos textos, com modelo de resposta.", x=>x.act.type==="writing" || x.act.area==="writing");
+function vPractice(){
+  const c = t => ALL_ACTS.filter(t);
+  const cards = [
+    {h:"listening", t:"Listening", p:"Áudios, perguntas de compreensão e transcrição.", i:"ear", l:c(x=>x.act.type==="listening")},
+    {h:"speaking", t:"Speaking", p:"Repetição, perguntas e diálogos.", i:"mic", l:c(x=>x.act.type==="speaking")},
+    {h:"writing", t:"Writing", p:"Frases, ordem das palavras e textos curtos.", i:"pen", l:c(x=>x.act.type==="writing"||x.act.area==="writing")}
+  ];
+  return `<div><span class="eyebrow">Prática</span><h1 style="font-size:2.2rem">Escolha uma habilidade</h1></div>
+  <div class="hub">${cards.map(x=>`<a class="card" href="#${x.h}">${I[x.i]}<h3>${x.t}</h3><p>${x.p}</p><span class="chip num">${x.l.filter(y=>isDone(y.act)).length}/${x.l.length} concluídas</span></a>`).join("")}</div>`;
+}
+
+let VOC = {week:0, status:"all", mode:"deck"};
+function vVocab(){
+  let list = ALL_WORDS.filter(w => (!VOC.week || w.week===VOC.week) && (VOC.status==="all" || (VOC.status==="learned" ? S.learned[w.key] : !S.learned[w.key])));
+  const ln = Object.keys(S.learned).length;
+  const f = (k,v,l) => `<button type="button" class="filter" data-action="vocf" data-k="${k}" data-v="${v}" aria-pressed="${VOC[k]===v}">${l}</button>`;
+  return `<div class="section-head"><div><span class="eyebrow">Vocabulary</span><h1 style="font-size:2.2rem">Seus flashcards</h1><p class="muted" style="margin-top:6px">${ALL_WORDS.length} palavras e expressões do desafio, com tradução, pronúncia e exemplo.</p></div><span class="chip ok num">${ln} aprendidas</span></div>
+  <div class="card pad" style="display:flex;flex-direction:column;gap:18px">
+    <div class="row" style="justify-content:space-between">
+      <div class="filters">${f("week",0,"Todas")}${f("week",1,"Semana 1")}${f("week",2,"Semana 2")}${f("week",3,"Semana 3")}</div>
+      <div class="filters">${f("status","all","Todas")}${f("status","todo","A revisar")}${f("status","learned","Aprendidas")}</div>
+    </div>
+    <div class="row" style="justify-content:center"><div class="seg" role="group" aria-label="Modo"><button type="button" data-action="vocm" data-v="deck" aria-pressed="${VOC.mode==="deck"}">Cards</button><button type="button" data-action="vocm" data-v="list" aria-pressed="${VOC.mode==="list"}">Lista</button></div></div>
+    ${VOC.mode==="deck" ? deckHTML("vocab-"+VOC.week+"-"+VOC.status, list, false) :
+      (list.length?`<div class="vocab">${list.map((v,i)=>`<div class="word"><div class="word-top"><div><div class="en">${esc(v.en)}</div><div class="ipa">${esc(v.ipa)}</div></div>${sayBtn(v.en, "VL-"+i)}</div><div class="pt">${esc(v.pt)}</div><div class="ex">${esc(v.ex)}</div>
+      <div class="row" style="justify-content:space-between;margin-top:6px"><span class="muted" style="font-size:.76rem">Dia ${v.day}</span><button type="button" class="check" data-action="learn" data-key="${esc(v.key)}" aria-pressed="${!!S.learned[v.key]}">${I.check} ${S.learned[v.key]?"Aprendida":"Marcar"}</button></div></div>`).join("")}</div>`:`<div class="empty">Nenhuma palavra neste filtro.</div>`)}
+  </div>`;
+}
+
+function medal(i, on){
+  const c = on ? "var(--gold)" : "var(--muted)";
+  const shapes = [
+    '<path d="M28 16v24M16 28h24" />', '<path d="M20 34c3-8 5-12 8-12s5 4 8 12"/><path d="M24 34c1.5-4 2.5-6 4-6s2.5 2 4 6"/>',
+    '<text x="28" y="34" text-anchor="middle" font-size="15" font-family="Fraunces,serif" fill="'+c+'" stroke="none">7</text>',
+    '<text x="28" y="34" text-anchor="middle" font-size="14" font-family="Fraunces,serif" fill="'+c+'" stroke="none">14</text>',
+    '<text x="28" y="34" text-anchor="middle" font-size="14" font-family="Fraunces,serif" fill="'+c+'" stroke="none">21</text>',
+    '<circle cx="28" cy="28" r="7"/><circle cx="28" cy="28" r="2" fill="'+c+'"/>',
+    '<path d="M20 30v-2a8 8 0 0 1 16 0v2"/><rect x="19" y="30" width="4" height="6" rx="1"/><rect x="33" y="30" width="4" height="6" rx="1"/>',
+    '<rect x="21" y="20" width="12" height="15" rx="1.5"/><path d="M25 18h9a1.5 1.5 0 0 1 1.5 1.5V32"/>',
+    '<path d="M20 36h4l10-10a2.5 2.5 0 0 0-4-4L20 32z"/>'
+  ];
+  return `<svg class="medal" viewBox="0 0 56 56" fill="none" stroke="${c}" stroke-width="1.6" aria-hidden="true"><circle cx="28" cy="28" r="25" fill="${on?"var(--gold-soft)":"var(--surface-2)"}"/><circle cx="28" cy="28" r="20" stroke-dasharray="2 3"/>${shapes[i]}</svg>`;
+}
+function vAchievements(){
+  const done = completedCount(); const got = BADGES.filter(b=>b.test()).length; const st = streaks();
+  const unlocked = done >= 21;
+  const name = S.name || "Participante";
+  const dateStr = new Date(Math.max(...Object.values(S.done).map(Number), Date.now()*(unlocked?0:1)) || Date.now()).toLocaleDateString("pt-BR",{day:"2-digit",month:"long",year:"numeric"});
+  return `<div class="section-head"><div><span class="eyebrow">Conquistas</span><h1 style="font-size:2.2rem">Suas medalhas</h1></div></div>
+  <div class="stats" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+    <div class="card stat"><b class="num">${points()}</b><span>pontos</span></div>
+    <div class="card stat"><b class="num">${got}/${BADGES.length}</b><span>medalhas</span></div>
+    <div class="card stat"><b class="num">${st.best}</b><span>maior sequência de dias</span></div>
+    <div class="card stat"><b class="num">${done}/21</b><span>missões</span></div>
+  </div>
+  <p class="muted" style="font-size:.88rem">Como funcionam os pontos: 10 por acerto na primeira tentativa, 20 por texto enviado ou speaking praticado, 10 por revisão de flashcards, 50 por missão concluída e 2 por palavra aprendida. As medalhas medem o seu progresso, sem ranking entre participantes.</p>
+  <div class="badges">${BADGES.map((b,i)=>{ const on=b.test(); return `<div class="card badge ${on?"":"off"}">${medal(i,on)}<h3>${esc(b.title)}</h3><p>${esc(b.desc)}</p>${on?`<span class="chip gold">${I.check} Conquistada</span>`:`<span class="chip">${I.lock} A conquistar</span>`}</div>`; }).join("")}</div>
+  <section style="display:flex;flex-direction:column;gap:14px">
+    <div class="section-head"><div><span class="eyebrow">Certificado</span><h2>Certificado de participação</h2></div>
+      ${unlocked && RT.downloads ? `<button type="button" class="btn btn-primary" data-action="cert">Baixar certificado (PNG)</button>` : ""}</div>
+    ${unlocked ? "" : `<p class="muted">Conclua as 21 missões para liberar o seu certificado. Faltam ${21-done}.</p>`}
+    <div class="cert ${unlocked?"":"locked"}" id="cert">
+      <span class="k">Certificado de participação</span>
+      <h3>December English Challenge</h3>
+      <p>Certificamos que</p>
+      <span class="who">${esc(name)}</span>
+      <p>participou do December English Challenge e concluiu as 21 missões práticas de vocabulário, listening, speaking, reading e writing.</p>
+      <p class="num">${unlocked?esc(dateStr):"—"}</p>
+      <span class="fine">Este é um certificado de participação no desafio. Não é uma certificação oficial de proficiência em língua inglesa.</span>
+    </div>
+    ${unlocked && !RT.downloads ? `<p class="muted" style="font-size:.86rem">O download de arquivos não está disponível nesta visualização. Você pode fazer uma captura de tela do certificado.</p>`:""}
+  </section>`;
+}
+
+/* =====================================================================
+   8. ÁREA DA PROFESSORA (visível apenas para quem edita o artefato)
+   ===================================================================== */
+let REG = ls.get(LS_REG) || [];
+let PROG = null; let PROG_ERR = "";
+let confirmDel = null;
+function vAdmin(){
+  const tabs = [["overview","Visão geral"],["people","Participantes"],["progress","Progresso"],["days","Desafios"],["audio","Áudios"],["content","Atividades"]];
+  const t = RT.adminTab;
+  const shared = !!RT.db;
+  let body = "";
+  if(t==="overview") body = `<div class="grid2">
+      <div class="card pad" style="display:flex;flex-direction:column;gap:10px"><h3>O que já funciona de verdade</h3><ul class="prose" style="padding-left:1.2em">
+        <li>Bloquear e liberar dias para todas as participantes.</li><li>Liberação automática, um dia por vez, a partir de uma data.</li><li>Editar título e objetivo de cada dia.</li><li>Enviar os seus áudios de listening e speaking.</li><li>Ver o progresso de quem usou o app conectada à conta.</li></ul></div>
+      <div class="card pad" style="display:flex;flex-direction:column;gap:10px"><h3>O que é protótipo</h3><ul class="prose" style="padding-left:1.2em">
+        <li>Cadastro de participantes: fica só neste navegador.</li><li>Pagamentos, login próprio e controle de acesso pago: precisam de uma plataforma independente.</li><li>Edição completa das atividades: o conteúdo está estruturado em dados, pronto para migrar para um banco.</li></ul></div>
+    </div>
+    ${shared?"":`<div class="notice">${I.info}<span>O armazenamento compartilhado não está disponível nesta visualização, então bloqueios, edições e áudios não podem ser salvos agora. Abra o app em claude.ai, conectada à sua conta.</span></div>`}`;
+  if(t==="people") body = `
+    <div class="notice">${I.info}<span><b>Protótipo local.</b> Esta lista fica salva apenas neste navegador e serve para visualizar a gestão. Ela não cria contas, não libera acesso e não é um cadastro seguro. Use apelidos ou iniciais, sem dados pessoais.</span></div>
+    <form class="card pad grid2" id="regForm" style="align-items:end">
+      <div class="field"><label for="reg-name">Nome de exibição</label><input id="reg-name" required maxlength="60" placeholder="Ex.: Aluna A"></div>
+      <div class="field"><label for="reg-type">Tipo de acesso</label><select id="reg-type"><option value="free">Aluna atual (acesso gratuito)</option><option value="paid">Participante pagante</option></select></div>
+      <div class="field"><label for="reg-note">Observação (opcional)</label><input id="reg-note" maxlength="80" placeholder="Ex.: turma de terça"></div>
+      <div><button class="btn btn-primary" type="submit">Adicionar participante</button></div>
+    </form>
+    <div class="row"><span class="chip num">${REG.length} no total</span><span class="chip wine num">${REG.filter(p=>p.type==="free").length} gratuitas</span><span class="chip gold num">${REG.filter(p=>p.type==="paid").length} pagantes</span></div>
+    ${REG.length ? `<div class="tbl-wrap"><table><thead><tr><th>Participante</th><th>Acesso</th><th>Status</th><th>Observação</th><th></th></tr></thead><tbody>${REG.map(p=>`<tr>
+      <td><b>${esc(p.name)}</b></td>
+      <td><button type="button" class="chip ${p.type==="free"?"wine":"gold"}" data-action="regtype" data-id="${esc(p.id)}" style="border:0;cursor:pointer">${p.type==="free"?"Gratuito (aluna)":"Pagante"}</button></td>
+      <td><button type="button" class="chip ${p.active?"ok":""}" data-action="regactive" data-id="${esc(p.id)}" style="border:0;cursor:pointer">${p.active?"Ativa":"Pausada"}</button></td>
+      <td class="muted">${esc(p.note||"—")}</td>
+      <td style="text-align:right">${confirmDel===p.id?`<span class="row" style="justify-content:flex-end"><button type="button" class="btn btn-sm btn-primary" data-action="regdel" data-id="${esc(p.id)}">Remover</button><button type="button" class="btn btn-sm btn-ghost" data-action="regcancel">Cancelar</button></span>`:`<button type="button" class="btn btn-sm btn-ghost" data-action="regask" data-id="${esc(p.id)}">Remover</button>`}</td></tr>`).join("")}</tbody></table></div>`
+      : `<div class="card empty">${I.user.replace("<svg","<svg width='28' height='28'")}<b>Nenhuma participante cadastrada</b><span>Adicione a primeira pelo formulário acima.</span></div>`}`;
+  if(t==="progress") body = `
+    <div class="notice">${I.info}<span>Progresso real de quem abriu o app conectada à conta e com permissão para salvar. Mostra o nome que cada participante digitou no app. Quem abre por link público só de leitura salva o progresso apenas no próprio navegador e não aparece aqui.</span></div>
+    <div class="row"><button type="button" class="btn btn-ghost btn-sm" data-action="loadprog">Atualizar lista</button></div>
+    <div id="progBox">${progTable()}</div>`;
+  if(t==="days") body = `
+    <div class="card pad" style="display:flex;flex-direction:column;gap:12px">
+      <div class="row" style="justify-content:space-between"><div><h3 style="font-family:var(--f-body);font-size:1rem;font-weight:700">Liberação diária automática</h3><p class="muted" style="font-size:.88rem">Libera um dia por vez a partir da data inicial. Desligada, todos os dias não bloqueados ficam disponíveis.</p></div>
+        <button type="button" class="switch" role="switch" aria-checked="${!!CFG.daily}" aria-label="Liberação diária" data-action="daily" ${shared?"":"disabled"}></button></div>
+      <div class="field" style="max-width:240px"><label for="cfg-start">Data do Dia 1</label><input type="date" id="cfg-start" value="${esc(CFG.start||"2026-12-01")}" ${shared?"":"disabled"}></div>
+    </div>
+    <div class="tbl-wrap"><table><thead><tr><th>Dia</th><th>Título</th><th>Liberação</th><th>Acesso manual</th><th></th></tr></thead><tbody>${DAYS.map(d=>{ const rel = releaseDate(d); return `<tr>
+      <td class="num"><b>${d.n}</b></td><td>${esc(dayTitle(d))}${CFG.edits&&CFG.edits[d.n]?` <span class="chip">editado</span>`:""}</td>
+      <td class="muted num">${rel?rel.toLocaleDateString("pt-BR",{day:"2-digit",month:"short"}):"Imediata"}</td>
+      <td><div class="row" style="gap:8px;flex-wrap:nowrap"><button type="button" class="switch" role="switch" aria-checked="${!(CFG.locked&&CFG.locked[d.n])}" aria-label="Dia ${d.n} liberado" data-action="lockday" data-n="${d.n}" ${shared?"":"disabled"}></button><span style="font-size:.84rem">${CFG.locked&&CFG.locked[d.n]?"Bloqueado":"Liberado"}</span></div></td>
+      <td><a href="#day-${d.n}" class="btn btn-ghost btn-sm">Ver</a></td></tr>`; }).join("")}</tbody></table></div>`;
+  if(t==="audio") body = `
+    <div class="notice">${I.info}<span>Envie arquivos de áudio em <b>.m4a</b> (padrão do gravador do iPhone), <b>.mp4</b> ou <b>.webm</b>, com até 20 MB. Arquivos .mp3 não são aceitos por esta plataforma: converta para .m4a antes. O áudio enviado substitui a voz sintetizada para todas as participantes.</span></div>
+    <div class="tbl-wrap"><table><thead><tr><th>Dia</th><th>Atividade</th><th>Tipo</th><th>Áudio atual</th><th></th></tr></thead><tbody>${ALL_ACTS.filter(x=>x.act.type==="listening"||x.act.type==="speaking").map(({act,day})=>{ const au = AUDIO[act.id]; return `<tr>
+      <td class="num"><b>${day.n}</b></td><td>${esc(act.title)}</td><td><span class="chip">${act.type==="listening"?"Listening":"Speaking"}</span></td>
+      <td>${au?`<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:.84rem">${esc(au.name||"áudio")}</span><audio controls preload="none" src="/_blob/${esc(au.asset)}" style="height:34px;max-width:220px"></audio></div>`:`<span class="muted">Voz sintetizada</span>`}</td>
+      <td><div class="row" style="flex-wrap:nowrap">${RT.assets&&shared?`<label class="btn btn-ghost btn-sm file-btn">${au?"Substituir":"Enviar áudio"}<input type="file" accept="audio/mp4,audio/x-m4a,audio/m4a,video/mp4,audio/webm,video/webm,.m4a,.mp4,.webm" data-upload="${act.id}"></label>`:`<span class="muted" style="font-size:.82rem">Envio indisponível</span>`}
+      ${au&&shared?`<button type="button" class="btn btn-ghost btn-sm" data-action="rmaudio" data-id="${act.id}">Remover</button>`:""}</div></td></tr>`; }).join("")}</tbody></table></div>`;
+  if(t==="content") body = `
+    <div class="notice">${I.info}<span>Edite o título e o objetivo de cada dia. As mudanças valem para todas as participantes. As questões, alternativas e gabaritos estão organizados em uma estrutura de dados única no código, pronta para virar um editor completo na plataforma definitiva.</span></div>
+    <div style="display:flex;flex-direction:column;gap:10px">${DAYS.map(d=>`<details class="card pad"><summary style="cursor:pointer;font-weight:600">Dia ${d.n} · ${esc(dayTitle(d))}</summary>
+      <form data-editday="${d.n}" style="display:flex;flex-direction:column;gap:12px;margin-top:14px">
+        <div class="field"><label for="ed-t-${d.n}">Título</label><input id="ed-t-${d.n}" maxlength="60" value="${esc(dayTitle(d))}" ${shared?"":"disabled"}></div>
+        <div class="field"><label for="ed-o-${d.n}">Objetivo de aprendizagem</label><textarea id="ed-o-${d.n}" maxlength="240" ${shared?"":"disabled"}>${esc(dayObjective(d))}</textarea></div>
+        <p class="muted" style="font-size:.84rem">${dayActs(d).length} atividades: ${dayActs(d).map(a=>esc(a.title)+" ("+a.type+")").join(" · ")}</p>
+        <div class="row"><button type="submit" class="btn btn-primary btn-sm" ${shared?"":"disabled"}>Salvar</button>${CFG.edits&&CFG.edits[d.n]?`<button type="button" class="btn btn-ghost btn-sm" data-action="resetday" data-n="${d.n}">Restaurar original</button>`:""}</div>
+      </form></details>`).join("")}</div>`;
+  return `<div class="section-head"><div><span class="eyebrow">Área da professora</span><h1 style="font-size:2.2rem">Gestão do desafio</h1><p class="muted" style="margin-top:6px">Visível apenas para quem edita este app. Participantes não veem esta área.</p></div></div>
+    <div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" aria-selected="${t===k}" data-action="admintab" data-t="${k}">${l}</button>`).join("")}</div>
+    <div style="display:flex;flex-direction:column;gap:16px">${body}</div>`;
+}
+function progTable(){
+  if(PROG_ERR) return `<div class="card empty">${esc(PROG_ERR)}</div>`;
+  if(!PROG) return `<div class="card empty">Carregando…</div>`;
+  if(!PROG.length) return `<div class="card empty"><b>Ainda não há progresso registrado</b><span>Assim que participantes usarem o app conectadas à conta, elas aparecem aqui.</span></div>`;
+  return `<div class="tbl-wrap"><table><thead><tr><th>Participante</th><th>Missões</th><th>Progresso</th><th>Pontos</th><th>Última atividade</th></tr></thead><tbody>${PROG.map(p=>`<tr>
+    <td><b>${esc(p.name||"Sem nome")}</b>${p.me?` <span class="chip">você</span>`:""}</td><td class="num">${Number(p.completed)||0}/21</td>
+    <td style="min-width:120px"><div class="progress"><i style="width:${Math.round((Number(p.completed)||0)/21*100)}%"></i></div></td>
+    <td class="num">${Number(p.points)||0}</td><td class="muted num">${p.lastActive?new Date(Number(p.lastActive)).toLocaleString("pt-BR",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"—"}</td></tr>`).join("")}</tbody></table></div>`;
+}
+async function loadProgress(){
+  PROG = null; PROG_ERR = "";
+  const box = document.getElementById("progBox"); if(box) box.innerHTML = progTable();
+  if(!RT.db){ PROG_ERR = "O armazenamento compartilhado não está disponível nesta visualização."; }
+  else{
+    try{
+      const snap = await RT.db.collection("progress").get();
+      PROG = snap.docs.map(d=>({...(d.data()||{}), me: d.id===RT.uid})).map(p=>({name:p.name, completed:p.completed, points:p.points, lastActive:p.lastActive, me:p.me}))
+        .sort((a,b)=>(b.lastActive||0)-(a.lastActive||0));
+    }catch(e){ PROG_ERR = "Não foi possível carregar o progresso agora. Tente atualizar em instantes."; }
+  }
+  const b2 = document.getElementById("progBox"); if(b2) b2.innerHTML = progTable();
+}
+function afterAdminRender(){
+  if(RT.adminTab==="progress" && PROG===null && !PROG_ERR) loadProgress();
+  const f = document.getElementById("regForm");
+  if(f) f.addEventListener("submit", e=>{
+    e.preventDefault();
+    const name = document.getElementById("reg-name").value.trim(); if(!name) return;
+    REG.push({id:"p"+Date.now().toString(36), name, type:document.getElementById("reg-type").value, note:document.getElementById("reg-note").value.trim(), active:true});
+    ls.set(LS_REG, REG); toast("Participante adicionada (protótipo local)."); render();
+  });
+  document.querySelectorAll("form[data-editday]").forEach(fm=>fm.addEventListener("submit", e=>{
+    e.preventDefault(); const n = fm.dataset.editday;
+    const title = document.getElementById("ed-t-"+n).value.trim(), objective = document.getElementById("ed-o-"+n).value.trim();
+    const edits = {...(CFG.edits||{})}; edits[n] = {title, objective};
+    saveCfg({edits}, "Dia "+n+" atualizado para todas as participantes.");
+  }));
+  const sd = document.getElementById("cfg-start");
+  if(sd) sd.addEventListener("change", ()=> saveCfg({start:sd.value}, "Data inicial salva."));
+  document.querySelectorAll("input[data-upload]").forEach(inp=>inp.addEventListener("change", ()=>uploadAudio(inp.dataset.upload, inp.files[0])));
+}
+async function saveCfg(patch, msg){
+  if(!RT.db){ toast("Não foi possível salvar: armazenamento indisponível."); return; }
+  const next = {...CFG, ...patch};
+  try{ await RT.db.doc("config/content").set(next); CFG = next; toast(msg); render(); }
+  catch(e){ toast("Não foi possível salvar. Verifique sua permissão de edição."); }
+}
+async function uploadAudio(id, file){
+  if(!file) return;
+  const ext = (file.name.split(".").pop()||"").toLowerCase();
+  if(ext === "mp3" || file.type === "audio/mpeg"){ toast("Arquivos .mp3 não são aceitos. Converta para .m4a e envie de novo."); return; }
+  const type = ext === "webm" || /webm/.test(file.type) ? "video/webm" : "video/mp4";
+  if(file.size > 20*1024*1024){ toast("Arquivo acima de 20 MB. Envie um áudio menor."); return; }
+  toast("Enviando áudio…");
+  try{
+    const res = await RT.assets.upload(new Blob([file], {type}));
+    const old = AUDIO[id];
+    const next = {...AUDIO, [id]: {asset:res.id, name:file.name, at:Date.now()}};
+    await RT.db.doc("config/audio").set(next); AUDIO = next;
+    if(old && old.asset){ try{ await RT.assets.delete(old.asset); }catch(e){} }
+    toast("Áudio salvo. As participantes já ouvem a sua gravação."); render();
+  }catch(e){
+    const code = e && e.code;
+    toast(code==="unsupported_type" ? "Formato não aceito. Use .m4a, .mp4 ou .webm." : code==="too_large" ? "Arquivo grande demais (máx. 20 MB)." : "Não foi possível enviar o áudio agora.");
+  }
+}
+
+/* =====================================================================
+   9. MODAIS: boas-vindas, perfil e celebração
+   ===================================================================== */
+function openModal(html){ document.getElementById("layer").innerHTML = `<div class="overlay" data-action="closebg"><div class="modal" role="dialog" aria-modal="true">${html}</div></div>`; const f = document.querySelector(".modal input,.modal button"); if(f) f.focus(); }
+function closeModal(){ document.getElementById("layer").innerHTML = ""; }
+function welcomeModal(first){
+  openModal(`<span class="eyebrow">${first?"Boas-vindas":"Perfil"}</span><h2>${first?"21 dias para colocar o inglês em movimento":"Seu perfil"}</h2>
+  ${first?`<p class="muted">Pequenas missões práticas e divertidas, de 10 a 20 minutos por dia. Qual nome vamos usar para você?</p>`:""}
+  <form id="nameForm" style="display:flex;flex-direction:column;gap:14px">
+    <div class="field"><label for="nm">Nome ou apelido</label><input id="nm" maxlength="40" value="${esc(S.name)}" placeholder="Ex.: Julia" autocomplete="nickname"></div>
+    <p class="muted" style="font-size:.8rem">Esse nome aparece no painel e no certificado de participação.</p>
+    <div class="row"><button class="btn btn-primary" type="submit">${first?"Começar":"Salvar"}</button>${first?"":`<button type="button" class="btn btn-ghost" data-action="close">Fechar</button>`}</div>
+  </form>
+  ${first?"":`<hr style="border:0;border-top:1px solid var(--line);width:100%">
+  <div style="display:flex;flex-direction:column;gap:8px"><b style="font-size:.9rem">Onde o progresso fica salvo</b><p class="muted" style="font-size:.84rem">${RT.remote==="synced"?"Neste navegador e na sua conta. Você pode continuar em outro dispositivo conectado à mesma conta.":"Neste navegador. Se limpar os dados do navegador ou trocar de aparelho, o progresso não acompanha."}</p></div>
+  <div id="resetZone"><button type="button" class="btn btn-ghost btn-sm" data-action="askreset">Recomeçar o desafio do zero</button></div>`}`);
+  document.getElementById("nameForm").addEventListener("submit", e=>{ e.preventDefault(); S.name = document.getElementById("nm").value.trim().slice(0,40); save(); closeModal(); render(); });
+}
+function celebrate(d){
+  const done = completedCount(); const milestone = done===7 ? "Conquista de 7 dias desbloqueada!" : done===14 ? "Conquista de 14 dias desbloqueada!" : done===21 ? "Você completou os 21 dias!" : "";
+  const nx = DAYS[d.n];
+  openModal(`<div class="celebrate" style="display:flex;flex-direction:column;gap:14px">
+    <svg class="burst" viewBox="0 0 92 92" fill="none" stroke="var(--accent-text)" stroke-width="1.6" aria-hidden="true"><circle cx="46" cy="46" r="30" fill="var(--wine-soft)"/><path d="M33 47l9 8 17-19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>${[0,45,90,135,180,225,270,315].map(a=>`<line x1="46" y1="6" x2="46" y2="12" transform="rotate(${a} 46 46)" stroke-linecap="round"/>`).join("")}</svg>
+    <span class="eyebrow">Missão ${d.n} concluída</span>
+    <h2>${milestone?esc(milestone):"Well done!"}</h2>
+    <p class="muted">${esc(CHEERS[(d.n-1)%CHEERS.length])}</p>
+    <div class="row" style="justify-content:center"><span class="chip num">${done}/21 dias</span><span class="chip gold num">${points()} pontos</span></div>
+    <div class="row" style="justify-content:center">${done===21?`<a class="btn btn-primary" href="#achievements" data-action="close">Ver certificado</a>`:nx&&!isLocked(nx)?`<a class="btn btn-primary" href="#day-${nx.n}" data-action="close">Ir para o Dia ${nx.n}</a>`:""}<a class="btn btn-ghost" href="#home" data-action="close">Voltar ao início</a></div>
+  </div>`);
+}
+
+/* =====================================================================
+   10. EVENTOS
+   ===================================================================== */
+function commitCheck(act){
+  const d = draft(act.id); let c = 0, t = 0, ans;
+  if(act.type==="mcq"||act.type==="listening"){ ans = {...d.ans}; act.items.forEach((it,i)=>{ t++; if(ans[i]===it.a) c++; }); }
+  if(act.type==="fill"){ ans = {}; act.items.forEach((it,i)=>{ const el = document.getElementById("in-"+act.id+"-"+i); const v = el ? el.value : (d.ans[i]||""); ans[i]=v; t++; if(it.a.some(a=>norm(a)===norm(v))) c++; }); }
+  if(act.type==="match"){ ans = {...d.ans}; act.pairs.forEach((p,i)=>{ t++; if(ans[i]===p[1]) c++; }); }
+  if(act.type==="order"){ ans = {}; act.items.forEach((it,i)=>{ const toks = it.w.split(" "); const b = d.ord[i]||[]; ans[i]=b.slice(); t++; if(norm(b.map(k=>toks[k]).join(" "))===norm(it.w)) c++; }); }
+  const prev = A(act.id) || {};
+  S.acts[act.id] = {...prev, ans, checked:true, c, t, revealed:false, first: prev.first || {c, t}};
+  markStudy(); save();
+}
+document.addEventListener("click", e=>{
+  const el = e.target.closest("[data-action]"); if(!el) return;
+  const a = el.dataset.action, id = el.dataset.id;
+  const act = id && actById(id) ? actById(id).act : null;
+  switch(a){
+    case "closebg": if(e.target === el) closeModal(); return;
+    case "close": closeModal(); return;
+    case "profile": welcomeModal(false); return;
+    case "askreset": document.getElementById("resetZone").innerHTML = `<p style="font-size:.88rem;margin-bottom:8px">Isso apaga respostas, missões concluídas e palavras aprendidas. Tem certeza?</p><div class="row"><button type="button" class="btn btn-primary btn-sm" data-action="doreset">Sim, recomeçar</button><button type="button" class="btn btn-ghost btn-sm" data-action="close">Cancelar</button></div>`; return;
+    case "doreset": { const name = S.name; S = fresh(); S.name = name; for(const k in DRAFT) delete DRAFT[k]; save(); closeModal(); toast("Progresso reiniciado."); location.hash = "#home"; render(); return; }
+    case "jump": e.preventDefault(); { const t = document.getElementById(el.dataset.target); if(t) t.scrollIntoView({behavior:"smooth", block:"start"}); } return;
+    case "say": speak(el.dataset.text, el.dataset.sayKey); return;
+    case "listen": {
+      const lines = act.type==="speaking" ? act.dialogue : act.script;
+      speak(lines, el.dataset.sayKey);
+      if(act.type==="listening" && speakingKey){ const s = A(act.id); if(s){ s.plays = (s.plays||0)+1; save(); } else { const d = draft(act.id); d.plays = (d.plays||0)+1; }
+        const p = document.getElementById("plays-"+act.id); const n = (A(act.id)&&A(act.id).plays) || draft(act.id).plays; if(p) p.textContent = "Ouvido "+n+" "+(n===1?"vez":"vezes"); }
+      return;
+    }
+    case "rate": RATE = +el.dataset.rate; try{ RT.tts && RT.tts.setRate && RT.tts.setRate(RATE); }catch(_){}
+      document.querySelectorAll('[data-action="rate"]').forEach(b=>b.setAttribute("aria-pressed", String((+b.dataset.rate)===RATE))); return;
+    case "pick": { const d = draft(id); d.ans[+el.dataset.i] = +el.dataset.j; rerender(id); return; }
+    case "tok": { const d = draft(id); const i = +el.dataset.i; (d.ord[i] = d.ord[i]||[]).push(+el.dataset.k); rerender(id); return; }
+    case "unpick": { const d = draft(id); const i = +el.dataset.i; (d.ord[i]||[]).splice(+el.dataset.pos,1); rerender(id); return; }
+    case "check": {
+      commitCheck(act); rerender(id);
+      const s = A(id); toast(s.c===s.t ? "Perfeito! "+s.c+"/"+s.t : s.c+"/"+s.t+" corretas. Veja o feedback de cada questão.");
+      return;
+    }
+    case "reveal": { const s = A(id); s.revealed = !s.revealed; save(); rerender(id); return; }
+    case "retry": { const s = A(id); S.acts[id] = {first:s.first, plays:s.plays, retried:true}; delete DRAFT[id]; save(); rerender(id); return; }
+    case "practiced": { const s = S.acts[id] || (S.acts[id] = {practiced:[]}); s.practiced = s.practiced||[]; const i = +el.dataset.i; const k = s.practiced.indexOf(i); if(k>=0) s.practiced.splice(k,1); else s.practiced.push(i); markStudy(); save(); rerender(id); return; }
+    case "submitw": { const ta = document.getElementById("w-"+id); const text = ta ? ta.value.trim() : ""; if(words(text) < act.min) return; S.acts[id] = {...(A(id)||{}), text, self:[], at:Date.now()}; delete DRAFT[id]; markStudy(); save(); rerender(id); toast("Texto enviado. Compare com o modelo."); return; }
+    case "rewrite": { const s = A(id); draft(id).text = s.text; S.acts[id] = {...s, text:""}; delete S.acts[id].text; save(); rerender(id); return; }
+    case "selfcheck": { const s = A(id); s.self = s.self||[]; const i = +el.dataset.i; const k = s.self.indexOf(i); if(k>=0) s.self.splice(k,1); else s.self.push(i); save(); return; }
+    case "flip": { const st = CARD_POS[el.dataset.deck]; st.flipped = !st.flipped; st.seen[st.i] = true; refreshDeck(el.dataset.deck); return; }
+    case "cardnav": { const st = CARD_POS[el.dataset.deck]; const len = deckList(el.dataset.deck).length; st.i = (st.i + (+el.dataset.d) + len) % len; st.flipped = false; refreshDeck(el.dataset.deck); return; }
+    case "learn": { const k = el.dataset.key; if(S.learned[k]) delete S.learned[k]; else S.learned[k] = Date.now(); markStudy(); save(); if(el.dataset.deck) refreshDeck(el.dataset.deck); else render(); return; }
+    case "cardsdone": { S.acts[id] = {...(A(id)||{}), done:true}; markStudy(); save(); rerender(id); toast("Revisão de flashcards concluída."); return; }
+    case "vocf": VOC[el.dataset.k] = el.dataset.k==="week" ? +el.dataset.v : el.dataset.v; render(); return;
+    case "vocm": VOC.mode = el.dataset.v; render(); return;
+    case "complete": { const n = +el.dataset.n; const d = DAYS[n-1]; if(!dayActs(d).every(isDone)) return; S.done[n] = Date.now(); markStudy(); save(); render(); celebrate(d); return; }
+    case "cert": downloadCert(); return;
+    case "admintab": RT.adminTab = el.dataset.t; if(el.dataset.t==="progress"){ PROG=null; PROG_ERR=""; } render(); return;
+    case "regtype": { const p = REG.find(x=>x.id===id); p.type = p.type==="free"?"paid":"free"; ls.set(LS_REG, REG); render(); return; }
+    case "regactive": { const p = REG.find(x=>x.id===id); p.active = !p.active; ls.set(LS_REG, REG); render(); return; }
+    case "regask": confirmDel = id; render(); return;
+    case "regcancel": confirmDel = null; render(); return;
+    case "regdel": REG = REG.filter(x=>x.id!==id); confirmDel = null; ls.set(LS_REG, REG); toast("Participante removida."); render(); return;
+    case "loadprog": loadProgress(); return;
+    case "daily": saveCfg({daily: !CFG.daily}, !CFG.daily ? "Liberação diária ativada." : "Liberação diária desativada."); return;
+    case "lockday": { const n = el.dataset.n; const locked = {...(CFG.locked||{})}; if(locked[n]) delete locked[n]; else locked[n] = true; saveCfg({locked}, "Dia "+n+(locked[n]?" bloqueado.":" liberado.")); return; }
+    case "resetday": { const edits = {...(CFG.edits||{})}; delete edits[el.dataset.n]; saveCfg({edits}, "Texto original restaurado."); return; }
+    case "rmaudio": { const next = {...AUDIO}; const old = next[id]; delete next[id];
+      (async()=>{ try{ await RT.db.doc("config/audio").set(next); AUDIO = next; if(old && RT.assets){ try{ await RT.assets.delete(old.asset); }catch(_){} } toast("Áudio removido. Volta a valer a voz sintetizada."); render(); }catch(_){ toast("Não foi possível remover agora."); } })(); return; }
+  }
+});
+document.addEventListener("input", e=>{
+  const t = e.target;
+  if(t.dataset.fill){ const d = draft(t.dataset.fill); d.ans[+t.dataset.i] = t.value; const x = actById(t.dataset.fill).act; const ready = x.items.every((_,i)=>(d.ans[i]||"").trim()); const b = document.querySelector(`#act-${x.id} [data-action="check"]`); if(b){ b.disabled = !ready; b.previousElementSibling.textContent = ready ? "Tudo pronto para verificar." : "Responda todas as questões para verificar."; } }
+  if(t.dataset.write){ const x = actById(t.dataset.write).act; draft(x.id).text = t.value; const n = words(t.value); const wc = document.getElementById("wc-"+x.id); if(wc){ wc.textContent = n+" de "+x.min+" palavras mínimas"; wc.classList.toggle("ok", n>=x.min); } const b = document.querySelector(`#act-${x.id} [data-action="submitw"]`); if(b) b.disabled = n < x.min; }
+});
+document.addEventListener("change", e=>{
+  const t = e.target;
+  if(t.dataset.match){ draft(t.dataset.match).ans[+t.dataset.i] = t.value; rerender(t.dataset.match); const n = document.getElementById(t.id); }
+});
+document.addEventListener("keydown", e=>{
+  if(e.key === "Escape" && document.querySelector(".overlay") && S.name !== undefined && document.getElementById("layer").innerHTML && !document.querySelector("#nameForm") ) closeModal();
+  if(e.key === "Enter" && e.target.dataset && e.target.dataset.fill){ const b = document.querySelector(`#act-${e.target.dataset.fill} [data-action="check"]`); if(b && !b.disabled) b.click(); }
+});
+function deckList(deckId){
+  if(deckId.startsWith("vocab-")){ return ALL_WORDS.filter(w => (!VOC.week || w.week===VOC.week) && (VOC.status==="all" || (VOC.status==="learned" ? S.learned[w.key] : !S.learned[w.key]))); }
+  return actById(deckId).day.vocab;
+}
+function refreshDeck(deckId){
+  if(deckId.startsWith("vocab-")){
+    const list = deckList(deckId);
+    const holder = document.querySelector(".deck"); if(holder){ holder.outerHTML = deckHTML(deckId, list, false); } else render();
+  }else rerender(deckId);
+}
+
+/* Certificado em PNG (capacidade de download, quando disponível) */
+async function downloadCert(){
+  try{
+    await document.fonts.ready;
+    const W = 2000, H = 1414, c = document.createElement("canvas"); c.width = W; c.height = H; const g = c.getContext("2d");
+    g.fillStyle = "#fbf7f0"; g.fillRect(0,0,W,H);
+    g.strokeStyle = "#6F263D"; g.lineWidth = 3; g.strokeRect(40,40,W-80,H-80); g.lineWidth = 1; g.strokeRect(54,54,W-108,H-108);
+    g.textAlign = "center"; g.fillStyle = "#6F263D"; g.font = "600 30px Figtree, sans-serif";
+    g.fillText("CERTIFICADO DE PARTICIPAÇÃO".split("").join(String.fromCharCode(8202)), W/2, 300);
+    g.fillStyle = "#352A26"; g.font = "500 84px Fraunces, Georgia, serif"; g.fillText("December English Challenge", W/2, 430);
+    g.fillStyle = "#5a4a43"; g.font = "400 36px Figtree, sans-serif"; g.fillText("Certificamos que", W/2, 560);
+    g.fillStyle = "#6F263D"; g.font = "italic 400 110px Fraunces, Georgia, serif"; g.fillText(S.name || "Participante", W/2, 720);
+    g.strokeStyle = "rgba(53,42,38,.3)"; g.beginPath(); g.moveTo(W/2-450,760); g.lineTo(W/2+450,760); g.stroke();
+    g.fillStyle = "#5a4a43"; g.font = "400 34px Figtree, sans-serif";
+    g.fillText("participou do December English Challenge e concluiu as 21 missões práticas", W/2, 860);
+    g.fillText("de vocabulário, listening, speaking, reading e writing.", W/2, 910);
+    const last = Math.max(...Object.values(S.done).map(Number));
+    g.font = "500 32px Figtree, sans-serif"; g.fillText(new Date(last).toLocaleDateString("pt-BR",{day:"2-digit",month:"long",year:"numeric"}), W/2, 1040);
+    g.fillStyle = "#8a7a72"; g.font = "400 24px Figtree, sans-serif";
+    g.fillText("Certificado de participação no desafio. Não é uma certificação oficial de proficiência em língua inglesa.", W/2, 1260);
+    const blob = await new Promise(r => c.toBlob(r, "image/png"));
+    await RT.downloads.save({filename:"certificado-december-english-challenge.png", data:blob});
+  }catch(e){ if(!e || e.code !== "cancelled") toast("O download não foi concluído."); }
+}
+
+/* =====================================================================
+   11. INICIALIZAÇÃO E CAPACIDADES DA PLATAFORMA
+   ===================================================================== */
+window.addEventListener("hashchange", ()=>{ stopSpeak(); render(); });
+render();
+if(!S.name && !S.updatedAt) welcomeModal(true);
+
+(async function boot(){
+  const use = n => (window.claude && window.claude.use) ? window.claude.use(n).catch(()=>null) : Promise.resolve(null);
+  const [db, user, tts, assets, downloads] = await Promise.all([use("db"), use("user"), use("tts"), use("assets"), use("downloads")]);
+  RT.tts = tts; RT.assets = assets; RT.downloads = downloads; RT.user = user;
+  if(tts){ try{ tts.onState(({state})=>{ if(state==="idle" && speakingKey && !speakingKey.startsWith("_")){ /* fim natural */ } }); }catch(e){} }
+  if(user){ try{ RT.canEdit = !!(await user.canEdit()); }catch(e){} try{ RT.uid = await user.id(); }catch(e){} }
+  if(db){
+    RT.db = db;
+    try{ db.doc("config/content").onSnapshot(s=>{ const d = s.data(); CFG = Object.assign({locked:{}, edits:{}, daily:false, start:"2026-12-01"}, d||{}); render(); }, ()=>{}); }catch(e){}
+    try{ db.doc("config/audio").onSnapshot(s=>{ AUDIO = s.data() || {}; render(); }, ()=>{}); }catch(e){}
+    if(RT.uid){
+      try{
+        const snap = await db.doc("progress/"+RT.uid).get();
+        const remote = snap.exists ? snap.data() : null;
+        if(remote && remote.state && (remote.state.updatedAt||0) > (S.updatedAt||0)){
+          S = Object.assign(fresh(), remote.state); ls.set(LS_KEY, S); RT.remote = "synced";
+          const ov = document.querySelector("#nameForm"); if(ov && S.name) closeModal();
+        }else if(S.updatedAt){ await pushRemote(); }
+        else RT.remote = "synced";
+      }catch(e){ RT.remote = "local"; }
+    }
+  }
+  render();
+})();
+</script>
