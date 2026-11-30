@@ -312,8 +312,15 @@ def _ponto(img, x, y, raio, cor, alfa):
 
 
 def render_plano(s, base, cache, saida: Path, desfoque_mov=False):
-    p = Plano(s, base, cache)
     g = Gravador(saida, W, H, FPS, 14, "medium")
+    if s.get("gerador") == "monograma":  # assinatura de luz feita pelo sistema (sem IA, sem texto)
+        from .planos import monograma
+        dur = s["fim"] - s["ini"]
+        for i in range(max(1, int(round(dur * FPS)))):
+            g.escrever(monograma(i / FPS, s.get("dur_monograma", dur)).tobytes())
+        g.fechar()
+        return
+    p = Plano(s, base, cache)
     n = max(1, int(round(p.dur * FPS)))
     for i in range(n):
         t = i / FPS
@@ -344,7 +351,8 @@ def montar(arquivo_spec: Path, saida: Path, so: list | None = None):
     pasta.mkdir(parents=True, exist_ok=True)
     planos = [p for p in spec["planos"] if not so or p["id"] in so]
     for p in planos:  # profundidade antes (um processo só)
-        profundidade((base / p["imagem"]).resolve(), cache)
+        if p.get("imagem"):
+                profundidade((base / p["imagem"]).resolve(), cache)
     tarefas, info = [], []
     for k, p in enumerate(planos):
         tr = p.get("transicao_saida", "corte")

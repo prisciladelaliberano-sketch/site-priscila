@@ -1,5 +1,5 @@
 {
- "sequencia": "S1 — A página (padrão de qualidade, planos 1–5)",
+ "sequencia": "S1 — A página (planos 1–13, sem narração)",
  "pasta_imagens": "05_MIDIAS/EP01_atencao-roubada/cenarios_ia",
  "planos": [
   {
@@ -1133,6 +1133,700 @@
    "desfoque_movimento": true,
    "transicao_saida": "preto",
    "dur_transicao": 0.4
+  },
+  {
+   "id": "P08",
+   "imagem": "S1_P08_investigadora.png",
+   "ini": 32.9,
+   "fim": 43.5,
+   "intencao": "Lia investiga: a câmera desliza pela mesa, da lâmpada à balança das evidências.",
+   "camera": {
+    "cx": [
+     [
+      0,
+      0.4
+     ],
+     [
+      10.6,
+      0.6
+     ]
+    ],
+    "cy": [
+     [
+      0,
+      0.46
+     ],
+     [
+      10.6,
+      0.47
+     ]
+    ],
+    "zoom": [
+     [
+      0,
+      1.3
+     ],
+     [
+      10.6,
+      1.22
+     ]
+    ],
+    "tx": [
+     [
+      0,
+      18.0
+     ],
+     [
+      10.6,
+      -18.0
+     ]
+    ],
+    "dolly": 0.04,
+    "dref": 0.5
+   },
+   "foco": {
+    "plano": [
+     [
+      0,
+      0.7
+     ],
+     [
+      5,
+      0.7
+     ],
+     [
+      8,
+      0.55
+     ]
+    ],
+    "abertura": 1.0
+   },
+   "efeitos": [
+    {
+     "tipo": "raios",
+     "xy": [
+      350,
+      360
+     ],
+     "z": 0.45,
+     "cor": "#FFD29A",
+     "intens": 0.38,
+     "tremula": true,
+     "raio_fonte": 320,
+     "alcance": 0.4
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      350,
+      370
+     ],
+     "z": 0.6,
+     "faixa_z": 0.5,
+     "raio": 760,
+     "cor": "#FFB86A",
+     "intens": 0.16,
+     "tremula": true
+    },
+    {
+     "tipo": "reflexo",
+     "xy": [
+      850,
+      580
+     ],
+     "raio": 120,
+     "curva": [
+      [
+       0,
+       0.0
+      ],
+      [
+       3,
+       0.8
+      ],
+      [
+       6,
+       0.3
+      ],
+      [
+       9,
+       0.9
+      ]
+     ],
+     "cor": "#FFF1D6",
+     "intens": 0.45
+    },
+    {
+     "tipo": "poeira",
+     "area": [
+      200,
+      250,
+      1300,
+      800
+     ],
+     "prof": [
+      0.4,
+      0.9
+     ],
+     "n": 70,
+     "raio": [
+      1.2,
+      3.0
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.5,
+     "ciclo": 9
+    }
+   ],
+   "bloom": 0.4,
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5,
+   "camadas": []
+  },
+  {
+   "id": "P09",
+   "imagem": "S1_P09_praca.png",
+   "ini": 43.5,
+   "fim": 50.4,
+   "intencao": "A praça das certezas: a grua desce do céu de vozes até a lente de Lia.",
+   "camera": {
+    "cx": [
+     [
+      0,
+      0.5
+     ],
+     [
+      6.9,
+      0.46
+     ]
+    ],
+    "cy": [
+     [
+      0,
+      0.34
+     ],
+     [
+      6.9,
+      0.56
+     ]
+    ],
+    "zoom": [
+     [
+      0,
+      1.35
+     ],
+     [
+      6.9,
+      1.12
+     ]
+    ],
+    "ty": [
+     [
+      0,
+      -26.0
+     ],
+     [
+      6.9,
+      18.0
+     ]
+    ],
+    "dolly": [
+     [
+      0,
+      0.0
+     ],
+     [
+      6.9,
+      0.08
+     ]
+    ],
+    "dref": 0.5
+   },
+   "efeitos": [
+    {
+     "tipo": "raios",
+     "xy": [
+      1250,
+      640
+     ],
+     "z": 0.2,
+     "cor": "#FFD7A0",
+     "intens": 0.3,
+     "raio_fonte": 520,
+     "alcance": 0.4,
+     "limiar": 0.6
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      80,
+      580
+     ],
+     "z": 0.4,
+     "faixa_z": 0.5,
+     "raio": 220,
+     "cor": "#FFB45A",
+     "intens": 0.25,
+     "tremula": true
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      1804,
+      670
+     ],
+     "z": 0.4,
+     "faixa_z": 0.5,
+     "raio": 220,
+     "cor": "#FFB45A",
+     "intens": 0.25,
+     "tremula": true
+    },
+    {
+     "tipo": "reflexo",
+     "xy": [
+      830,
+      560
+     ],
+     "raio": 110,
+     "curva": [
+      [
+       0,
+       0.0
+      ],
+      [
+       4.5,
+       0.0
+      ],
+      [
+       6.9,
+       0.9
+      ]
+     ],
+     "cor": "#FFF1D6",
+     "intens": 0.5
+    },
+    {
+     "tipo": "poeira",
+     "area": [
+      0,
+      0,
+      1920,
+      700
+     ],
+     "prof": [
+      0.1,
+      0.6
+     ],
+     "n": 60,
+     "raio": [
+      1.2,
+      2.8
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.4,
+     "ciclo": 8
+    }
+   ],
+   "bloom": 0.35,
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5,
+   "camadas": [
+    0.5
+   ]
+  },
+  {
+   "id": "P10",
+   "imagem": "S1_P10_calendario.png",
+   "ini": 50.4,
+   "fim": 55.4,
+   "intencao": "O primeiro dia acende: a câmera se aproxima do quadrado iluminado.",
+   "camera": {
+    "cx": [
+     [
+      0,
+      0.5
+     ],
+     [
+      5,
+      0.38
+     ]
+    ],
+    "cy": [
+     [
+      0,
+      0.5
+     ],
+     [
+      5,
+      0.28
+     ]
+    ],
+    "zoom": [
+     [
+      0,
+      1.02
+     ],
+     [
+      5,
+      1.75
+     ]
+    ],
+    "dref": 0.5
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      700,
+      270
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 200,
+     "cor": "#FFC070",
+     "curva": [
+      [
+       0,
+       0.2
+      ],
+      [
+       2.5,
+       0.45
+      ],
+      [
+       5,
+       0.65
+      ]
+     ],
+     "pulso": 1.4
+    },
+    {
+     "tipo": "poeira",
+     "area": [
+      500,
+      100,
+      1000,
+      500
+     ],
+     "prof": [
+      0.3,
+      0.7
+     ],
+     "n": 30,
+     "raio": [
+      1.0,
+      2.4
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.4,
+     "ciclo": 7
+    }
+   ],
+   "bloom": 0.45,
+   "transicao_saida": "fusao",
+   "dur_transicao": 0.6,
+   "camadas": []
+  },
+  {
+   "id": "P11",
+   "imagem": "S1_P11_estrada.png",
+   "ini": 55.4,
+   "fim": 61.4,
+   "intencao": "Lia segue pela estrada ao pôr do sol; a câmera a acompanha rumo à bifurcação.",
+   "camera": {
+    "cx": [
+     [
+      0,
+      0.44
+     ],
+     [
+      6,
+      0.46
+     ]
+    ],
+    "cy": [
+     [
+      0,
+      0.56
+     ],
+     [
+      6,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0,
+      1.12
+     ],
+     [
+      6,
+      1.32
+     ]
+    ],
+    "tx": [
+     [
+      0,
+      10.0
+     ],
+     [
+      6,
+      -10.0
+     ]
+    ],
+    "dolly": [
+     [
+      0,
+      0.0
+     ],
+     [
+      6,
+      0.16
+     ]
+    ],
+    "dref": 0.45
+   },
+   "foco": {
+    "plano": 0.6,
+    "abertura": 0.8
+   },
+   "efeitos": [
+    {
+     "tipo": "raios",
+     "xy": [
+      1150,
+      450
+     ],
+     "z": 0.1,
+     "cor": "#FFD7A0",
+     "intens": 0.45,
+     "raio_fonte": 480,
+     "alcance": 0.5,
+     "limiar": 0.62
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      1150,
+      450
+     ],
+     "z": 0.2,
+     "faixa_z": 0.9,
+     "raio": 700,
+     "cor": "#FFB86A",
+     "intens": 0.15
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      1480,
+      520
+     ],
+     "z": 0.3,
+     "faixa_z": 0.3,
+     "raio": 120,
+     "cor": "#FFB45A",
+     "intens": 0.3,
+     "tremula": true
+    },
+    {
+     "tipo": "poeira",
+     "area": [
+      300,
+      300,
+      1700,
+      1000
+     ],
+     "prof": [
+      0.3,
+      0.9
+     ],
+     "n": 60,
+     "raio": [
+      1.2,
+      3.0
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.45,
+     "ciclo": 8
+    }
+   ],
+   "bloom": 0.4,
+   "transicao_saida": "corte",
+   "camadas": [
+    0.5
+   ]
+  },
+  {
+   "id": "P12",
+   "imagem": "S1_P12_lanterna.png",
+   "ini": 61.4,
+   "fim": 66.6,
+   "intencao": "A lanterna nas mãos de Lia: a câmera se aproxima e a chama cresce, abrindo o caminho na névoa.",
+   "camera": {
+    "cx": [
+     [
+      0,
+      0.52
+     ],
+     [
+      5.2,
+      0.42
+     ]
+    ],
+    "cy": [
+     [
+      0,
+      0.5
+     ],
+     [
+      5.2,
+      0.53
+     ]
+    ],
+    "zoom": [
+     [
+      0,
+      1.05
+     ],
+     [
+      5.2,
+      1.45
+     ]
+    ],
+    "tx": [
+     [
+      0,
+      16.0
+     ],
+     [
+      5.2,
+      -16.0
+     ]
+    ],
+    "dolly": [
+     [
+      0,
+      0.0
+     ],
+     [
+      5.2,
+      0.12
+     ]
+    ],
+    "dref": 0.4
+   },
+   "foco": {
+    "plano": 0.75,
+    "abertura": 1.0
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      685,
+      590
+     ],
+     "z": 0.8,
+     "faixa_z": 1.0,
+     "raio": 520,
+     "cor": "#FFB45A",
+     "curva": [
+      [
+       0,
+       0.25
+      ],
+      [
+       3,
+       0.55
+      ],
+      [
+       5.2,
+       0.85
+      ]
+     ],
+     "tremula": true
+    },
+    {
+     "tipo": "raios",
+     "xy": [
+      685,
+      590
+     ],
+     "z": 0.8,
+     "cor": "#FFD29A",
+     "curva": [
+      [
+       0,
+       0.3
+      ],
+      [
+       5.2,
+       0.6
+      ]
+     ],
+     "tremula": true,
+     "raio_fonte": 300,
+     "alcance": 0.5,
+     "limiar": 0.6
+    },
+    {
+     "tipo": "nevoa",
+     "area": [
+      900,
+      300,
+      1920,
+      1080
+     ],
+     "prof": [
+      0.0,
+      0.4
+     ],
+     "n": 14,
+     "raio": [
+      30,
+      60
+     ],
+     "cor": "#8FB2D9",
+     "intens": 0.12,
+     "ciclo": 10
+    },
+    {
+     "tipo": "poeira",
+     "area": [
+      450,
+      300,
+      1300,
+      900
+     ],
+     "prof": [
+      0.5,
+      0.9
+     ],
+     "n": 50,
+     "raio": [
+      1.2,
+      3.0
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.55,
+     "ciclo": 7
+    }
+   ],
+   "bloom": 0.5,
+   "transicao_saida": "preto",
+   "dur_transicao": 0.8,
+   "camadas": [
+    0.5
+   ]
+  },
+  {
+   "id": "P13",
+   "gerador": "monograma",
+   "ini": 66.6,
+   "fim": 71.6,
+   "intencao": "Assinatura: um arco de luz âmbar se desenha e um ponto acende (sem texto)."
   }
  ]
 }

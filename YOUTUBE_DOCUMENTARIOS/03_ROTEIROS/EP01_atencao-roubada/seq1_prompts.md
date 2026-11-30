@@ -18,7 +18,7 @@ Sufixo de estilo comum: *Same flat 2D editorial illustration style: clean shapes
 | P09 praça de certezas | pendente | — | S1_P09_praca.png |
 | P10 calendário 31 quadrados | pendente | — | S1_P10_calendario.png |
 | P11 estrada / bifurcação | pendente | — | S1_P11_estrada.png |
-| P12 mãos e lanterna | pendente | — | S1_P12_lanterna.png |
+| P12 mãos e lanterna | ✅ gerado | MAHcb3jx390 | S1_P12_lanterna.png |
 | P13 monograma de luz | feito pelo sistema (não usa IA) | — | — |
 
 Prompts completos: ver histórico de geração (cada plano descreve a ação do storyboard em DIRECAO_DE_ARTE_v2.md §5).
