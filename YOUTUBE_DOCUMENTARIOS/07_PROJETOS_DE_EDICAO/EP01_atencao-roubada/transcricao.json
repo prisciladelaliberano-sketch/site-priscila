@@ -5,422 +5,544 @@
  "modelo": "small",
  "segmentos": [
   {
-   "ini": 2.16,
-   "fim": 3.22,
-   "texto": "deitores. E a minha opinião é, que elas estão por aqui?",
+   "ini": 1.04,
+   "fim": 6.52,
+   "texto": "Pense na última vez em que você leu uma página inteira sem pegar o celular.",
    "palavras": [
     {
-     "p": "deitores.",
-     "ini": 2.16,
-     "fim": 2.92,
-     "conf": 0.001
-    },
-    {
-     "p": "E",
-     "ini": 2.92,
-     "fim": 2.92,
-     "conf": 0.031
-    },
-    {
-     "p": "a",
-     "ini": 2.92,
-     "fim": 2.92,
-     "conf": 0.022
-    },
-    {
-     "p": "minha",
-     "ini": 2.92,
-     "fim": 2.92,
-     "conf": 0.006
-    },
-    {
-     "p": "opinião",
-     "ini": 2.92,
-     "fim": 2.92,
-     "conf": 0.482
-    },
-    {
-     "p": "é,",
-     "ini": 2.92,
-     "fim": 2.92,
-     "conf": 0.656
-    },
-    {
-     "p": "que",
-     "ini": 2.92,
-     "fim": 2.92,
-     "conf": 0.07
-    },
-    {
-     "p": "elas",
-     "ini": 2.92,
-     "fim": 3.22,
-     "conf": 0.001
-    },
-    {
-     "p": "estão",
-     "ini": 3.22,
-     "fim": 3.22,
-     "conf": 0.048
-    },
-    {
-     "p": "por",
-     "ini": 3.22,
-     "fim": 3.22,
-     "conf": 0.006
-    },
-    {
-     "p": "aqui?",
-     "ini": 3.22,
-     "fim": 3.22,
-     "conf": 0.095
-    }
-   ]
-  },
-  {
-   "ini": 3.22,
-   "fim": 3.82,
-   "texto": "Se você não gostou de ler, você pode poder te encontrar no vídeo na pouca",
-   "palavras": [
-    {
-     "p": "Se",
-     "ini": 3.22,
-     "fim": 3.22,
-     "conf": 0.031
-    },
-    {
-     "p": "você",
-     "ini": 3.22,
-     "fim": 3.22,
-     "conf": 0.269
-    },
-    {
-     "p": "não",
-     "ini": 3.22,
-     "fim": 3.5,
-     "conf": 0.1
-    },
-    {
-     "p": "gostou",
-     "ini": 3.5,
-     "fim": 3.5,
-     "conf": 0.454
-    },
-    {
-     "p": "de",
-     "ini": 3.5,
-     "fim": 3.5,
-     "conf": 0.211
-    },
-    {
-     "p": "ler,",
-     "ini": 3.5,
-     "fim": 3.5,
-     "conf": 0.025
-    },
-    {
-     "p": "você",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.028
-    },
-    {
-     "p": "pode",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.439
-    },
-    {
-     "p": "poder",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.005
-    },
-    {
-     "p": "te",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.012
-    },
-    {
-     "p": "encontrar",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.014
-    },
-    {
-     "p": "no",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.257
-    },
-    {
-     "p": "vídeo",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.019
+     "p": "Pense",
+     "ini": 1.04,
+     "fim": 1.74,
+     "conf": 0.763
     },
     {
      "p": "na",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.016
+     "ini": 1.74,
+     "fim": 1.98,
+     "conf": 0.96
     },
     {
-     "p": "pouca",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.485
-    }
-   ]
-  },
-  {
-   "ini": 3.82,
-   "fim": 6.5,
-   "texto": "Já usamos uma página inteira sem pegar o celular.",
-   "palavras": [
-    {
-     "p": "Já",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.003
+     "p": "última",
+     "ini": 1.98,
+     "fim": 2.22,
+     "conf": 0.992
     },
     {
-     "p": "usamos",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.353
+     "p": "vez",
+     "ini": 2.22,
+     "fim": 2.66,
+     "conf": 0.998
+    },
+    {
+     "p": "em",
+     "ini": 2.66,
+     "fim": 2.82,
+     "conf": 0.972
+    },
+    {
+     "p": "que",
+     "ini": 2.82,
+     "fim": 2.92,
+     "conf": 0.998
+    },
+    {
+     "p": "você",
+     "ini": 2.92,
+     "fim": 3.24,
+     "conf": 0.994
+    },
+    {
+     "p": "leu",
+     "ini": 3.24,
+     "fim": 3.56,
+     "conf": 0.868
     },
     {
      "p": "uma",
-     "ini": 3.82,
-     "fim": 3.82,
-     "conf": 0.074
+     "ini": 3.56,
+     "fim": 3.78,
+     "conf": 0.985
     },
     {
      "p": "página",
-     "ini": 3.82,
-     "fim": 3.98,
-     "conf": 0.048
+     "ini": 3.78,
+     "fim": 4.14,
+     "conf": 0.996
     },
     {
      "p": "inteira",
-     "ini": 3.98,
-     "fim": 5.0,
-     "conf": 0.628
+     "ini": 4.14,
+     "fim": 5.02,
+     "conf": 0.983
     },
     {
      "p": "sem",
-     "ini": 5.0,
+     "ini": 5.02,
      "fim": 5.58,
-     "conf": 0.089
+     "conf": 0.79
     },
     {
      "p": "pegar",
      "ini": 5.58,
-     "fim": 5.88,
-     "conf": 0.386
+     "fim": 5.94,
+     "conf": 0.997
     },
     {
      "p": "o",
-     "ini": 5.88,
+     "ini": 5.94,
      "fim": 6.06,
-     "conf": 0.961
+     "conf": 0.987
     },
     {
      "p": "celular.",
      "ini": 6.06,
-     "fim": 6.5,
+     "fim": 6.52,
+     "conf": 0.997
+    }
+   ]
+  },
+  {
+   "ini": 7.02,
+   "fim": 13.48,
+   "texto": "Não parágrafo, uma página inteira do começo ao fim, sem checar absolutamente nada.",
+   "palavras": [
+    {
+     "p": "Não",
+     "ini": 7.02,
+     "fim": 7.34,
+     "conf": 0.943
+    },
+    {
+     "p": "parágrafo,",
+     "ini": 7.34,
+     "fim": 8.18,
+     "conf": 0.834
+    },
+    {
+     "p": "uma",
+     "ini": 8.34,
+     "fim": 8.48,
+     "conf": 0.97
+    },
+    {
+     "p": "página",
+     "ini": 8.48,
+     "fim": 8.96,
+     "conf": 0.99
+    },
+    {
+     "p": "inteira",
+     "ini": 8.96,
+     "fim": 9.78,
+     "conf": 0.985
+    },
+    {
+     "p": "do",
+     "ini": 9.78,
+     "fim": 10.02,
+     "conf": 0.814
+    },
+    {
+     "p": "começo",
+     "ini": 10.02,
+     "fim": 10.38,
+     "conf": 0.994
+    },
+    {
+     "p": "ao",
+     "ini": 10.38,
+     "fim": 10.7,
+     "conf": 0.985
+    },
+    {
+     "p": "fim,",
+     "ini": 10.7,
+     "fim": 10.92,
+     "conf": 0.988
+    },
+    {
+     "p": "sem",
+     "ini": 11.26,
+     "fim": 11.54,
+     "conf": 0.993
+    },
+    {
+     "p": "checar",
+     "ini": 11.54,
+     "fim": 11.94,
+     "conf": 0.984
+    },
+    {
+     "p": "absolutamente",
+     "ini": 11.94,
+     "fim": 12.68,
+     "conf": 0.989
+    },
+    {
+     "p": "nada.",
+     "ini": 12.68,
+     "fim": 13.48,
      "conf": 0.998
     }
    ]
   },
   {
-   "ini": 7.08,
-   "fim": 28.96,
-   "texto": "E agora, se você não gostou de ler, você pode ter umaVIEW.",
+   "ini": 14.2,
+   "fim": 17.96,
+   "texto": "Se você precisou pensar para lembrar, você não está sozinho.",
    "palavras": [
     {
-     "p": "E",
-     "ini": 7.08,
-     "fim": 7.38,
-     "conf": 0.031
-    },
-    {
-     "p": "agora,",
-     "ini": 7.38,
-     "fim": 7.38,
-     "conf": 0.014
-    },
-    {
-     "p": "se",
-     "ini": 7.38,
-     "fim": 7.38,
-     "conf": 0.071
+     "p": "Se",
+     "ini": 14.2,
+     "fim": 14.42,
+     "conf": 0.984
     },
     {
      "p": "você",
-     "ini": 7.38,
-     "fim": 7.38,
-     "conf": 0.845
+     "ini": 14.42,
+     "fim": 14.68,
+     "conf": 0.988
+    },
+    {
+     "p": "precisou",
+     "ini": 14.68,
+     "fim": 15.28,
+     "conf": 0.997
+    },
+    {
+     "p": "pensar",
+     "ini": 15.28,
+     "fim": 15.76,
+     "conf": 0.979
+    },
+    {
+     "p": "para",
+     "ini": 15.76,
+     "fim": 16.12,
+     "conf": 0.983
+    },
+    {
+     "p": "lembrar,",
+     "ini": 16.12,
+     "fim": 16.56,
+     "conf": 0.994
+    },
+    {
+     "p": "você",
+     "ini": 16.92,
+     "fim": 17.1,
+     "conf": 0.989
     },
     {
      "p": "não",
-     "ini": 7.38,
-     "fim": 7.38,
-     "conf": 0.327
+     "ini": 17.1,
+     "fim": 17.26,
+     "conf": 0.995
     },
     {
-     "p": "gostou",
-     "ini": 7.38,
-     "fim": 8.14,
-     "conf": 0.853
+     "p": "está",
+     "ini": 17.26,
+     "fim": 17.5,
+     "conf": 0.993
     },
     {
-     "p": "de",
-     "ini": 8.14,
-     "fim": 22.1,
-     "conf": 0.743
-    },
-    {
-     "p": "ler,",
-     "ini": 22.1,
-     "fim": 22.48,
-     "conf": 0.861
-    },
-    {
-     "p": "você",
-     "ini": 28.08,
-     "fim": 28.14,
-     "conf": 0.33
-    },
-    {
-     "p": "pode",
-     "ini": 28.14,
-     "fim": 28.14,
-     "conf": 0.879
-    },
-    {
-     "p": "ter",
-     "ini": 28.14,
-     "fim": 28.14,
-     "conf": 0.167
-    },
-    {
-     "p": "umaVIEW.",
-     "ini": 28.14,
-     "fim": 28.96,
-     "conf": 0.181
+     "p": "sozinho.",
+     "ini": 17.5,
+     "fim": 17.96,
+     "conf": 0.894
     }
    ]
   },
   {
-   "ini": 28.96,
-   "fim": 35.18,
-   "texto": "conversas. A nossa atenção está sendo roubada? Neste documentário, quero",
+   "ini": 18.5,
+   "fim": 24.38,
+   "texto": "Em algum momento, a sensação de estar sempre um pouco distraído virou parte do nosso cotidiano.",
    "palavras": [
     {
-     "p": "conversas.",
-     "ini": 28.96,
-     "fim": 29.66,
-     "conf": 0.613
+     "p": "Em",
+     "ini": 18.5,
+     "fim": 18.88,
+     "conf": 0.984
     },
     {
-     "p": "A",
-     "ini": 30.08,
-     "fim": 30.44,
-     "conf": 0.924
+     "p": "algum",
+     "ini": 18.88,
+     "fim": 19.14,
+     "conf": 0.997
     },
     {
-     "p": "nossa",
-     "ini": 30.44,
-     "fim": 30.66,
+     "p": "momento,",
+     "ini": 19.14,
+     "fim": 19.52,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 19.96,
+     "fim": 20.02,
+     "conf": 0.995
+    },
+    {
+     "p": "sensação",
+     "ini": 20.02,
+     "fim": 20.62,
+     "conf": 0.995
+    },
+    {
+     "p": "de",
+     "ini": 20.62,
+     "fim": 20.82,
+     "conf": 0.997
+    },
+    {
+     "p": "estar",
+     "ini": 20.82,
+     "fim": 21.06,
+     "conf": 0.988
+    },
+    {
+     "p": "sempre",
+     "ini": 21.06,
+     "fim": 21.54,
+     "conf": 0.994
+    },
+    {
+     "p": "um",
+     "ini": 21.54,
+     "fim": 21.68,
+     "conf": 0.99
+    },
+    {
+     "p": "pouco",
+     "ini": 21.68,
+     "fim": 21.94,
      "conf": 0.998
     },
     {
-     "p": "atenção",
-     "ini": 30.66,
-     "fim": 31.22,
+     "p": "distraído",
+     "ini": 21.94,
+     "fim": 22.64,
      "conf": 0.989
+    },
+    {
+     "p": "virou",
+     "ini": 22.64,
+     "fim": 22.98,
+     "conf": 0.983
+    },
+    {
+     "p": "parte",
+     "ini": 22.98,
+     "fim": 23.28,
+     "conf": 0.997
+    },
+    {
+     "p": "do",
+     "ini": 23.28,
+     "fim": 23.52,
+     "conf": 0.971
+    },
+    {
+     "p": "nosso",
+     "ini": 23.52,
+     "fim": 23.7,
+     "conf": 0.969
+    },
+    {
+     "p": "cotidiano.",
+     "ini": 23.7,
+     "fim": 24.38,
+     "conf": 0.916
+    }
+   ]
+  },
+  {
+   "ini": 25.08,
+   "fim": 29.64,
+   "texto": "E daí surge uma pergunta que aparece em livros, manchetes e conversas.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 25.08,
+     "fim": 25.4,
+     "conf": 0.851
+    },
+    {
+     "p": "daí",
+     "ini": 25.4,
+     "fim": 25.58,
+     "conf": 0.946
+    },
+    {
+     "p": "surge",
+     "ini": 25.58,
+     "fim": 25.88,
+     "conf": 0.641
+    },
+    {
+     "p": "uma",
+     "ini": 25.88,
+     "fim": 26.12,
+     "conf": 0.927
+    },
+    {
+     "p": "pergunta",
+     "ini": 26.12,
+     "fim": 26.54,
+     "conf": 0.997
+    },
+    {
+     "p": "que",
+     "ini": 26.54,
+     "fim": 26.78,
+     "conf": 0.985
+    },
+    {
+     "p": "aparece",
+     "ini": 26.78,
+     "fim": 27.12,
+     "conf": 0.301
+    },
+    {
+     "p": "em",
+     "ini": 27.12,
+     "fim": 27.46,
+     "conf": 0.992
+    },
+    {
+     "p": "livros,",
+     "ini": 27.46,
+     "fim": 27.94,
+     "conf": 0.992
+    },
+    {
+     "p": "manchetes",
+     "ini": 28.08,
+     "fim": 28.9,
+     "conf": 0.839
+    },
+    {
+     "p": "e",
+     "ini": 28.9,
+     "fim": 29.02,
+     "conf": 0.98
+    },
+    {
+     "p": "conversas.",
+     "ini": 29.02,
+     "fim": 29.64,
+     "conf": 0.996
+    }
+   ]
+  },
+  {
+   "ini": 29.64,
+   "fim": 32.36,
+   "texto": "A nossa atenção está sendo roubada?",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 29.64,
+     "fim": 30.42,
+     "conf": 0.099
+    },
+    {
+     "p": "nossa",
+     "ini": 30.42,
+     "fim": 30.64,
+     "conf": 0.989
+    },
+    {
+     "p": "atenção",
+     "ini": 30.64,
+     "fim": 31.22,
+     "conf": 0.986
     },
     {
      "p": "está",
      "ini": 31.22,
      "fim": 31.46,
-     "conf": 0.983
+     "conf": 0.962
     },
     {
      "p": "sendo",
      "ini": 31.46,
      "fim": 31.78,
-     "conf": 0.998
+     "conf": 0.997
     },
     {
      "p": "roubada?",
      "ini": 31.78,
      "fim": 32.36,
      "conf": 0.997
-    },
+    }
+   ]
+  },
+  {
+   "ini": 33.14,
+   "fim": 37.02,
+   "texto": "Neste documentário, quero responder essa pergunta com vocês.",
+   "palavras": [
     {
      "p": "Neste",
-     "ini": 33.06,
-     "fim": 33.6,
-     "conf": 0.85
+     "ini": 33.14,
+     "fim": 33.58,
+     "conf": 0.75
     },
     {
      "p": "documentário,",
-     "ini": 33.6,
+     "ini": 33.58,
      "fim": 34.38,
-     "conf": 0.998
+     "conf": 0.997
     },
     {
      "p": "quero",
      "ini": 34.7,
      "fim": 35.18,
-     "conf": 0.949
-    }
-   ]
-  },
-  {
-   "ini": 35.18,
-   "fim": 40.82,
-   "texto": "responder essa pergunta com vocês. Vamos ver o que os estudos mostram, onde eles",
-   "palavras": [
+     "conf": 0.93
+    },
     {
      "p": "responder",
      "ini": 35.18,
-     "fim": 35.58,
+     "fim": 35.6,
      "conf": 0.998
     },
     {
      "p": "essa",
-     "ini": 35.58,
+     "ini": 35.6,
      "fim": 35.88,
-     "conf": 0.809
+     "conf": 0.756
     },
     {
      "p": "pergunta",
      "ini": 35.88,
-     "fim": 36.22,
+     "fim": 36.24,
      "conf": 0.996
     },
     {
      "p": "com",
-     "ini": 36.22,
+     "ini": 36.24,
      "fim": 36.58,
-     "conf": 0.994
+     "conf": 0.985
     },
     {
      "p": "vocês.",
      "ini": 36.58,
      "fim": 37.02,
-     "conf": 0.949
-    },
+     "conf": 0.924
+    }
+   ]
+  },
+  {
+   "ini": 37.76,
+   "fim": 43.26,
+   "texto": "Vamos ver o que os estudos mostram, onde eles discordam e o que ainda ninguém sabe.",
+   "palavras": [
     {
      "p": "Vamos",
-     "ini": 37.84,
+     "ini": 37.76,
      "fim": 38.08,
-     "conf": 0.935
+     "conf": 0.925
     },
     {
      "p": "ver",
@@ -432,7 +554,7 @@
      "p": "o",
      "ini": 38.36,
      "fim": 38.52,
-     "conf": 0.992
+     "conf": 0.991
     },
     {
      "p": "que",
@@ -444,108 +566,108 @@
      "p": "os",
      "ini": 38.58,
      "fim": 38.74,
-     "conf": 0.972
+     "conf": 0.968
     },
     {
      "p": "estudos",
      "ini": 38.74,
      "fim": 39.18,
-     "conf": 0.993
+     "conf": 0.995
     },
     {
      "p": "mostram,",
      "ini": 39.18,
-     "fim": 39.68,
-     "conf": 0.987
+     "fim": 39.7,
+     "conf": 0.988
     },
     {
      "p": "onde",
      "ini": 40.06,
-     "fim": 40.5,
-     "conf": 0.989
+     "fim": 40.52,
+     "conf": 0.985
     },
     {
      "p": "eles",
-     "ini": 40.5,
+     "ini": 40.52,
      "fim": 40.82,
-     "conf": 0.993
-    }
-   ]
-  },
-  {
-   "ini": 40.82,
-   "fim": 46.36,
-   "texto": "discordam e o que ainda ninguém sabe, porque quando o assunto é atenção, há",
-   "palavras": [
+     "conf": 0.992
+    },
     {
      "p": "discordam",
      "ini": 40.82,
      "fim": 41.56,
-     "conf": 0.991
+     "conf": 0.99
     },
     {
      "p": "e",
      "ini": 41.56,
      "fim": 41.96,
-     "conf": 0.841
+     "conf": 0.79
     },
     {
      "p": "o",
      "ini": 41.96,
      "fim": 42.08,
-     "conf": 0.995
+     "conf": 0.996
     },
     {
      "p": "que",
      "ini": 42.08,
      "fim": 42.2,
-     "conf": 0.999
+     "conf": 0.998
     },
     {
      "p": "ainda",
      "ini": 42.2,
      "fim": 42.5,
-     "conf": 0.905
+     "conf": 0.873
     },
     {
      "p": "ninguém",
      "ini": 42.5,
      "fim": 42.8,
-     "conf": 0.994
+     "conf": 0.993
     },
     {
-     "p": "sabe,",
+     "p": "sabe.",
      "ini": 42.8,
      "fim": 43.26,
      "conf": 0.999
-    },
+    }
+   ]
+  },
+  {
+   "ini": 43.74,
+   "fim": 49.78,
+   "texto": "Porque quando o assunto é atenção, há muita certeza circulando, mas nem toda ela vem da ciência.",
+   "palavras": [
     {
-     "p": "porque",
+     "p": "Porque",
      "ini": 43.74,
      "fim": 44.02,
-     "conf": 0.977
+     "conf": 0.911
     },
     {
      "p": "quando",
      "ini": 44.02,
-     "fim": 44.36,
-     "conf": 0.948
+     "fim": 44.34,
+     "conf": 0.889
     },
     {
      "p": "o",
-     "ini": 44.36,
+     "ini": 44.34,
      "fim": 44.56,
-     "conf": 0.747
+     "conf": 0.475
     },
     {
      "p": "assunto",
      "ini": 44.56,
-     "fim": 44.88,
-     "conf": 0.995
+     "fim": 44.9,
+     "conf": 0.997
     },
     {
      "p": "é",
-     "ini": 44.88,
+     "ini": 44.9,
      "fim": 45.08,
      "conf": 0.991
     },
@@ -553,26 +675,19 @@
      "p": "atenção,",
      "ini": 45.08,
      "fim": 45.6,
-     "conf": 0.588
+     "conf": 0.648
     },
     {
      "p": "há",
-     "ini": 46.02,
+     "ini": 46.1,
      "fim": 46.36,
-     "conf": 0.976
-    }
-   ]
-  },
-  {
-   "ini": 46.36,
-   "fim": 51.94,
-   "texto": "muita certeza circulando, mas nem toda ela vem da ciência. Este é também o",
-   "palavras": [
+     "conf": 0.953
+    },
     {
      "p": "muita",
      "ini": 46.36,
      "fim": 46.56,
-     "conf": 0.987
+     "conf": 0.989
     },
     {
      "p": "certeza",
@@ -584,19 +699,19 @@
      "p": "circulando,",
      "ini": 47.04,
      "fim": 47.72,
-     "conf": 0.992
+     "conf": 0.985
     },
     {
      "p": "mas",
-     "ini": 47.96,
-     "fim": 48.22,
-     "conf": 0.992
+     "ini": 47.98,
+     "fim": 48.2,
+     "conf": 0.989
     },
     {
      "p": "nem",
-     "ini": 48.22,
+     "ini": 48.2,
      "fim": 48.4,
-     "conf": 0.996
+     "conf": 0.994
     },
     {
      "p": "toda",
@@ -608,74 +723,74 @@
      "p": "ela",
      "ini": 48.56,
      "fim": 48.88,
-     "conf": 0.965
+     "conf": 0.972
     },
     {
      "p": "vem",
      "ini": 48.88,
      "fim": 49.14,
-     "conf": 0.934
+     "conf": 0.957
     },
     {
      "p": "da",
      "ini": 49.14,
      "fim": 49.3,
-     "conf": 0.986
+     "conf": 0.987
     },
     {
      "p": "ciência.",
      "ini": 49.3,
-     "fim": 49.76,
-     "conf": 0.985
-    },
+     "fim": 49.78,
+     "conf": 0.987
+    }
+   ]
+  },
+  {
+   "ini": 50.7,
+   "fim": 53.52,
+   "texto": "Este é também o primeiro dia de um experimento.",
+   "palavras": [
     {
      "p": "Este",
-     "ini": 50.64,
+     "ini": 50.7,
      "fim": 51.22,
-     "conf": 0.96
+     "conf": 0.956
     },
     {
      "p": "é",
      "ini": 51.22,
      "fim": 51.44,
-     "conf": 0.984
+     "conf": 0.981
     },
     {
      "p": "também",
      "ini": 51.44,
-     "fim": 51.78,
-     "conf": 0.922
+     "fim": 51.8,
+     "conf": 0.912
     },
     {
      "p": "o",
-     "ini": 51.78,
+     "ini": 51.8,
      "fim": 51.94,
-     "conf": 0.996
-    }
-   ]
-  },
-  {
-   "ini": 51.94,
-   "fim": 57.02,
-   "texto": "primeiro dia de um experimento. Durante 31 dias, vamos investigar como",
-   "palavras": [
+     "conf": 0.994
+    },
     {
      "p": "primeiro",
      "ini": 51.94,
-     "fim": 52.24,
-     "conf": 0.991
+     "fim": 52.22,
+     "conf": 0.986
     },
     {
      "p": "dia",
-     "ini": 52.24,
+     "ini": 52.22,
      "fim": 52.56,
-     "conf": 0.996
+     "conf": 0.995
     },
     {
      "p": "de",
      "ini": 52.56,
      "fim": 52.68,
-     "conf": 0.997
+     "conf": 0.996
     },
     {
      "p": "um",
@@ -688,144 +803,144 @@
      "ini": 52.76,
      "fim": 53.52,
      "conf": 0.997
-    },
+    }
+   ]
+  },
+  {
+   "ini": 53.52,
+   "fim": 61.24,
+   "texto": "Durante 31 dias, vamos investigar como o cérebro, o ambiente e os hábitos moldam as nossas escolhas.",
+   "palavras": [
     {
      "p": "Durante",
-     "ini": 53.86,
+     "ini": 53.52,
      "fim": 54.22,
-     "conf": 0.994
+     "conf": 0.656
     },
     {
      "p": "31",
      "ini": 54.22,
      "fim": 54.76,
-     "conf": 0.965
+     "conf": 0.952
     },
     {
      "p": "dias,",
      "ini": 54.76,
      "fim": 55.16,
-     "conf": 0.995
+     "conf": 0.979
     },
     {
      "p": "vamos",
      "ini": 55.64,
-     "fim": 55.92,
-     "conf": 0.995
+     "fim": 55.9,
+     "conf": 0.979
     },
     {
      "p": "investigar",
-     "ini": 55.92,
+     "ini": 55.9,
      "fim": 56.72,
-     "conf": 0.995
+     "conf": 0.987
     },
     {
      "p": "como",
      "ini": 56.72,
      "fim": 57.02,
-     "conf": 0.98
-    }
-   ]
-  },
-  {
-   "ini": 57.02,
-   "fim": 63.1,
-   "texto": "o cérebro, o ambiente e os hábitos moldam as nossas escolhas, e começamos pelo",
-   "palavras": [
+     "conf": 0.982
+    },
     {
      "p": "o",
      "ini": 57.02,
-     "fim": 57.24,
-     "conf": 0.22
+     "fim": 57.26,
+     "conf": 0.941
     },
     {
      "p": "cérebro,",
-     "ini": 57.24,
-     "fim": 57.64,
-     "conf": 0.792
+     "ini": 57.26,
+     "fim": 57.66,
+     "conf": 0.989
     },
     {
      "p": "o",
      "ini": 58.06,
      "fim": 58.1,
-     "conf": 0.989
+     "conf": 0.981
     },
     {
      "p": "ambiente",
      "ini": 58.1,
-     "fim": 58.48,
-     "conf": 0.998
+     "fim": 58.54,
+     "conf": 0.999
     },
     {
      "p": "e",
-     "ini": 58.48,
+     "ini": 58.54,
      "fim": 59.04,
-     "conf": 0.95
+     "conf": 0.959
     },
     {
      "p": "os",
      "ini": 59.04,
-     "fim": 59.24,
-     "conf": 0.995
+     "fim": 59.26,
+     "conf": 0.996
     },
     {
      "p": "hábitos",
-     "ini": 59.24,
+     "ini": 59.26,
      "fim": 59.7,
-     "conf": 0.993
+     "conf": 0.991
     },
     {
      "p": "moldam",
      "ini": 59.7,
      "fim": 60.12,
-     "conf": 0.942
+     "conf": 0.925
     },
     {
      "p": "as",
      "ini": 60.12,
      "fim": 60.32,
-     "conf": 0.943
+     "conf": 0.953
     },
     {
      "p": "nossas",
      "ini": 60.32,
      "fim": 60.56,
-     "conf": 0.985
+     "conf": 0.98
     },
     {
-     "p": "escolhas,",
+     "p": "escolhas.",
      "ini": 60.56,
      "fim": 61.24,
      "conf": 0.995
-    },
+    }
+   ]
+  },
+  {
+   "ini": 61.68,
+   "fim": 65.2,
+   "texto": "E começamos pelo recurso que sustenta todos os outros.",
+   "palavras": [
     {
-     "p": "e",
-     "ini": 61.6,
+     "p": "E",
+     "ini": 61.68,
      "fim": 62.0,
-     "conf": 0.959
+     "conf": 0.908
     },
     {
      "p": "começamos",
      "ini": 62.0,
      "fim": 62.7,
-     "conf": 0.996
+     "conf": 0.991
     },
     {
      "p": "pelo",
      "ini": 62.7,
-     "fim": 63.1,
-     "conf": 0.982
-    }
-   ]
-  },
-  {
-   "ini": 63.1,
-   "fim": 70.16,
-   "texto": "recurso que sustenta todos os outros. Antes de perguntar se a atenção pode ser",
-   "palavras": [
+     "fim": 63.08,
+     "conf": 0.97
+    },
     {
      "p": "recurso",
-     "ini": 63.1,
+     "ini": 63.08,
      "fim": 63.62,
      "conf": 0.99
     },
@@ -833,41 +948,48 @@
      "p": "que",
      "ini": 63.62,
      "fim": 63.8,
-     "conf": 0.997
+     "conf": 0.996
     },
     {
      "p": "sustenta",
      "ini": 63.8,
-     "fim": 64.26,
-     "conf": 0.965
+     "fim": 64.24,
+     "conf": 0.966
     },
     {
      "p": "todos",
-     "ini": 64.26,
+     "ini": 64.24,
      "fim": 64.68,
-     "conf": 0.99
+     "conf": 0.975
     },
     {
      "p": "os",
      "ini": 64.68,
      "fim": 64.94,
-     "conf": 0.991
+     "conf": 0.993
     },
     {
      "p": "outros.",
      "ini": 64.94,
      "fim": 65.2,
-     "conf": 0.998
-    },
+     "conf": 0.999
+    }
+   ]
+  },
+  {
+   "ini": 68.06,
+   "fim": 72.16,
+   "texto": "Antes de perguntar se a atenção pode ser roubada, vale perguntar.",
+   "palavras": [
     {
      "p": "Antes",
-     "ini": 68.04,
-     "fim": 68.38,
-     "conf": 0.967
+     "ini": 68.06,
+     "fim": 68.4,
+     "conf": 0.97
     },
     {
      "p": "de",
-     "ini": 68.38,
+     "ini": 68.4,
      "fim": 68.54,
      "conf": 0.999
     },
@@ -875,50 +997,43 @@
      "p": "perguntar",
      "ini": 68.54,
      "fim": 69.08,
-     "conf": 0.994
+     "conf": 0.993
     },
     {
      "p": "se",
      "ini": 69.08,
-     "fim": 69.28,
+     "fim": 69.26,
      "conf": 0.989
     },
     {
      "p": "a",
-     "ini": 69.28,
+     "ini": 69.26,
      "fim": 69.38,
-     "conf": 0.936
+     "conf": 0.923
     },
     {
      "p": "atenção",
      "ini": 69.38,
-     "fim": 69.68,
-     "conf": 0.97
+     "fim": 69.66,
+     "conf": 0.973
     },
     {
      "p": "pode",
-     "ini": 69.68,
-     "fim": 69.96,
+     "ini": 69.66,
+     "fim": 69.94,
      "conf": 0.994
     },
     {
      "p": "ser",
-     "ini": 69.96,
+     "ini": 69.94,
      "fim": 70.16,
-     "conf": 0.998
-    }
-   ]
-  },
-  {
-   "ini": 70.16,
-   "fim": 77.7,
-   "texto": "roubada, vale perguntar. O que exatamente é atenção? Na neurociência, a atenção não",
-   "palavras": [
+     "conf": 0.999
+    },
     {
      "p": "roubada,",
      "ini": 70.16,
      "fim": 70.7,
-     "conf": 0.996
+     "conf": 0.997
     },
     {
      "p": "vale",
@@ -930,183 +1045,197 @@
      "p": "perguntar.",
      "ini": 71.46,
      "fim": 72.16,
-     "conf": 0.996
-    },
+     "conf": 0.995
+    }
+   ]
+  },
+  {
+   "ini": 72.72,
+   "fim": 74.5,
+   "texto": "O que exatamente é a atenção?",
+   "palavras": [
     {
      "p": "O",
      "ini": 72.72,
      "fim": 72.82,
-     "conf": 0.977
+     "conf": 0.979
     },
     {
      "p": "que",
      "ini": 72.82,
      "fim": 72.98,
-     "conf": 0.997
+     "conf": 0.996
     },
     {
      "p": "exatamente",
      "ini": 72.98,
-     "fim": 73.48,
-     "conf": 0.876
+     "fim": 73.5,
+     "conf": 0.867
     },
     {
      "p": "é",
-     "ini": 73.48,
+     "ini": 73.5,
      "fim": 74.02,
-     "conf": 0.962
-    },
-    {
-     "p": "atenção?",
-     "ini": 74.02,
-     "fim": 74.42,
-     "conf": 0.22
-    },
-    {
-     "p": "Na",
-     "ini": 75.38,
-     "fim": 75.62,
-     "conf": 0.975
-    },
-    {
-     "p": "neurociência,",
-     "ini": 75.62,
-     "fim": 76.5,
-     "conf": 0.918
+     "conf": 0.942
     },
     {
      "p": "a",
-     "ini": 77.02,
-     "fim": 77.06,
-     "conf": 0.353
+     "ini": 74.02,
+     "fim": 74.1,
+     "conf": 0.848
     },
     {
-     "p": "atenção",
-     "ini": 77.06,
-     "fim": 77.46,
-     "conf": 0.991
-    },
-    {
-     "p": "não",
-     "ini": 77.46,
-     "fim": 77.7,
-     "conf": 0.996
+     "p": "atenção?",
+     "ini": 74.1,
+     "fim": 74.5,
+     "conf": 0.981
     }
    ]
   },
   {
-   "ini": 77.7,
-   "fim": 82.86,
-   "texto": "é uma coisa só. Os pesquisadores Michael Posner e Steven Patterson",
+   "ini": 75.34,
+   "fim": 78.66,
+   "texto": "Na neurociência, atenção não é uma coisa só.",
    "palavras": [
+    {
+     "p": "Na",
+     "ini": 75.34,
+     "fim": 75.6,
+     "conf": 0.98
+    },
+    {
+     "p": "neurociência,",
+     "ini": 75.6,
+     "fim": 76.5,
+     "conf": 0.924
+    },
+    {
+     "p": "atenção",
+     "ini": 76.9,
+     "fim": 77.4,
+     "conf": 0.393
+    },
+    {
+     "p": "não",
+     "ini": 77.4,
+     "fim": 77.7,
+     "conf": 0.996
+    },
     {
      "p": "é",
      "ini": 77.7,
      "fim": 77.9,
-     "conf": 0.999
+     "conf": 0.998
     },
     {
      "p": "uma",
      "ini": 77.9,
      "fim": 78.04,
-     "conf": 0.975
+     "conf": 0.985
     },
     {
      "p": "coisa",
      "ini": 78.04,
      "fim": 78.34,
-     "conf": 0.996
+     "conf": 0.998
     },
     {
      "p": "só.",
      "ini": 78.34,
      "fim": 78.66,
-     "conf": 0.987
-    },
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 79.28,
+   "fim": 82.86,
+   "texto": "Os pesquisadores, Michael Posner e Steven Patterson,",
+   "palavras": [
     {
      "p": "Os",
      "ini": 79.28,
      "fim": 79.46,
-     "conf": 0.991
+     "conf": 0.989
     },
     {
-     "p": "pesquisadores",
+     "p": "pesquisadores,",
      "ini": 79.46,
      "fim": 80.06,
-     "conf": 0.996
+     "conf": 0.995
     },
     {
      "p": "Michael",
-     "ini": 80.06,
+     "ini": 80.52,
      "fim": 80.76,
-     "conf": 0.728
+     "conf": 0.978
     },
     {
      "p": "Posner",
      "ini": 80.76,
      "fim": 81.44,
-     "conf": 0.9
+     "conf": 0.932
     },
     {
      "p": "e",
      "ini": 81.44,
      "fim": 81.66,
-     "conf": 0.997
+     "conf": 0.982
     },
     {
      "p": "Steven",
      "ini": 81.66,
      "fim": 82.12,
-     "conf": 0.786
+     "conf": 0.759
     },
     {
-     "p": "Patterson",
+     "p": "Patterson,",
      "ini": 82.12,
      "fim": 82.86,
-     "conf": 0.826
+     "conf": 0.836
     }
    ]
   },
   {
    "ini": 82.86,
-   "fim": 89.34,
-   "texto": "propuseram que ela funciona como um conjunto de rede no nosso cérebro. Uma nos",
+   "fim": 87.6,
+   "texto": "proposaram que ela funciona como um conjunto de rede no nosso cérebro.",
    "palavras": [
     {
-     "p": "propuseram",
+     "p": "proposaram",
      "ini": 82.86,
-     "fim": 84.14,
-     "conf": 0.603
+     "fim": 84.1,
+     "conf": 0.205
     },
     {
      "p": "que",
-     "ini": 84.14,
+     "ini": 84.1,
      "fim": 84.3,
-     "conf": 0.988
+     "conf": 0.992
     },
     {
      "p": "ela",
      "ini": 84.3,
      "fim": 84.44,
-     "conf": 0.946
+     "conf": 0.962
     },
     {
      "p": "funciona",
      "ini": 84.44,
-     "fim": 84.82,
-     "conf": 0.965
+     "fim": 84.84,
+     "conf": 0.919
     },
     {
      "p": "como",
-     "ini": 84.82,
+     "ini": 84.84,
      "fim": 85.32,
-     "conf": 0.994
+     "conf": 0.993
     },
     {
      "p": "um",
      "ini": 85.32,
      "fim": 85.52,
-     "conf": 0.975
+     "conf": 0.973
     },
     {
      "p": "conjunto",
@@ -1118,19 +1247,19 @@
      "p": "de",
      "ini": 86.0,
      "fim": 86.36,
-     "conf": 0.998
+     "conf": 0.999
     },
     {
      "p": "rede",
      "ini": 86.36,
      "fim": 86.64,
-     "conf": 0.852
+     "conf": 0.823
     },
     {
      "p": "no",
      "ini": 86.64,
      "fim": 86.82,
-     "conf": 0.972
+     "conf": 0.962
     },
     {
      "p": "nosso",
@@ -1143,37 +1272,37 @@
      "ini": 87.06,
      "fim": 87.6,
      "conf": 0.998
-    },
+    }
+   ]
+  },
+  {
+   "ini": 88.24,
+   "fim": 96.74,
+   "texto": "Uma nos mantém em alerta, outra orienta o foco para um lugar, um som, uma ideia.",
+   "palavras": [
     {
      "p": "Uma",
      "ini": 88.24,
      "fim": 88.96,
-     "conf": 0.914
+     "conf": 0.907
     },
     {
      "p": "nos",
      "ini": 88.96,
      "fim": 89.34,
-     "conf": 0.957
-    }
-   ]
-  },
-  {
-   "ini": 89.34,
-   "fim": 98.14,
-   "texto": "mantém em alerta, outra orienta o foco para um lugar, um som, uma ideia e uma terceira,",
-   "palavras": [
+     "conf": 0.951
+    },
     {
      "p": "mantém",
      "ini": 89.34,
      "fim": 89.7,
-     "conf": 0.969
+     "conf": 0.966
     },
     {
      "p": "em",
      "ini": 89.7,
      "fim": 89.94,
-     "conf": 0.972
+     "conf": 0.969
     },
     {
      "p": "alerta,",
@@ -1185,7 +1314,7 @@
      "p": "outra",
      "ini": 90.92,
      "fim": 91.54,
-     "conf": 0.993
+     "conf": 0.992
     },
     {
      "p": "orienta",
@@ -1197,7 +1326,7 @@
      "p": "o",
      "ini": 92.18,
      "fim": 92.26,
-     "conf": 0.993
+     "conf": 0.992
     },
     {
      "p": "foco",
@@ -1215,19 +1344,19 @@
      "p": "um",
      "ini": 92.82,
      "fim": 93.0,
-     "conf": 0.977
+     "conf": 0.978
     },
     {
      "p": "lugar,",
      "ini": 93.0,
      "fim": 93.36,
-     "conf": 0.993
+     "conf": 0.994
     },
     {
      "p": "um",
-     "ini": 94.24,
+     "ini": 94.48,
      "fim": 95.36,
-     "conf": 0.985
+     "conf": 0.984
     },
     {
      "p": "som,",
@@ -1237,82 +1366,82 @@
     },
     {
      "p": "uma",
-     "ini": 96.28,
+     "ini": 96.3,
      "fim": 96.4,
      "conf": 0.994
     },
     {
-     "p": "ideia",
+     "p": "ideia.",
      "ini": 96.4,
-     "fim": 96.76,
-     "conf": 0.97
-    },
+     "fim": 96.74,
+     "conf": 0.969
+    }
+   ]
+  },
+  {
+   "ini": 97.32,
+   "fim": 102.26,
+   "texto": "E uma terceira, que é de controle executivo, ajuda a resolver conflitos,",
+   "palavras": [
     {
-     "p": "e",
-     "ini": 96.76,
-     "fim": 97.36,
-     "conf": 0.682
+     "p": "E",
+     "ini": 97.32,
+     "fim": 97.38,
+     "conf": 0.95
     },
     {
      "p": "uma",
-     "ini": 97.36,
+     "ini": 97.38,
      "fim": 97.52,
-     "conf": 0.991
+     "conf": 0.965
     },
     {
      "p": "terceira,",
      "ini": 97.52,
      "fim": 98.14,
      "conf": 0.995
-    }
-   ]
-  },
-  {
-   "ini": 98.4,
-   "fim": 103.38,
-   "texto": "que é de controle executivo, ajuda a resolver conflitos, a decidir o que",
-   "palavras": [
+    },
     {
      "p": "que",
      "ini": 98.4,
      "fim": 98.58,
-     "conf": 0.988
+     "conf": 0.995
     },
     {
      "p": "é",
      "ini": 98.58,
      "fim": 98.66,
-     "conf": 0.995
+     "conf": 0.997
     },
     {
      "p": "de",
      "ini": 98.66,
      "fim": 98.74,
-     "conf": 0.991
+     "conf": 0.988
     },
     {
      "p": "controle",
      "ini": 98.74,
-     "fim": 99.18,
+     "fim": 99.2,
      "conf": 0.997
     },
     {
      "p": "executivo,",
-     "ini": 99.18,
+     "ini": 99.2,
      "fim": 99.98,
      "conf": 0.997
     },
     {
      "p": "ajuda",
-     "ini": 100.32,
+     "ini": 100.42,
      "fim": 100.98,
-     "conf": 0.98
+     "conf": 0.99
     },
     {
      "p": "a",
      "ini": 100.98,
      "fim": 101.16,
-     "conf": 0.959
+     "conf": 0.953
     },
     {
      "p": "resolver",
@@ -1325,18 +1454,25 @@
      "ini": 101.48,
      "fim": 102.26,
      "conf": 0.985
-    },
+    }
+   ]
+  },
+  {
+   "ini": 102.46,
+   "fim": 105.96,
+   "texto": "a decidir o que importa quando tudo pede uma prioridade.",
+   "palavras": [
     {
      "p": "a",
-     "ini": 102.44,
+     "ini": 102.46,
      "fim": 102.64,
-     "conf": 0.974
+     "conf": 0.975
     },
     {
      "p": "decidir",
      "ini": 102.64,
      "fim": 103.12,
-     "conf": 0.994
+     "conf": 0.995
     },
     {
      "p": "o",
@@ -1348,15 +1484,8 @@
      "p": "que",
      "ini": 103.28,
      "fim": 103.38,
-     "conf": 0.999
-    }
-   ]
-  },
-  {
-   "ini": 103.38,
-   "fim": 108.52,
-   "texto": "importa quando tudo pede uma prioridade. O ponto central é que esse",
-   "palavras": [
+     "conf": 0.998
+    },
     {
      "p": "importa",
      "ini": 103.38,
@@ -1366,38 +1495,45 @@
     {
      "p": "quando",
      "ini": 103.76,
-     "fim": 104.22,
-     "conf": 0.948
+     "fim": 104.2,
+     "conf": 0.957
     },
     {
      "p": "tudo",
-     "ini": 104.22,
-     "fim": 104.62,
-     "conf": 0.991
+     "ini": 104.2,
+     "fim": 104.64,
+     "conf": 0.99
     },
     {
      "p": "pede",
-     "ini": 104.62,
+     "ini": 104.64,
      "fim": 105.08,
-     "conf": 0.99
+     "conf": 0.992
     },
     {
      "p": "uma",
      "ini": 105.08,
      "fim": 105.3,
-     "conf": 0.981
+     "conf": 0.98
     },
     {
      "p": "prioridade.",
      "ini": 105.3,
-     "fim": 105.98,
+     "fim": 105.96,
      "conf": 0.999
-    },
+    }
+   ]
+  },
+  {
+   "ini": 106.48,
+   "fim": 109.82,
+   "texto": "O ponto central é que esse sistema é seletivo.",
+   "palavras": [
     {
      "p": "O",
-     "ini": 106.42,
+     "ini": 106.48,
      "fim": 106.8,
-     "conf": 0.992
+     "conf": 0.994
     },
     {
      "p": "ponto",
@@ -1415,90 +1551,90 @@
      "p": "é",
      "ini": 107.5,
      "fim": 108.14,
-     "conf": 0.977
+     "conf": 0.98
     },
     {
      "p": "que",
      "ini": 108.14,
      "fim": 108.32,
-     "conf": 0.999
+     "conf": 0.998
     },
     {
      "p": "esse",
      "ini": 108.32,
      "fim": 108.52,
-     "conf": 0.94
-    }
-   ]
-  },
-  {
-   "ini": 108.52,
-   "fim": 114.7,
-   "texto": "sistema é seletivo. Para dar atenção a alguma coisa, o nosso cérebro precisa de",
-   "palavras": [
+     "conf": 0.944
+    },
     {
      "p": "sistema",
      "ini": 108.52,
      "fim": 109.0,
-     "conf": 0.177
+     "conf": 0.999
     },
     {
      "p": "é",
      "ini": 109.0,
-     "fim": 109.18,
-     "conf": 0.624
-    },
-    {
-     "p": "seletivo.",
-     "ini": 109.18,
-     "fim": 109.82,
-     "conf": 0.983
-    },
-    {
-     "p": "Para",
-     "ini": 110.56,
-     "fim": 110.9,
-     "conf": 0.718
-    },
-    {
-     "p": "dar",
-     "ini": 110.9,
-     "fim": 111.2,
+     "fim": 109.16,
      "conf": 0.99
     },
     {
+     "p": "seletivo.",
+     "ini": 109.16,
+     "fim": 109.82,
+     "conf": 0.974
+    }
+   ]
+  },
+  {
+   "ini": 109.82,
+   "fim": 117.14,
+   "texto": "Para dar atenção a alguma coisa, o nosso cérebro precisa de algum modo deixar outras em segundo plano.",
+   "palavras": [
+    {
+     "p": "Para",
+     "ini": 109.82,
+     "fim": 110.86,
+     "conf": 0.242
+    },
+    {
+     "p": "dar",
+     "ini": 110.86,
+     "fim": 111.22,
+     "conf": 0.969
+    },
+    {
      "p": "atenção",
-     "ini": 111.2,
+     "ini": 111.22,
      "fim": 111.7,
-     "conf": 0.96
+     "conf": 0.971
     },
     {
      "p": "a",
      "ini": 111.7,
      "fim": 111.94,
-     "conf": 0.69
+     "conf": 0.737
     },
     {
      "p": "alguma",
      "ini": 111.94,
      "fim": 112.16,
-     "conf": 0.723
+     "conf": 0.696
     },
     {
      "p": "coisa,",
      "ini": 112.16,
-     "fim": 112.62,
+     "fim": 112.64,
      "conf": 0.998
     },
     {
      "p": "o",
-     "ini": 113.08,
-     "fim": 113.28,
-     "conf": 0.975
+     "ini": 113.2,
+     "fim": 113.26,
+     "conf": 0.981
     },
     {
      "p": "nosso",
-     "ini": 113.28,
+     "ini": 113.26,
      "fim": 113.54,
      "conf": 0.997
     },
@@ -1512,26 +1648,19 @@
      "p": "precisa",
      "ini": 114.04,
      "fim": 114.46,
-     "conf": 0.993
+     "conf": 0.995
     },
     {
      "p": "de",
      "ini": 114.46,
      "fim": 114.7,
-     "conf": 0.865
-    }
-   ]
-  },
-  {
-   "ini": 114.7,
-   "fim": 120.36,
-   "texto": "algum modo deixar outras em segundo plano. Um dos experimentos mais conhecidos sobre",
-   "palavras": [
+     "conf": 0.871
+    },
     {
      "p": "algum",
      "ini": 114.7,
      "fim": 114.98,
-     "conf": 0.974
+     "conf": 0.965
     },
     {
      "p": "modo",
@@ -1542,50 +1671,57 @@
     {
      "p": "deixar",
      "ini": 115.38,
-     "fim": 115.84,
-     "conf": 0.924
+     "fim": 115.82,
+     "conf": 0.909
     },
     {
      "p": "outras",
-     "ini": 115.84,
+     "ini": 115.82,
      "fim": 116.16,
-     "conf": 0.976
+     "conf": 0.972
     },
     {
      "p": "em",
      "ini": 116.16,
      "fim": 116.4,
-     "conf": 0.99
+     "conf": 0.989
     },
     {
      "p": "segundo",
      "ini": 116.4,
      "fim": 116.7,
-     "conf": 0.999
+     "conf": 0.998
     },
     {
      "p": "plano.",
      "ini": 116.7,
      "fim": 117.14,
-     "conf": 0.972
-    },
+     "conf": 0.971
+    }
+   ]
+  },
+  {
+   "ini": 117.76,
+   "fim": 125.32,
+   "texto": "Um dos experimentos mais conhecidos sobre isso pediu que pessoas contassem passe de bola em um determinado vídeo.",
+   "palavras": [
     {
      "p": "Um",
-     "ini": 117.88,
+     "ini": 117.76,
      "fim": 118.1,
-     "conf": 0.967
+     "conf": 0.966
     },
     {
      "p": "dos",
      "ini": 118.1,
-     "fim": 118.22,
-     "conf": 0.993
+     "fim": 118.24,
+     "conf": 0.995
     },
     {
      "p": "experimentos",
-     "ini": 118.22,
+     "ini": 118.24,
      "fim": 119.0,
-     "conf": 0.987
+     "conf": 0.985
     },
     {
      "p": "mais",
@@ -1603,26 +1739,19 @@
      "p": "sobre",
      "ini": 119.98,
      "fim": 120.36,
-     "conf": 0.998
-    }
-   ]
-  },
-  {
-   "ini": 120.36,
-   "fim": 126.46,
-   "texto": "isso pediu que pessoas contassem passes de bola em um determinado vídeo. No meio da",
-   "palavras": [
+     "conf": 0.997
+    },
     {
      "p": "isso",
      "ini": 120.36,
      "fim": 120.72,
-     "conf": 0.985
+     "conf": 0.987
     },
     {
      "p": "pediu",
      "ini": 120.72,
      "fim": 121.54,
-     "conf": 0.893
+     "conf": 0.907
     },
     {
      "p": "que",
@@ -1633,30 +1762,30 @@
     {
      "p": "pessoas",
      "ini": 121.7,
-     "fim": 122.14,
-     "conf": 0.988
+     "fim": 122.2,
+     "conf": 0.99
     },
     {
      "p": "contassem",
-     "ini": 122.14,
-     "fim": 123.04,
-     "conf": 0.985
+     "ini": 122.2,
+     "fim": 123.0,
+     "conf": 0.986
     },
     {
-     "p": "passes",
-     "ini": 123.04,
-     "fim": 123.38,
-     "conf": 0.506
+     "p": "passe",
+     "ini": 123.0,
+     "fim": 123.32,
+     "conf": 0.243
     },
     {
      "p": "de",
-     "ini": 123.38,
-     "fim": 123.64,
-     "conf": 0.996
+     "ini": 123.32,
+     "fim": 123.62,
+     "conf": 0.892
     },
     {
      "p": "bola",
-     "ini": 123.64,
+     "ini": 123.62,
      "fim": 123.94,
      "conf": 0.991
     },
@@ -1664,31 +1793,38 @@
      "p": "em",
      "ini": 123.94,
      "fim": 124.22,
-     "conf": 0.984
+     "conf": 0.98
     },
     {
      "p": "um",
      "ini": 124.22,
      "fim": 124.36,
-     "conf": 0.903
+     "conf": 0.937
     },
     {
      "p": "determinado",
      "ini": 124.36,
      "fim": 124.94,
-     "conf": 0.998
+     "conf": 0.997
     },
     {
      "p": "vídeo.",
      "ini": 124.94,
-     "fim": 125.34,
-     "conf": 0.986
-    },
+     "fim": 125.32,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 125.9,
+   "fim": 130.62,
+   "texto": "No meio da cena, alguém fantasiado de gorila atravessava a quadra.",
+   "palavras": [
     {
      "p": "No",
-     "ini": 125.92,
+     "ini": 125.9,
      "fim": 126.08,
-     "conf": 0.964
+     "conf": 0.971
     },
     {
      "p": "meio",
@@ -1700,32 +1836,25 @@
      "p": "da",
      "ini": 126.3,
      "fim": 126.46,
-     "conf": 0.989
-    }
-   ]
-  },
-  {
-   "ini": 126.46,
-   "fim": 132.34,
-   "texto": "cena, alguém fantasiado de gorila atravessava a quadra. Muitos participantes",
-   "palavras": [
+     "conf": 0.991
+    },
     {
      "p": "cena,",
      "ini": 126.46,
      "fim": 126.84,
-     "conf": 0.992
+     "conf": 0.993
     },
     {
      "p": "alguém",
-     "ini": 127.04,
-     "fim": 127.26,
+     "ini": 127.1,
+     "fim": 127.24,
      "conf": 0.99
     },
     {
      "p": "fantasiado",
-     "ini": 127.26,
+     "ini": 127.24,
      "fim": 127.98,
-     "conf": 0.954
+     "conf": 0.918
     },
     {
      "p": "de",
@@ -1737,256 +1866,256 @@
      "p": "gorila",
      "ini": 128.14,
      "fim": 128.62,
-     "conf": 0.826
+     "conf": 0.771
     },
     {
      "p": "atravessava",
      "ini": 128.62,
      "fim": 129.9,
-     "conf": 0.91
+     "conf": 0.911
     },
     {
      "p": "a",
      "ini": 129.9,
-     "fim": 130.18,
-     "conf": 0.987
+     "fim": 130.16,
+     "conf": 0.986
     },
     {
      "p": "quadra.",
-     "ini": 130.18,
+     "ini": 130.16,
      "fim": 130.62,
-     "conf": 0.968
-    },
+     "conf": 0.971
+    }
+   ]
+  },
+  {
+   "ini": 131.18,
+   "fim": 136.18,
+   "texto": "Muitos participantes simplesmente não viram isso, não porque não estivessem olhando.",
+   "palavras": [
     {
      "p": "Muitos",
      "ini": 131.18,
      "fim": 131.54,
-     "conf": 0.988
+     "conf": 0.987
     },
     {
      "p": "participantes",
      "ini": 131.54,
      "fim": 132.34,
-     "conf": 0.993
-    }
-   ]
-  },
-  {
-   "ini": 132.34,
-   "fim": 137.64,
-   "texto": "simplesmente não viram isso, não porque não estivessem olhando, mas porque a",
-   "palavras": [
+     "conf": 0.995
+    },
     {
      "p": "simplesmente",
      "ini": 132.34,
-     "fim": 132.94,
-     "conf": 0.987
+     "fim": 132.96,
+     "conf": 0.988
     },
     {
      "p": "não",
-     "ini": 132.94,
+     "ini": 132.96,
      "fim": 133.32,
-     "conf": 0.995
+     "conf": 0.996
     },
     {
      "p": "viram",
      "ini": 133.32,
-     "fim": 133.66,
-     "conf": 0.99
+     "fim": 133.68,
+     "conf": 0.989
     },
     {
      "p": "isso,",
-     "ini": 133.66,
+     "ini": 133.68,
      "fim": 134.0,
-     "conf": 0.985
+     "conf": 0.987
     },
     {
      "p": "não",
      "ini": 134.42,
      "fim": 134.68,
-     "conf": 0.987
+     "conf": 0.986
     },
     {
      "p": "porque",
      "ini": 134.68,
      "fim": 135.0,
-     "conf": 0.944
+     "conf": 0.942
     },
     {
      "p": "não",
      "ini": 135.0,
      "fim": 135.2,
-     "conf": 0.944
+     "conf": 0.974
     },
     {
      "p": "estivessem",
      "ini": 135.2,
      "fim": 135.78,
-     "conf": 0.969
+     "conf": 0.963
     },
     {
-     "p": "olhando,",
+     "p": "olhando.",
      "ini": 135.78,
      "fim": 136.18,
      "conf": 0.995
-    },
-    {
-     "p": "mas",
-     "ini": 136.92,
-     "fim": 137.2,
-     "conf": 0.984
-    },
-    {
-     "p": "porque",
-     "ini": 137.2,
-     "fim": 137.52,
-     "conf": 0.99
-    },
-    {
-     "p": "a",
-     "ini": 137.52,
-     "fim": 137.64,
-     "conf": 0.972
     }
    ]
   },
   {
-   "ini": 137.64,
-   "fim": 143.24,
-   "texto": "atenção estava ocupada em outra tarefa. Então, a atenção funciona menos como",
+   "ini": 136.18,
+   "fim": 140.18,
+   "texto": "Mas porque a atenção estava ocupada em outra tarefa.",
    "palavras": [
     {
+     "p": "Mas",
+     "ini": 136.18,
+     "fim": 137.16,
+     "conf": 0.142
+    },
+    {
+     "p": "porque",
+     "ini": 137.16,
+     "fim": 137.52,
+     "conf": 0.788
+    },
+    {
+     "p": "a",
+     "ini": 137.52,
+     "fim": 137.66,
+     "conf": 0.923
+    },
+    {
      "p": "atenção",
-     "ini": 137.64,
-     "fim": 138.06,
-     "conf": 0.026
+     "ini": 137.66,
+     "fim": 138.04,
+     "conf": 0.965
     },
     {
      "p": "estava",
-     "ini": 138.06,
+     "ini": 138.04,
      "fim": 138.4,
-     "conf": 0.867
+     "conf": 0.975
     },
     {
      "p": "ocupada",
      "ini": 138.4,
-     "fim": 139.04,
-     "conf": 0.974
+     "fim": 139.06,
+     "conf": 0.981
     },
     {
      "p": "em",
-     "ini": 139.04,
+     "ini": 139.06,
      "fim": 139.32,
-     "conf": 0.984
+     "conf": 0.987
     },
     {
      "p": "outra",
      "ini": 139.32,
      "fim": 139.6,
-     "conf": 0.993
+     "conf": 0.994
     },
     {
      "p": "tarefa.",
      "ini": 139.6,
      "fim": 140.18,
-     "conf": 0.993
-    },
+     "conf": 0.996
+    }
+   ]
+  },
+  {
+   "ini": 140.82,
+   "fim": 148.04,
+   "texto": "Então, a atenção funciona menos como um holofote infinito e mais como um recurso que precisa ser distribuído.",
+   "palavras": [
     {
      "p": "Então,",
-     "ini": 140.76,
-     "fim": 141.18,
-     "conf": 0.901
+     "ini": 140.82,
+     "fim": 141.2,
+     "conf": 0.959
     },
     {
      "p": "a",
      "ini": 141.5,
      "fim": 141.58,
-     "conf": 0.861
+     "conf": 0.93
     },
     {
      "p": "atenção",
      "ini": 141.58,
-     "fim": 141.98,
-     "conf": 0.977
+     "fim": 142.0,
+     "conf": 0.992
     },
     {
      "p": "funciona",
-     "ini": 141.98,
-     "fim": 142.36,
-     "conf": 0.994
+     "ini": 142.0,
+     "fim": 142.4,
+     "conf": 0.993
     },
     {
      "p": "menos",
-     "ini": 142.36,
+     "ini": 142.4,
      "fim": 142.86,
-     "conf": 0.991
+     "conf": 0.989
     },
     {
      "p": "como",
      "ini": 142.86,
      "fim": 143.24,
-     "conf": 0.943
-    }
-   ]
-  },
-  {
-   "ini": 143.24,
-   "fim": 148.94,
-   "texto": "um holofote infinito e mais como um recurso que precisa ser distribuído. E é",
-   "palavras": [
+     "conf": 0.907
+    },
     {
      "p": "um",
      "ini": 143.24,
      "fim": 143.4,
-     "conf": 0.771
+     "conf": 0.805
     },
     {
      "p": "holofote",
      "ini": 143.4,
      "fim": 143.84,
-     "conf": 0.681
+     "conf": 0.67
     },
     {
      "p": "infinito",
      "ini": 143.84,
-     "fim": 144.56,
+     "fim": 144.58,
      "conf": 0.998
     },
     {
      "p": "e",
-     "ini": 144.56,
+     "ini": 144.58,
      "fim": 145.18,
-     "conf": 0.784
+     "conf": 0.649
     },
     {
      "p": "mais",
      "ini": 145.18,
-     "fim": 145.5,
-     "conf": 0.978
+     "fim": 145.48,
+     "conf": 0.965
     },
     {
      "p": "como",
-     "ini": 145.5,
+     "ini": 145.48,
      "fim": 145.84,
-     "conf": 0.986
+     "conf": 0.985
     },
     {
      "p": "um",
      "ini": 145.84,
      "fim": 145.96,
-     "conf": 0.969
+     "conf": 0.979
     },
     {
      "p": "recurso",
      "ini": 145.96,
      "fim": 146.4,
-     "conf": 0.997
+     "conf": 0.996
     },
     {
      "p": "que",
      "ini": 146.4,
      "fim": 146.54,
-     "conf": 0.996
+     "conf": 0.995
     },
     {
      "p": "precisa",
@@ -1997,45 +2126,45 @@
     {
      "p": "ser",
      "ini": 146.9,
-     "fim": 147.2,
+     "fim": 147.22,
      "conf": 0.989
     },
     {
      "p": "distribuído.",
-     "ini": 147.2,
+     "ini": 147.22,
      "fim": 148.04,
-     "conf": 0.988
-    },
+     "conf": 0.986
+    }
+   ]
+  },
+  {
+   "ini": 148.58,
+   "fim": 152.52,
+   "texto": "E é exatamente por isso que tanta coisa disputa por ela.",
+   "palavras": [
     {
      "p": "E",
      "ini": 148.58,
      "fim": 148.8,
-     "conf": 0.845
+     "conf": 0.936
     },
     {
      "p": "é",
      "ini": 148.8,
      "fim": 148.94,
-     "conf": 0.979
-    }
-   ]
-  },
-  {
-   "ini": 148.94,
-   "fim": 154.52,
-   "texto": "exatamente por isso que tanta coisa disputa por ela. Agora, imagine que você",
-   "palavras": [
+     "conf": 0.982
+    },
     {
      "p": "exatamente",
      "ini": 148.94,
      "fim": 149.48,
-     "conf": 0.957
+     "conf": 0.968
     },
     {
      "p": "por",
      "ini": 149.48,
      "fim": 149.98,
-     "conf": 0.99
+     "conf": 0.989
     },
     {
      "p": "isso",
@@ -2047,53 +2176,60 @@
      "p": "que",
      "ini": 150.26,
      "fim": 150.58,
-     "conf": 0.988
+     "conf": 0.991
     },
     {
      "p": "tanta",
      "ini": 150.58,
-     "fim": 151.0,
-     "conf": 0.983
+     "fim": 150.96,
+     "conf": 0.987
     },
     {
      "p": "coisa",
-     "ini": 151.0,
+     "ini": 150.96,
      "fim": 151.5,
      "conf": 0.998
     },
     {
      "p": "disputa",
      "ini": 151.5,
-     "fim": 152.14,
+     "fim": 152.12,
      "conf": 0.994
     },
     {
      "p": "por",
-     "ini": 152.14,
+     "ini": 152.12,
      "fim": 152.32,
-     "conf": 0.983
+     "conf": 0.989
     },
     {
      "p": "ela.",
      "ini": 152.32,
-     "fim": 152.54,
-     "conf": 0.99
-    },
+     "fim": 152.52,
+     "conf": 0.993
+    }
+   ]
+  },
+  {
+   "ini": 153.08,
+   "fim": 157.86,
+   "texto": "Agora, imagine que você está concentrado em uma tarefa e algo o interrompe.",
+   "palavras": [
     {
      "p": "Agora,",
-     "ini": 153.04,
+     "ini": 153.08,
      "fim": 153.48,
-     "conf": 0.992
+     "conf": 0.993
     },
     {
      "p": "imagine",
-     "ini": 153.62,
-     "fim": 154.04,
-     "conf": 0.985
+     "ini": 153.64,
+     "fim": 153.96,
+     "conf": 0.986
     },
     {
      "p": "que",
-     "ini": 154.04,
+     "ini": 153.96,
      "fim": 154.28,
      "conf": 0.995
     },
@@ -2101,15 +2237,8 @@
      "p": "você",
      "ini": 154.28,
      "fim": 154.52,
-     "conf": 0.994
-    }
-   ]
-  },
-  {
-   "ini": 154.52,
-   "fim": 160.7,
-   "texto": "está concentrada em uma tarefa e algo o interrompe. Em 2008, pesquisadores",
-   "palavras": [
+     "conf": 0.993
+    },
     {
      "p": "está",
      "ini": 154.52,
@@ -2117,10 +2246,10 @@
      "conf": 0.987
     },
     {
-     "p": "concentrada",
+     "p": "concentrado",
      "ini": 154.82,
      "fim": 155.48,
-     "conf": 0.709
+     "conf": 0.833
     },
     {
      "p": "em",
@@ -2132,287 +2261,287 @@
      "p": "uma",
      "ini": 155.66,
      "fim": 155.8,
-     "conf": 0.992
+     "conf": 0.996
     },
     {
      "p": "tarefa",
      "ini": 155.8,
      "fim": 156.34,
-     "conf": 0.994
+     "conf": 0.996
     },
     {
      "p": "e",
      "ini": 156.34,
      "fim": 156.74,
-     "conf": 0.723
+     "conf": 0.606
     },
     {
      "p": "algo",
      "ini": 156.74,
-     "fim": 157.06,
-     "conf": 0.964
+     "fim": 157.04,
+     "conf": 0.97
     },
     {
      "p": "o",
-     "ini": 157.06,
+     "ini": 157.04,
      "fim": 157.28,
-     "conf": 0.96
+     "conf": 0.969
     },
     {
      "p": "interrompe.",
      "ini": 157.28,
-     "fim": 157.88,
-     "conf": 0.907
-    },
-    {
-     "p": "Em",
-     "ini": 158.42,
-     "fim": 158.74,
-     "conf": 0.982
-    },
-    {
-     "p": "2008,",
-     "ini": 158.74,
-     "fim": 159.5,
-     "conf": 0.992
-    },
-    {
-     "p": "pesquisadores",
-     "ini": 159.92,
-     "fim": 160.7,
-     "conf": 0.981
+     "fim": 157.86,
+     "conf": 0.883
     }
    ]
   },
   {
-   "ini": 160.7,
-   "fim": 165.9,
-   "texto": "liderados por Gloria Mark da Universidade da Califórnia testaram esse",
+   "ini": 157.86,
+   "fim": 166.36,
+   "texto": "Em 2008, pesquisadores liderados por Gloria Mark da Universidade da Califórnia testaram esse cenário.",
    "palavras": [
+    {
+     "p": "Em",
+     "ini": 157.86,
+     "fim": 158.7,
+     "conf": 0.376
+    },
+    {
+     "p": "2008,",
+     "ini": 158.7,
+     "fim": 159.48,
+     "conf": 0.984
+    },
+    {
+     "p": "pesquisadores",
+     "ini": 159.84,
+     "fim": 160.7,
+     "conf": 0.982
+    },
     {
      "p": "liderados",
      "ini": 160.7,
-     "fim": 161.42,
-     "conf": 0.986
+     "fim": 161.44,
+     "conf": 0.979
     },
     {
      "p": "por",
-     "ini": 161.42,
+     "ini": 161.44,
      "fim": 161.74,
-     "conf": 0.985
+     "conf": 0.967
     },
     {
      "p": "Gloria",
      "ini": 161.74,
-     "fim": 162.12,
-     "conf": 0.758
+     "fim": 162.06,
+     "conf": 0.663
     },
     {
      "p": "Mark",
-     "ini": 162.12,
-     "fim": 162.58,
-     "conf": 0.473
+     "ini": 162.06,
+     "fim": 162.56,
+     "conf": 0.466
     },
     {
      "p": "da",
-     "ini": 162.58,
-     "fim": 163.18,
-     "conf": 0.557
+     "ini": 162.56,
+     "fim": 163.2,
+     "conf": 0.69
     },
     {
      "p": "Universidade",
-     "ini": 163.18,
+     "ini": 163.2,
      "fim": 163.8,
-     "conf": 0.981
+     "conf": 0.985
     },
     {
      "p": "da",
      "ini": 163.8,
-     "fim": 163.98,
-     "conf": 0.94
+     "fim": 163.96,
+     "conf": 0.935
     },
     {
      "p": "Califórnia",
-     "ini": 163.98,
+     "ini": 163.96,
      "fim": 164.72,
-     "conf": 0.957
+     "conf": 0.961
     },
     {
      "p": "testaram",
      "ini": 164.72,
      "fim": 165.64,
-     "conf": 0.896
+     "conf": 0.934
     },
     {
      "p": "esse",
      "ini": 165.64,
      "fim": 165.9,
-     "conf": 0.815
-    }
-   ]
-  },
-  {
-   "ini": 165.9,
-   "fim": 170.82,
-   "texto": "cenário. Os participantes respondiam à e-mail de trabalho e alguns eram",
-   "palavras": [
+     "conf": 0.797
+    },
     {
      "p": "cenário.",
      "ini": 165.9,
      "fim": 166.36,
-     "conf": 0.526
-    },
+     "conf": 0.998
+    }
+   ]
+  },
+  {
+   "ini": 166.78,
+   "fim": 173.42,
+   "texto": "Os participantes respondiam à e-mail de trabalho e alguns eram interrompidos ao longo da tarefa.",
+   "palavras": [
     {
      "p": "Os",
-     "ini": 166.76,
+     "ini": 166.78,
      "fim": 166.92,
-     "conf": 0.951
+     "conf": 0.982
     },
     {
      "p": "participantes",
      "ini": 166.92,
      "fim": 167.62,
-     "conf": 0.989
+     "conf": 0.993
     },
     {
      "p": "respondiam",
      "ini": 167.62,
      "fim": 168.34,
-     "conf": 0.973
+     "conf": 0.981
     },
     {
      "p": "à",
      "ini": 168.34,
      "fim": 168.54,
-     "conf": 0.65
+     "conf": 0.709
     },
     {
      "p": "e",
      "ini": 168.54,
-     "fim": 168.68,
-     "conf": 0.865
+     "fim": 168.66,
+     "conf": 0.915
     },
     {
      "p": "-mail",
-     "ini": 168.68,
-     "fim": 168.84,
-     "conf": 0.993
+     "ini": 168.66,
+     "fim": 168.82,
+     "conf": 0.992
     },
     {
      "p": "de",
-     "ini": 168.84,
+     "ini": 168.82,
      "fim": 169.02,
-     "conf": 0.96
+     "conf": 0.985
     },
     {
      "p": "trabalho",
      "ini": 169.02,
      "fim": 169.5,
-     "conf": 0.994
+     "conf": 0.996
     },
     {
      "p": "e",
      "ini": 169.5,
      "fim": 170.12,
-     "conf": 0.853
+     "conf": 0.856
     },
     {
      "p": "alguns",
      "ini": 170.12,
      "fim": 170.46,
-     "conf": 0.986
+     "conf": 0.991
     },
     {
      "p": "eram",
      "ini": 170.46,
-     "fim": 170.82,
-     "conf": 0.992
-    }
-   ]
-  },
-  {
-   "ini": 170.82,
-   "fim": 177.66,
-   "texto": "interrompidos ao longo da tarefa. O resultado surpreendeu. Quem foi interrompido",
-   "palavras": [
+     "fim": 170.84,
+     "conf": 0.993
+    },
     {
      "p": "interrompidos",
-     "ini": 170.82,
+     "ini": 170.84,
      "fim": 171.58,
-     "conf": 0.978
+     "conf": 0.982
     },
     {
      "p": "ao",
      "ini": 171.58,
      "fim": 172.0,
-     "conf": 0.989
+     "conf": 0.994
     },
     {
      "p": "longo",
      "ini": 172.0,
      "fim": 172.42,
-     "conf": 0.999
+     "conf": 1.0
     },
     {
      "p": "da",
      "ini": 172.42,
-     "fim": 172.88,
+     "fim": 172.86,
      "conf": 0.994
     },
     {
      "p": "tarefa.",
-     "ini": 172.88,
+     "ini": 172.86,
      "fim": 173.42,
-     "conf": 0.995
-    },
-    {
-     "p": "O",
-     "ini": 174.22,
-     "fim": 174.4,
-     "conf": 0.932
-    },
-    {
-     "p": "resultado",
-     "ini": 174.4,
-     "fim": 174.92,
-     "conf": 0.999
-    },
-    {
-     "p": "surpreendeu.",
-     "ini": 174.92,
-     "fim": 175.56,
-     "conf": 0.972
-    },
-    {
-     "p": "Quem",
-     "ini": 176.42,
-     "fim": 176.6,
-     "conf": 0.964
-    },
-    {
-     "p": "foi",
-     "ini": 176.6,
-     "fim": 176.86,
-     "conf": 0.945
-    },
-    {
-     "p": "interrompido",
-     "ini": 176.86,
-     "fim": 177.66,
      "conf": 0.997
     }
    ]
   },
   {
-   "ini": 177.66,
-   "fim": 183.22,
-   "texto": "terminou as tarefas em menos tempo e sem perda de qualidade, mas pagou um preço.",
+   "ini": 174.1,
+   "fim": 175.56,
+   "texto": "O resultado surpreendeu.",
    "palavras": [
+    {
+     "p": "O",
+     "ini": 174.1,
+     "fim": 174.4,
+     "conf": 0.967
+    },
+    {
+     "p": "resultado",
+     "ini": 174.4,
+     "fim": 174.9,
+     "conf": 0.999
+    },
+    {
+     "p": "surpreendeu.",
+     "ini": 174.9,
+     "fim": 175.56,
+     "conf": 0.982
+    }
+   ]
+  },
+  {
+   "ini": 176.4,
+   "fim": 181.72,
+   "texto": "Quem foi interrompido terminou as tarefas em menos tempo e sem perda de qualidade.",
+   "palavras": [
+    {
+     "p": "Quem",
+     "ini": 176.4,
+     "fim": 176.6,
+     "conf": 0.956
+    },
+    {
+     "p": "foi",
+     "ini": 176.6,
+     "fim": 176.88,
+     "conf": 0.939
+    },
+    {
+     "p": "interrompido",
+     "ini": 176.88,
+     "fim": 177.66,
+     "conf": 0.997
+    },
     {
      "p": "terminou",
      "ini": 177.66,
      "fim": 178.24,
-     "conf": 0.978
+     "conf": 0.989
     },
     {
      "p": "as",
@@ -2429,117 +2558,130 @@
     {
      "p": "em",
      "ini": 178.88,
-     "fim": 179.06,
-     "conf": 0.984
+     "fim": 179.08,
+     "conf": 0.982
     },
     {
      "p": "menos",
-     "ini": 179.06,
-     "fim": 179.36,
+     "ini": 179.08,
+     "fim": 179.34,
      "conf": 0.997
     },
     {
      "p": "tempo",
-     "ini": 179.36,
+     "ini": 179.34,
      "fim": 179.82,
-     "conf": 0.998
+     "conf": 0.993
     },
     {
      "p": "e",
      "ini": 179.82,
      "fim": 180.4,
-     "conf": 0.881
+     "conf": 0.86
     },
     {
      "p": "sem",
      "ini": 180.4,
      "fim": 180.64,
-     "conf": 0.997
+     "conf": 0.995
     },
     {
      "p": "perda",
      "ini": 180.64,
      "fim": 181.04,
-     "conf": 0.978
+     "conf": 0.977
     },
     {
      "p": "de",
      "ini": 181.04,
      "fim": 181.18,
-     "conf": 0.996
+     "conf": 0.997
     },
     {
-     "p": "qualidade,",
+     "p": "qualidade.",
      "ini": 181.18,
-     "fim": 181.7,
-     "conf": 0.995
-    },
-    {
-     "p": "mas",
-     "ini": 182.24,
-     "fim": 182.48,
-     "conf": 0.991
-    },
-    {
-     "p": "pagou",
-     "ini": 182.48,
-     "fim": 182.86,
-     "conf": 0.998
-    },
-    {
-     "p": "um",
-     "ini": 182.86,
-     "fim": 183.0,
-     "conf": 0.974
-    },
-    {
-     "p": "preço.",
-     "ini": 183.0,
-     "fim": 183.22,
+     "fim": 181.72,
      "conf": 0.994
     }
    ]
   },
   {
+   "ini": 181.72,
+   "fim": 183.2,
+   "texto": "Mas pagou um preço.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 181.72,
+     "fim": 182.46,
+     "conf": 0.188
+    },
+    {
+     "p": "pagou",
+     "ini": 182.46,
+     "fim": 182.86,
+     "conf": 0.971
+    },
+    {
+     "p": "um",
+     "ini": 182.86,
+     "fim": 183.0,
+     "conf": 0.937
+    },
+    {
+     "p": "preço.",
+     "ini": 183.0,
+     "fim": 183.2,
+     "conf": 0.993
+    }
+   ]
+  },
+  {
    "ini": 183.78,
-   "fim": 190.34,
-   "texto": "Relatou mais estresse, mais frustração, mais pressão de tempo e mais esforço. A",
+   "fim": 189.58,
+   "texto": "Relatou mais estresse e mais frustração, mais pressão de tempo e mais esforço.",
    "palavras": [
     {
      "p": "Relatou",
      "ini": 183.78,
-     "fim": 184.32,
-     "conf": 0.902
+     "fim": 184.3,
+     "conf": 0.881
     },
     {
      "p": "mais",
-     "ini": 184.32,
-     "fim": 184.56,
-     "conf": 0.995
+     "ini": 184.3,
+     "fim": 184.58,
+     "conf": 0.99
     },
     {
-     "p": "estresse,",
-     "ini": 184.56,
+     "p": "estresse",
+     "ini": 184.58,
      "fim": 185.16,
-     "conf": 0.97
+     "conf": 0.963
+    },
+    {
+     "p": "e",
+     "ini": 185.16,
+     "fim": 185.62,
+     "conf": 0.498
     },
     {
      "p": "mais",
      "ini": 185.62,
-     "fim": 185.92,
-     "conf": 0.98
+     "fim": 185.94,
+     "conf": 0.965
     },
     {
      "p": "frustração,",
-     "ini": 185.92,
-     "fim": 186.6,
+     "ini": 185.94,
+     "fim": 186.62,
      "conf": 0.98
     },
     {
      "p": "mais",
-     "ini": 187.18,
+     "ini": 187.08,
      "fim": 187.48,
-     "conf": 0.986
+     "conf": 0.976
     },
     {
      "p": "pressão",
@@ -2550,12 +2692,12 @@
     {
      "p": "de",
      "ini": 187.94,
-     "fim": 188.12,
-     "conf": 0.995
+     "fim": 188.1,
+     "conf": 0.99
     },
     {
      "p": "tempo",
-     "ini": 188.12,
+     "ini": 188.1,
      "fim": 188.44,
      "conf": 0.999
     },
@@ -2563,68 +2705,68 @@
      "p": "e",
      "ini": 188.44,
      "fim": 188.7,
-     "conf": 0.969
+     "conf": 0.945
     },
     {
      "p": "mais",
      "ini": 188.7,
      "fim": 188.96,
-     "conf": 0.996
+     "conf": 0.994
     },
     {
      "p": "esforço.",
      "ini": 188.96,
-     "fim": 189.56,
-     "conf": 0.998
-    },
-    {
-     "p": "A",
-     "ini": 190.06,
-     "fim": 190.34,
-     "conf": 0.984
+     "fim": 189.58,
+     "conf": 0.997
     }
    ]
   },
   {
-   "ini": 190.34,
-   "fim": 195.08,
-   "texto": "interpretação dos autores é que as pessoas compensam a interrupção",
+   "ini": 190.12,
+   "fim": 196.1,
+   "texto": "A interpretação dos autores é que as pessoas compensam a interrupção acelerando.",
    "palavras": [
+    {
+     "p": "A",
+     "ini": 190.12,
+     "fim": 190.34,
+     "conf": 0.955
+    },
     {
      "p": "interpretação",
      "ini": 190.34,
      "fim": 191.06,
-     "conf": 0.993
+     "conf": 0.994
     },
     {
      "p": "dos",
      "ini": 191.06,
-     "fim": 191.18,
-     "conf": 0.987
+     "fim": 191.2,
+     "conf": 0.984
     },
     {
      "p": "autores",
-     "ini": 191.18,
+     "ini": 191.2,
      "fim": 191.78,
-     "conf": 0.997
+     "conf": 0.998
     },
     {
      "p": "é",
      "ini": 191.78,
      "fim": 192.46,
-     "conf": 0.986
+     "conf": 0.945
     },
     {
      "p": "que",
      "ini": 192.46,
      "fim": 192.58,
-     "conf": 0.998
+     "conf": 0.997
     },
     {
      "p": "as",
      "ini": 192.58,
      "fim": 192.7,
-     "conf": 0.994
+     "conf": 0.993
     },
     {
      "p": "pessoas",
@@ -2636,224 +2778,230 @@
      "p": "compensam",
      "ini": 193.14,
      "fim": 194.12,
-     "conf": 0.96
+     "conf": 0.987
     },
     {
      "p": "a",
      "ini": 194.12,
-     "fim": 194.42,
-     "conf": 0.98
+     "fim": 194.4,
+     "conf": 0.982
     },
     {
      "p": "interrupção",
-     "ini": 194.42,
-     "fim": 195.08,
-     "conf": 0.996
+     "ini": 194.4,
+     "fim": 195.06,
+     "conf": 0.991
+    },
+    {
+     "p": "acelerando.",
+     "ini": 195.06,
+     "fim": 196.1,
+     "conf": 0.962
     }
    ]
   },
   {
-   "ini": 195.08,
-   "fim": 202.32,
-   "texto": "acelerando. O trabalho sai e o custo fica com quem trabalha. E nem é preciso",
+   "ini": 196.66,
+   "fim": 200.36,
+   "texto": "O trabalho sai e o custo fica com quem trabalha.",
    "palavras": [
     {
-     "p": "acelerando.",
-     "ini": 195.08,
-     "fim": 196.1,
-     "conf": 0.658
-    },
-    {
      "p": "O",
-     "ini": 196.44,
+     "ini": 196.66,
      "fim": 196.76,
-     "conf": 0.919
+     "conf": 0.972
     },
     {
      "p": "trabalho",
      "ini": 196.76,
      "fim": 197.16,
-     "conf": 0.987
+     "conf": 0.993
     },
     {
      "p": "sai",
      "ini": 197.16,
      "fim": 197.56,
-     "conf": 0.995
+     "conf": 0.997
     },
     {
      "p": "e",
      "ini": 197.56,
      "fim": 198.7,
-     "conf": 0.795
+     "conf": 0.835
     },
     {
      "p": "o",
      "ini": 198.7,
      "fim": 198.82,
-     "conf": 0.99
+     "conf": 0.995
     },
     {
      "p": "custo",
      "ini": 198.82,
      "fim": 199.1,
-     "conf": 0.994
+     "conf": 0.99
     },
     {
      "p": "fica",
      "ini": 199.1,
      "fim": 199.38,
-     "conf": 0.997
+     "conf": 0.999
     },
     {
      "p": "com",
      "ini": 199.38,
      "fim": 199.62,
-     "conf": 0.984
+     "conf": 0.994
     },
     {
      "p": "quem",
      "ini": 199.62,
      "fim": 199.8,
-     "conf": 0.98
+     "conf": 0.987
     },
     {
      "p": "trabalha.",
      "ini": 199.8,
      "fim": 200.36,
-     "conf": 0.996
-    },
+     "conf": 0.997
+    }
+   ]
+  },
+  {
+   "ini": 201.22,
+   "fim": 203.56,
+   "texto": "E nem é preciso atender a interrupção.",
+   "palavras": [
     {
      "p": "E",
-     "ini": 201.02,
+     "ini": 201.22,
      "fim": 201.7,
-     "conf": 0.743
+     "conf": 0.806
     },
     {
      "p": "nem",
      "ini": 201.7,
      "fim": 201.84,
-     "conf": 0.958
+     "conf": 0.955
     },
     {
      "p": "é",
      "ini": 201.84,
      "fim": 202.0,
-     "conf": 0.996
+     "conf": 0.998
     },
     {
      "p": "preciso",
      "ini": 202.0,
      "fim": 202.32,
      "conf": 0.999
-    }
-   ]
-  },
-  {
-   "ini": 202.32,
-   "fim": 209.56,
-   "texto": "atender a interrupção. Em 2015, um estudo publicado no Journal of Experimental",
-   "palavras": [
+    },
     {
      "p": "atender",
      "ini": 202.32,
-     "fim": 202.72,
+     "fim": 202.74,
      "conf": 0.998
     },
     {
      "p": "a",
-     "ini": 202.72,
+     "ini": 202.74,
      "fim": 202.94,
-     "conf": 0.774
+     "conf": 0.852
     },
     {
      "p": "interrupção.",
      "ini": 202.94,
      "fim": 203.56,
-     "conf": 0.997
-    },
-    {
-     "p": "Em",
-     "ini": 204.08,
-     "fim": 204.36,
-     "conf": 0.978
-    },
-    {
-     "p": "2015,",
-     "ini": 204.36,
-     "fim": 204.94,
-     "conf": 0.993
-    },
-    {
-     "p": "um",
-     "ini": 205.5,
-     "fim": 205.66,
-     "conf": 0.986
-    },
-    {
-     "p": "estudo",
-     "ini": 205.66,
-     "fim": 205.98,
      "conf": 0.998
-    },
-    {
-     "p": "publicado",
-     "ini": 205.98,
-     "fim": 206.82,
-     "conf": 0.993
-    },
-    {
-     "p": "no",
-     "ini": 206.82,
-     "fim": 207.32,
-     "conf": 0.968
-    },
-    {
-     "p": "Journal",
-     "ini": 207.32,
-     "fim": 207.72,
-     "conf": 0.963
-    },
-    {
-     "p": "of",
-     "ini": 207.72,
-     "fim": 208.2,
-     "conf": 0.989
-    },
-    {
-     "p": "Experimental",
-     "ini": 208.2,
-     "fim": 209.56,
-     "conf": 0.952
     }
    ]
   },
   {
-   "ini": 209.56,
-   "fim": 215.58,
-   "texto": "Physicology mediu o desempenho de pessoas em uma tarefa que exigia a atenção",
+   "ini": 203.56,
+   "fim": 213.54,
+   "texto": "Então, em 2015, um estudo publicado no Journal of Experimental Physicology mediu o desempenho de pessoas",
    "palavras": [
     {
+     "p": "Então,",
+     "ini": 203.56,
+     "fim": 203.66,
+     "conf": 0.097
+    },
+    {
+     "p": "em",
+     "ini": 204.06,
+     "fim": 204.36,
+     "conf": 0.911
+    },
+    {
+     "p": "2015,",
+     "ini": 204.36,
+     "fim": 204.92,
+     "conf": 0.995
+    },
+    {
+     "p": "um",
+     "ini": 205.56,
+     "fim": 205.66,
+     "conf": 0.972
+    },
+    {
+     "p": "estudo",
+     "ini": 205.66,
+     "fim": 206.0,
+     "conf": 0.997
+    },
+    {
+     "p": "publicado",
+     "ini": 206.0,
+     "fim": 206.82,
+     "conf": 0.991
+    },
+    {
+     "p": "no",
+     "ini": 206.82,
+     "fim": 207.34,
+     "conf": 0.946
+    },
+    {
+     "p": "Journal",
+     "ini": 207.34,
+     "fim": 207.68,
+     "conf": 0.966
+    },
+    {
+     "p": "of",
+     "ini": 207.68,
+     "fim": 208.2,
+     "conf": 0.985
+    },
+    {
+     "p": "Experimental",
+     "ini": 208.2,
+     "fim": 209.52,
+     "conf": 0.962
+    },
+    {
      "p": "Physicology",
-     "ini": 209.56,
-     "fim": 211.04,
-     "conf": 0.763
+     "ini": 209.52,
+     "fim": 211.02,
+     "conf": 0.729
     },
     {
      "p": "mediu",
-     "ini": 211.04,
+     "ini": 211.02,
      "fim": 212.02,
-     "conf": 0.988
+     "conf": 0.99
     },
     {
      "p": "o",
      "ini": 212.02,
-     "fim": 212.38,
+     "fim": 212.4,
      "conf": 0.996
     },
     {
      "p": "desempenho",
-     "ini": 212.38,
+     "ini": 212.4,
      "fim": 213.04,
      "conf": 0.999
     },
@@ -2861,25 +3009,32 @@
      "p": "de",
      "ini": 213.04,
      "fim": 213.16,
-     "conf": 0.995
+     "conf": 0.994
     },
     {
      "p": "pessoas",
      "ini": 213.16,
-     "fim": 213.52,
-     "conf": 0.994
-    },
+     "fim": 213.54,
+     "conf": 0.993
+    }
+   ]
+  },
+  {
+   "ini": 213.54,
+   "fim": 216.36,
+   "texto": "em uma tarefa que exigia atenção constante.",
+   "palavras": [
     {
      "p": "em",
-     "ini": 213.52,
+     "ini": 213.54,
      "fim": 213.82,
-     "conf": 0.992
+     "conf": 0.99
     },
     {
      "p": "uma",
      "ini": 213.82,
      "fim": 213.96,
-     "conf": 0.984
+     "conf": 0.985
     },
     {
      "p": "tarefa",
@@ -2891,60 +3046,54 @@
      "p": "que",
      "ini": 214.36,
      "fim": 214.54,
-     "conf": 0.993
+     "conf": 0.991
     },
     {
      "p": "exigia",
      "ini": 214.54,
-     "fim": 215.0,
-     "conf": 0.986
-    },
-    {
-     "p": "a",
-     "ini": 215.0,
-     "fim": 215.18,
-     "conf": 0.424
+     "fim": 214.98,
+     "conf": 0.982
     },
     {
      "p": "atenção",
-     "ini": 215.18,
-     "fim": 215.58,
-     "conf": 0.887
+     "ini": 214.98,
+     "fim": 215.54,
+     "conf": 0.746
+    },
+    {
+     "p": "constante.",
+     "ini": 215.54,
+     "fim": 216.36,
+     "conf": 0.997
     }
    ]
   },
   {
-   "ini": 215.58,
-   "fim": 221.48,
-   "texto": "constante. Durante a tarefa, alguns participantes recebiam notificações no",
+   "ini": 217.12,
+   "fim": 224.0,
+   "texto": "Durante a tarefa, alguns participantes recebiam notificações no próprio celular sem tocar o aparelho.",
    "palavras": [
     {
-     "p": "constante.",
-     "ini": 215.58,
-     "fim": 216.4,
-     "conf": 0.999
-    },
-    {
      "p": "Durante",
-     "ini": 217.26,
+     "ini": 217.12,
      "fim": 217.76,
      "conf": 0.992
     },
     {
      "p": "a",
      "ini": 217.76,
-     "fim": 217.88,
-     "conf": 0.988
+     "fim": 217.86,
+     "conf": 0.99
     },
     {
      "p": "tarefa,",
-     "ini": 217.88,
-     "fim": 218.36,
-     "conf": 0.995
+     "ini": 217.86,
+     "fim": 218.38,
+     "conf": 0.996
     },
     {
      "p": "alguns",
-     "ini": 218.82,
+     "ini": 218.84,
      "fim": 219.16,
      "conf": 0.991
     },
@@ -2952,133 +3101,133 @@
      "p": "participantes",
      "ini": 219.16,
      "fim": 219.94,
-     "conf": 0.994
+     "conf": 0.995
     },
     {
      "p": "recebiam",
      "ini": 219.94,
      "fim": 220.46,
-     "conf": 0.944
+     "conf": 0.948
     },
     {
      "p": "notificações",
      "ini": 220.46,
-     "fim": 221.24,
+     "fim": 221.22,
      "conf": 0.998
     },
     {
      "p": "no",
-     "ini": 221.24,
+     "ini": 221.22,
      "fim": 221.48,
-     "conf": 0.993
-    }
-   ]
-  },
-  {
-   "ini": 221.48,
-   "fim": 227.58,
-   "texto": "próprio celular sem tocar o aparelho. Só o aviso já prejudicou o desempenho e o",
-   "palavras": [
+     "conf": 0.992
+    },
     {
      "p": "próprio",
      "ini": 221.48,
-     "fim": 221.82,
-     "conf": 0.259
+     "fim": 221.84,
+     "conf": 0.987
     },
     {
      "p": "celular",
-     "ini": 221.82,
-     "fim": 222.38,
-     "conf": 0.996
+     "ini": 221.84,
+     "fim": 222.4,
+     "conf": 0.998
     },
     {
      "p": "sem",
-     "ini": 222.38,
+     "ini": 222.4,
      "fim": 222.94,
-     "conf": 0.846
+     "conf": 0.853
     },
     {
      "p": "tocar",
      "ini": 222.94,
-     "fim": 223.22,
-     "conf": 0.977
+     "fim": 223.24,
+     "conf": 0.989
     },
     {
      "p": "o",
-     "ini": 223.22,
+     "ini": 223.24,
      "fim": 223.42,
-     "conf": 0.987
+     "conf": 0.992
     },
     {
      "p": "aparelho.",
      "ini": 223.42,
-     "fim": 224.1,
+     "fim": 224.0,
      "conf": 0.994
-    },
+    }
+   ]
+  },
+  {
+   "ini": 224.42,
+   "fim": 226.88,
+   "texto": "Só o aviso já prejudicou o desempenho.",
+   "palavras": [
     {
      "p": "Só",
-     "ini": 224.48,
+     "ini": 224.42,
      "fim": 224.84,
-     "conf": 0.759
+     "conf": 0.926
     },
     {
      "p": "o",
      "ini": 224.84,
      "fim": 224.96,
-     "conf": 0.992
+     "conf": 0.985
     },
     {
      "p": "aviso",
      "ini": 224.96,
-     "fim": 225.34,
-     "conf": 0.991
+     "fim": 225.32,
+     "conf": 0.996
     },
     {
      "p": "já",
-     "ini": 225.34,
+     "ini": 225.32,
      "fim": 225.56,
      "conf": 0.985
     },
     {
      "p": "prejudicou",
      "ini": 225.56,
-     "fim": 226.18,
-     "conf": 0.992
+     "fim": 226.16,
+     "conf": 0.921
     },
     {
      "p": "o",
-     "ini": 226.18,
-     "fim": 226.32,
-     "conf": 0.984
+     "ini": 226.16,
+     "fim": 226.28,
+     "conf": 0.996
     },
     {
-     "p": "desempenho",
-     "ini": 226.32,
-     "fim": 226.9,
+     "p": "desempenho.",
+     "ini": 226.28,
+     "fim": 226.88,
      "conf": 0.999
-    },
-    {
-     "p": "e",
-     "ini": 226.9,
-     "fim": 227.48,
-     "conf": 0.445
-    },
-    {
-     "p": "o",
-     "ini": 227.48,
-     "fim": 227.58,
-     "conf": 0.991
     }
    ]
   },
   {
-   "ini": 227.58,
-   "fim": 232.46,
-   "texto": "tamanho do efeito foi comparável ao observado quando as pessoas usam o",
+   "ini": 226.88,
+   "fim": 235.4,
+   "texto": "E o tamanho do efeito foi comparável ao observado quando as pessoas usam o celular de fato para ligações ou mensagens.",
    "palavras": [
     {
+     "p": "E",
+     "ini": 226.88,
+     "fim": 227.48,
+     "conf": 0.585
+    },
+    {
+     "p": "o",
+     "ini": 227.48,
+     "fim": 227.56,
+     "conf": 0.981
+    },
+    {
      "p": "tamanho",
-     "ini": 227.58,
+     "ini": 227.56,
      "fim": 227.84,
      "conf": 0.995
     },
@@ -3086,31 +3235,31 @@
      "p": "do",
      "ini": 227.84,
      "fim": 228.14,
-     "conf": 0.991
+     "conf": 0.995
     },
     {
      "p": "efeito",
      "ini": 228.14,
-     "fim": 228.56,
+     "fim": 228.54,
      "conf": 0.995
     },
     {
      "p": "foi",
-     "ini": 228.56,
+     "ini": 228.54,
      "fim": 228.8,
-     "conf": 0.996
+     "conf": 0.994
     },
     {
      "p": "comparável",
      "ini": 228.8,
-     "fim": 229.74,
-     "conf": 0.949
+     "fim": 229.76,
+     "conf": 0.958
     },
     {
      "p": "ao",
-     "ini": 229.74,
+     "ini": 229.76,
      "fim": 230.32,
-     "conf": 0.661
+     "conf": 0.805
     },
     {
      "p": "observado",
@@ -3121,40 +3270,33 @@
     {
      "p": "quando",
      "ini": 231.04,
-     "fim": 231.3,
-     "conf": 0.973
+     "fim": 231.28,
+     "conf": 0.979
     },
     {
      "p": "as",
-     "ini": 231.3,
-     "fim": 231.46,
-     "conf": 0.995
+     "ini": 231.28,
+     "fim": 231.48,
+     "conf": 0.994
     },
     {
      "p": "pessoas",
-     "ini": 231.46,
+     "ini": 231.48,
      "fim": 231.86,
      "conf": 0.999
     },
     {
      "p": "usam",
      "ini": 231.86,
-     "fim": 232.34,
+     "fim": 232.32,
      "conf": 0.994
     },
     {
      "p": "o",
-     "ini": 232.34,
+     "ini": 232.32,
      "fim": 232.46,
-     "conf": 0.88
-    }
-   ]
-  },
-  {
-   "ini": 232.46,
-   "fim": 237.98,
-   "texto": "celular de fato para ligações ou mensagens. Os autores sugerem que a",
-   "palavras": [
+     "conf": 0.777
+    },
     {
      "p": "celular",
      "ini": 232.46,
@@ -3165,122 +3307,122 @@
      "p": "de",
      "ini": 232.84,
      "fim": 233.04,
-     "conf": 0.978
+     "conf": 0.966
     },
     {
      "p": "fato",
      "ini": 233.04,
-     "fim": 233.5,
+     "fim": 233.52,
      "conf": 0.997
     },
     {
      "p": "para",
-     "ini": 233.5,
+     "ini": 233.52,
      "fim": 234.16,
-     "conf": 0.972
+     "conf": 0.955
     },
     {
      "p": "ligações",
      "ini": 234.16,
      "fim": 234.68,
-     "conf": 0.975
+     "conf": 0.978
     },
     {
      "p": "ou",
      "ini": 234.68,
-     "fim": 234.88,
-     "conf": 0.987
+     "fim": 234.86,
+     "conf": 0.992
     },
     {
      "p": "mensagens.",
-     "ini": 234.88,
+     "ini": 234.86,
      "fim": 235.4,
      "conf": 0.999
-    },
+    }
+   ]
+  },
+  {
+   "ini": 236.1,
+   "fim": 242.9,
+   "texto": "Os autores sugerem que a notificação dispara pensamentos que não tem nada a ver com a tarefa.",
+   "palavras": [
     {
      "p": "Os",
-     "ini": 236.12,
+     "ini": 236.1,
      "fim": 236.3,
-     "conf": 0.989
+     "conf": 0.994
     },
     {
      "p": "autores",
      "ini": 236.3,
      "fim": 236.68,
-     "conf": 0.997
+     "conf": 0.996
     },
     {
      "p": "sugerem",
      "ini": 236.68,
-     "fim": 237.28,
+     "fim": 237.26,
      "conf": 0.992
     },
     {
      "p": "que",
-     "ini": 237.28,
-     "fim": 237.88,
+     "ini": 237.26,
+     "fim": 237.86,
      "conf": 0.992
     },
     {
      "p": "a",
-     "ini": 237.88,
+     "ini": 237.86,
      "fim": 237.98,
      "conf": 0.982
-    }
-   ]
-  },
-  {
-   "ini": 237.98,
-   "fim": 242.9,
-   "texto": "notificação dispara pensamentos que não tem nada a ver com a tarefa.",
-   "palavras": [
+    },
     {
      "p": "notificação",
      "ini": 237.98,
-     "fim": 238.86,
+     "fim": 238.84,
      "conf": 0.996
     },
     {
      "p": "dispara",
-     "ini": 238.86,
-     "fim": 239.66,
-     "conf": 0.94
+     "ini": 238.84,
+     "fim": 239.54,
+     "conf": 0.961
     },
     {
      "p": "pensamentos",
-     "ini": 239.66,
+     "ini": 239.54,
      "fim": 240.44,
-     "conf": 0.981
+     "conf": 0.974
     },
     {
      "p": "que",
      "ini": 240.44,
      "fim": 241.04,
-     "conf": 0.983
+     "conf": 0.977
     },
     {
      "p": "não",
      "ini": 241.04,
      "fim": 241.2,
-     "conf": 0.995
+     "conf": 0.993
     },
     {
      "p": "tem",
      "ini": 241.2,
      "fim": 241.38,
-     "conf": 0.733
+     "conf": 0.646
     },
     {
      "p": "nada",
      "ini": 241.38,
-     "fim": 241.7,
-     "conf": 0.998
+     "fim": 241.68,
+     "conf": 0.994
     },
     {
      "p": "a",
-     "ini": 241.7,
+     "ini": 241.68,
      "fim": 242.0,
-     "conf": 0.93
+     "conf": 0.958
     },
     {
      "p": "ver",
@@ -3298,7 +3440,7 @@
      "p": "a",
      "ini": 242.34,
      "fim": 242.46,
-     "conf": 0.99
+     "conf": 0.985
     },
     {
      "p": "tarefa.",
@@ -3309,191 +3451,212 @@
    ]
   },
   {
-   "ini": 243.3,
-   "fim": 249.66,
-   "texto": "Quem será? O que será? Preciso responder? Vale o cuidado! São experimentos de",
+   "ini": 243.32,
+   "fim": 243.78,
+   "texto": "Quem será?",
    "palavras": [
     {
      "p": "Quem",
-     "ini": 243.3,
-     "fim": 243.46,
-     "conf": 0.929
+     "ini": 243.32,
+     "fim": 243.44,
+     "conf": 0.908
     },
     {
      "p": "será?",
-     "ini": 243.46,
+     "ini": 243.44,
      "fim": 243.78,
-     "conf": 0.989
-    },
+     "conf": 0.993
+    }
+   ]
+  },
+  {
+   "ini": 244.24,
+   "fim": 245.02,
+   "texto": "O que será?",
+   "palavras": [
     {
      "p": "O",
      "ini": 244.24,
      "fim": 244.28,
-     "conf": 0.947
+     "conf": 0.969
     },
     {
      "p": "que",
      "ini": 244.28,
      "fim": 244.44,
-     "conf": 0.989
+     "conf": 0.988
     },
     {
      "p": "será?",
      "ini": 244.44,
      "fim": 245.02,
-     "conf": 0.982
-    },
+     "conf": 0.985
+    }
+   ]
+  },
+  {
+   "ini": 245.3,
+   "fim": 246.22,
+   "texto": "Preciso responder?",
+   "palavras": [
     {
      "p": "Preciso",
-     "ini": 245.36,
+     "ini": 245.3,
      "fim": 245.68,
      "conf": 0.989
     },
     {
      "p": "responder?",
      "ini": 245.68,
-     "fim": 246.26,
-     "conf": 0.995
-    },
+     "fim": 246.22,
+     "conf": 0.996
+    }
+   ]
+  },
+  {
+   "ini": 247.06,
+   "fim": 248.08,
+   "texto": "Vale o cuidado.",
+   "palavras": [
     {
      "p": "Vale",
-     "ini": 247.08,
-     "fim": 247.56,
-     "conf": 0.946
+     "ini": 247.06,
+     "fim": 247.58,
+     "conf": 0.954
     },
     {
      "p": "o",
-     "ini": 247.56,
+     "ini": 247.58,
      "fim": 247.74,
-     "conf": 0.901
+     "conf": 0.943
     },
     {
-     "p": "cuidado!",
+     "p": "cuidado.",
      "ini": 247.74,
-     "fim": 248.06,
-     "conf": 0.986
-    },
+     "fim": 248.08,
+     "conf": 0.993
+    }
+   ]
+  },
+  {
+   "ini": 248.64,
+   "fim": 254.04,
+   "texto": "São experimentos de laboratório com tarefas específicas e duração curta.",
+   "palavras": [
     {
      "p": "São",
      "ini": 248.64,
-     "fim": 248.84,
-     "conf": 0.91
+     "fim": 248.86,
+     "conf": 0.982
     },
     {
      "p": "experimentos",
-     "ini": 248.84,
+     "ini": 248.86,
      "fim": 249.54,
-     "conf": 0.975
+     "conf": 0.983
     },
     {
      "p": "de",
      "ini": 249.54,
      "fim": 249.66,
-     "conf": 0.96
-    }
-   ]
-  },
-  {
-   "ini": 249.66,
-   "fim": 255.42,
-   "texto": "laboratório com tarefas específicas e duração curta. Eles mostram um",
-   "palavras": [
+     "conf": 0.969
+    },
     {
      "p": "laboratório",
      "ini": 249.66,
      "fim": 250.58,
-     "conf": 0.659
+     "conf": 0.988
     },
     {
      "p": "com",
      "ini": 250.58,
-     "fim": 250.84,
-     "conf": 0.702
+     "fim": 250.82,
+     "conf": 0.964
     },
     {
      "p": "tarefas",
-     "ini": 250.84,
+     "ini": 250.82,
      "fim": 251.3,
-     "conf": 0.99
+     "conf": 0.992
     },
     {
      "p": "específicas",
      "ini": 251.3,
      "fim": 252.36,
-     "conf": 0.972
+     "conf": 0.984
     },
     {
      "p": "e",
      "ini": 252.36,
      "fim": 253.0,
-     "conf": 0.879
+     "conf": 0.954
     },
     {
      "p": "duração",
      "ini": 253.0,
      "fim": 253.54,
-     "conf": 0.966
+     "conf": 0.993
     },
     {
      "p": "curta.",
      "ini": 253.54,
      "fim": 254.04,
-     "conf": 0.987
-    },
+     "conf": 0.992
+    }
+   ]
+  },
+  {
+   "ini": 254.04,
+   "fim": 259.12,
+   "texto": "Eles mostram um mecanismo plausível, não retrato completo da vida real.",
+   "palavras": [
     {
      "p": "Eles",
-     "ini": 254.44,
-     "fim": 254.74,
-     "conf": 0.909
+     "ini": 254.04,
+     "fim": 254.7,
+     "conf": 0.08
     },
     {
      "p": "mostram",
-     "ini": 254.74,
+     "ini": 254.7,
      "fim": 255.26,
-     "conf": 0.956
+     "conf": 0.929
     },
     {
      "p": "um",
      "ini": 255.26,
      "fim": 255.42,
-     "conf": 0.877
-    }
-   ]
-  },
-  {
-   "ini": 255.42,
-   "fim": 261.4,
-   "texto": "mecanismo plausível, não retrato completo da vida real, mas esse mecanismo nos ajuda",
-   "palavras": [
+     "conf": 0.892
+    },
     {
      "p": "mecanismo",
      "ini": 255.42,
      "fim": 255.9,
-     "conf": 0.987
+     "conf": 0.971
     },
     {
      "p": "plausível,",
      "ini": 255.9,
      "fim": 256.74,
-     "conf": 0.966
+     "conf": 0.961
     },
     {
      "p": "não",
-     "ini": 256.92,
+     "ini": 256.94,
      "fim": 257.18,
-     "conf": 0.83
+     "conf": 0.686
     },
     {
      "p": "retrato",
      "ini": 257.18,
      "fim": 257.68,
-     "conf": 0.924
+     "conf": 0.909
     },
     {
      "p": "completo",
      "ini": 257.68,
      "fim": 258.24,
-     "conf": 0.99
+     "conf": 0.989
     },
     {
      "p": "da",
@@ -3505,25 +3668,32 @@
      "p": "vida",
      "ini": 258.54,
      "fim": 258.72,
-     "conf": 0.997
+     "conf": 0.995
     },
     {
-     "p": "real,",
+     "p": "real.",
      "ini": 258.72,
-     "fim": 259.1,
-     "conf": 0.996
-    },
+     "fim": 259.12,
+     "conf": 0.995
+    }
+   ]
+  },
+  {
+   "ini": 259.58,
+   "fim": 262.76,
+   "texto": "Mas esse mecanismo nos ajuda a entender o que vem a seguir.",
+   "palavras": [
     {
-     "p": "mas",
-     "ini": 259.66,
+     "p": "Mas",
+     "ini": 259.58,
      "fim": 259.86,
-     "conf": 0.986
+     "conf": 0.957
     },
     {
      "p": "esse",
      "ini": 259.86,
      "fim": 260.12,
-     "conf": 0.912
+     "conf": 0.884
     },
     {
      "p": "mecanismo",
@@ -3535,26 +3705,19 @@
      "p": "nos",
      "ini": 260.82,
      "fim": 261.08,
-     "conf": 0.991
+     "conf": 0.98
     },
     {
      "p": "ajuda",
      "ini": 261.08,
      "fim": 261.4,
-     "conf": 0.989
-    }
-   ]
-  },
-  {
-   "ini": 261.4,
-   "fim": 267.68,
-   "texto": "a entender o que vem a seguir. Toda interrupção cria uma troca. Você sai de uma",
-   "palavras": [
+     "conf": 0.99
+    },
     {
      "p": "a",
      "ini": 261.4,
      "fim": 261.62,
-     "conf": 0.972
+     "conf": 0.946
     },
     {
      "p": "entender",
@@ -3578,92 +3741,99 @@
      "p": "vem",
      "ini": 262.14,
      "fim": 262.36,
-     "conf": 0.975
+     "conf": 0.973
     },
     {
      "p": "a",
      "ini": 262.36,
-     "fim": 262.5,
-     "conf": 0.992
+     "fim": 262.48,
+     "conf": 0.994
     },
     {
      "p": "seguir.",
-     "ini": 262.5,
+     "ini": 262.48,
      "fim": 262.76,
      "conf": 0.999
-    },
+    }
+   ]
+  },
+  {
+   "ini": 263.74,
+   "fim": 266.14,
+   "texto": "Toda interrupção cria uma troca.",
+   "palavras": [
     {
      "p": "Toda",
-     "ini": 263.64,
+     "ini": 263.74,
      "fim": 264.32,
-     "conf": 0.927
+     "conf": 0.73
     },
     {
      "p": "interrupção",
      "ini": 264.32,
      "fim": 265.0,
-     "conf": 0.966
+     "conf": 0.965
     },
     {
      "p": "cria",
      "ini": 265.0,
      "fim": 265.46,
-     "conf": 0.984
+     "conf": 0.98
     },
     {
      "p": "uma",
      "ini": 265.46,
      "fim": 265.7,
-     "conf": 0.986
+     "conf": 0.985
     },
     {
      "p": "troca.",
      "ini": 265.7,
      "fim": 266.14,
      "conf": 0.998
-    },
+    }
+   ]
+  },
+  {
+   "ini": 266.92,
+   "fim": 271.06,
+   "texto": "Você sai de uma tarefa, entra em outra e depois tenta voltar.",
+   "palavras": [
     {
      "p": "Você",
-     "ini": 266.9,
+     "ini": 266.92,
      "fim": 267.1,
-     "conf": 0.963
+     "conf": 0.943
     },
     {
      "p": "sai",
      "ini": 267.1,
      "fim": 267.42,
-     "conf": 0.98
+     "conf": 0.989
     },
     {
      "p": "de",
      "ini": 267.42,
      "fim": 267.58,
-     "conf": 0.996
+     "conf": 0.997
     },
     {
      "p": "uma",
      "ini": 267.58,
      "fim": 267.68,
-     "conf": 0.997
-    }
-   ]
-  },
-  {
-   "ini": 267.68,
-   "fim": 274.4,
-   "texto": "tarefa, entra em outra e depois tenta voltar. A psicologia estuda isso há",
-   "palavras": [
+     "conf": 0.998
+    },
     {
      "p": "tarefa,",
      "ini": 267.68,
      "fim": 268.2,
-     "conf": 0.991
+     "conf": 0.997
     },
     {
      "p": "entra",
-     "ini": 268.66,
+     "ini": 268.68,
      "fim": 268.94,
-     "conf": 0.936
+     "conf": 0.946
     },
     {
      "p": "em",
@@ -3675,371 +3845,364 @@
      "p": "outra",
      "ini": 269.14,
      "fim": 269.44,
-     "conf": 0.995
+     "conf": 0.997
     },
     {
      "p": "e",
      "ini": 269.44,
      "fim": 269.94,
-     "conf": 0.779
+     "conf": 0.789
     },
     {
      "p": "depois",
      "ini": 269.94,
-     "fim": 270.26,
-     "conf": 0.862
+     "fim": 270.28,
+     "conf": 0.811
     },
     {
      "p": "tenta",
-     "ini": 270.26,
+     "ini": 270.28,
      "fim": 270.68,
-     "conf": 0.977
+     "conf": 0.988
     },
     {
      "p": "voltar.",
      "ini": 270.68,
      "fim": 271.06,
-     "conf": 0.995
-    },
+     "conf": 0.996
+    }
+   ]
+  },
+  {
+   "ini": 271.96,
+   "fim": 278.28,
+   "texto": "A psicologia estuda isso há décadas, com o nome técnico, custo de troca de tarefa.",
+   "palavras": [
     {
      "p": "A",
-     "ini": 271.94,
+     "ini": 271.96,
      "fim": 272.14,
-     "conf": 0.985
+     "conf": 0.983
     },
     {
      "p": "psicologia",
      "ini": 272.14,
-     "fim": 272.96,
-     "conf": 0.969
+     "fim": 272.94,
+     "conf": 0.975
     },
     {
      "p": "estuda",
-     "ini": 272.96,
-     "fim": 273.76,
-     "conf": 0.951
+     "ini": 272.94,
+     "fim": 273.74,
+     "conf": 0.938
     },
     {
      "p": "isso",
-     "ini": 273.76,
+     "ini": 273.74,
      "fim": 274.12,
-     "conf": 0.977
+     "conf": 0.98
     },
     {
      "p": "há",
      "ini": 274.12,
      "fim": 274.4,
-     "conf": 0.979
-    }
-   ]
-  },
-  {
-   "ini": 274.4,
-   "fim": 280.44,
-   "texto": "décadas com um nome técnico, custo de troca de tarefa. Em experimentos controlados",
-   "palavras": [
+     "conf": 0.973
+    },
     {
-     "p": "décadas",
+     "p": "décadas,",
      "ini": 274.4,
-     "fim": 275.04,
-     "conf": 0.745
+     "fim": 274.96,
+     "conf": 0.994
     },
     {
      "p": "com",
-     "ini": 275.04,
-     "fim": 275.56,
-     "conf": 0.605
+     "ini": 275.28,
+     "fim": 275.58,
+     "conf": 0.963
     },
     {
-     "p": "um",
-     "ini": 275.56,
+     "p": "o",
+     "ini": 275.58,
      "fim": 275.68,
-     "conf": 0.28
+     "conf": 0.521
     },
     {
      "p": "nome",
      "ini": 275.68,
      "fim": 275.86,
-     "conf": 0.986
+     "conf": 0.984
     },
     {
      "p": "técnico,",
      "ini": 275.86,
-     "fim": 276.42,
-     "conf": 0.988
+     "fim": 276.4,
+     "conf": 0.931
     },
     {
      "p": "custo",
-     "ini": 276.72,
-     "fim": 277.1,
-     "conf": 0.957
+     "ini": 276.64,
+     "fim": 277.08,
+     "conf": 0.917
     },
     {
      "p": "de",
-     "ini": 277.1,
-     "fim": 277.22,
-     "conf": 0.981
+     "ini": 277.08,
+     "fim": 277.24,
+     "conf": 0.976
     },
     {
      "p": "troca",
-     "ini": 277.22,
+     "ini": 277.24,
      "fim": 277.6,
-     "conf": 0.998
+     "conf": 0.997
     },
     {
      "p": "de",
      "ini": 277.6,
      "fim": 277.72,
-     "conf": 0.99
+     "conf": 0.976
     },
     {
      "p": "tarefa.",
      "ini": 277.72,
-     "fim": 278.3,
-     "conf": 0.987
-    },
+     "fim": 278.28,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 278.28,
+   "fim": 289.0,
+   "texto": "Em experimentos controlados, alternar entre tarefas deixa as respostas mais lentas e mais sujeitas a erro do que repetir a mesma tarefa.",
+   "palavras": [
     {
      "p": "Em",
-     "ini": 278.84,
+     "ini": 278.28,
      "fim": 278.98,
-     "conf": 0.99
+     "conf": 0.737
     },
     {
      "p": "experimentos",
      "ini": 278.98,
      "fim": 279.6,
-     "conf": 0.98
+     "conf": 0.959
     },
     {
-     "p": "controlados",
+     "p": "controlados,",
      "ini": 279.6,
-     "fim": 280.44,
-     "conf": 0.992
-    }
-   ]
-  },
-  {
-   "ini": 280.44,
-   "fim": 286.48,
-   "texto": "alternarem entre tarefas deixa as respostas mais lentas e mais sujeitas a",
-   "palavras": [
+     "fim": 280.46,
+     "conf": 0.991
+    },
     {
-     "p": "alternarem",
-     "ini": 280.44,
-     "fim": 281.24,
-     "conf": 0.413
+     "p": "alternar",
+     "ini": 280.6,
+     "fim": 281.2,
+     "conf": 0.721
     },
     {
      "p": "entre",
-     "ini": 281.24,
-     "fim": 281.44,
-     "conf": 0.975
+     "ini": 281.2,
+     "fim": 281.4,
+     "conf": 0.991
     },
     {
      "p": "tarefas",
-     "ini": 281.44,
-     "fim": 282.34,
-     "conf": 0.989
+     "ini": 281.4,
+     "fim": 282.38,
+     "conf": 0.984
     },
     {
      "p": "deixa",
-     "ini": 282.34,
+     "ini": 282.38,
      "fim": 282.92,
-     "conf": 0.221
+     "conf": 0.807
     },
     {
      "p": "as",
      "ini": 282.92,
      "fim": 283.22,
-     "conf": 0.975
+     "conf": 0.966
     },
     {
      "p": "respostas",
      "ini": 283.22,
-     "fim": 283.9,
-     "conf": 0.997
+     "fim": 283.92,
+     "conf": 0.998
     },
     {
      "p": "mais",
-     "ini": 283.9,
+     "ini": 283.92,
      "fim": 284.18,
-     "conf": 0.994
+     "conf": 0.987
     },
     {
      "p": "lentas",
      "ini": 284.18,
-     "fim": 284.88,
-     "conf": 0.971
+     "fim": 285.14,
+     "conf": 0.98
     },
     {
      "p": "e",
-     "ini": 284.88,
+     "ini": 285.14,
      "fim": 285.4,
-     "conf": 0.987
+     "conf": 0.971
     },
     {
      "p": "mais",
      "ini": 285.4,
      "fim": 285.64,
-     "conf": 0.98
+     "conf": 0.968
     },
     {
      "p": "sujeitas",
      "ini": 285.64,
-     "fim": 286.24,
-     "conf": 0.984
+     "fim": 286.26,
+     "conf": 0.988
     },
     {
      "p": "a",
-     "ini": 286.24,
+     "ini": 286.26,
      "fim": 286.48,
-     "conf": 0.85
-    }
-   ]
-  },
-  {
-   "ini": 286.48,
-   "fim": 292.94,
-   "texto": "erro do que repetir a mesma tarefa. E em um estudo de 2001 esse custo aumentou",
-   "palavras": [
+     "conf": 0.848
+    },
     {
      "p": "erro",
      "ini": 286.48,
-     "fim": 286.78,
+     "fim": 286.8,
      "conf": 0.996
     },
     {
      "p": "do",
-     "ini": 286.78,
+     "ini": 286.8,
      "fim": 287.46,
-     "conf": 0.843
+     "conf": 0.822
     },
     {
      "p": "que",
      "ini": 287.46,
      "fim": 287.62,
-     "conf": 0.993
+     "conf": 0.997
     },
     {
      "p": "repetir",
      "ini": 287.62,
-     "fim": 288.12,
-     "conf": 0.99
+     "fim": 288.14,
+     "conf": 0.996
     },
     {
      "p": "a",
-     "ini": 288.12,
+     "ini": 288.14,
      "fim": 288.22,
-     "conf": 0.998
+     "conf": 0.996
     },
     {
      "p": "mesma",
      "ini": 288.22,
      "fim": 288.4,
-     "conf": 0.994
+     "conf": 0.995
     },
     {
      "p": "tarefa.",
      "ini": 288.4,
      "fim": 289.0,
      "conf": 0.997
-    },
+    }
+   ]
+  },
+  {
+   "ini": 289.6,
+   "fim": 295.02,
+   "texto": "E em um estudo de 2001, esse custo aumentou quando as regras eram mais complexas.",
+   "palavras": [
     {
      "p": "E",
      "ini": 289.6,
      "fim": 289.68,
-     "conf": 0.821
+     "conf": 0.779
     },
     {
      "p": "em",
      "ini": 289.68,
      "fim": 289.84,
-     "conf": 0.686
+     "conf": 0.611
     },
     {
      "p": "um",
      "ini": 289.84,
      "fim": 289.94,
-     "conf": 0.987
+     "conf": 0.985
     },
     {
      "p": "estudo",
      "ini": 289.94,
      "fim": 290.28,
-     "conf": 0.989
+     "conf": 0.987
     },
     {
      "p": "de",
      "ini": 290.28,
      "fim": 290.44,
-     "conf": 0.997
+     "conf": 0.995
     },
     {
-     "p": "2001",
+     "p": "2001,",
      "ini": 290.44,
      "fim": 291.2,
-     "conf": 0.987
+     "conf": 0.983
     },
     {
      "p": "esse",
-     "ini": 291.2,
+     "ini": 291.76,
      "fim": 292.02,
-     "conf": 0.532
+     "conf": 0.777
     },
     {
      "p": "custo",
      "ini": 292.02,
-     "fim": 292.46,
-     "conf": 0.997
+     "fim": 292.44,
+     "conf": 0.972
     },
     {
      "p": "aumentou",
-     "ini": 292.46,
+     "ini": 292.44,
      "fim": 292.94,
      "conf": 0.999
-    }
-   ]
-  },
-  {
-   "ini": 292.94,
-   "fim": 295.04,
-   "texto": "quando as regras eram mais complexas.",
-   "palavras": [
+    },
     {
      "p": "quando",
      "ini": 292.94,
      "fim": 293.18,
-     "conf": 0.98
+     "conf": 0.977
     },
     {
      "p": "as",
      "ini": 293.18,
      "fim": 293.38,
-     "conf": 0.996
+     "conf": 0.995
     },
     {
      "p": "regras",
      "ini": 293.38,
-     "fim": 293.82,
-     "conf": 0.987
+     "fim": 293.84,
+     "conf": 0.985
     },
     {
      "p": "eram",
-     "ini": 293.82,
-     "fim": 294.0,
-     "conf": 0.996
+     "ini": 293.84,
+     "fim": 294.02,
+     "conf": 0.993
     },
     {
      "p": "mais",
-     "ini": 294.0,
+     "ini": 294.02,
      "fim": 294.26,
      "conf": 0.997
     },
     {
      "p": "complexas.",
      "ini": 294.26,
-     "fim": 295.04,
-     "conf": 0.988
+     "fim": 295.02,
+     "conf": 0.991
     }
    ]
   }

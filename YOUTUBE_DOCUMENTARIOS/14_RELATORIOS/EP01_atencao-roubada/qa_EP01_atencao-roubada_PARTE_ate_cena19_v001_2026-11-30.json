@@ -1,6 +1,6 @@
 {
  "arquivo": "EP01_atencao-roubada_PARTE_ate_cena19_v001_2026-11-30.mp4",
- "aprovado": false,
+ "aprovado": true,
  "itens": [
   {
    "nivel": "OK",
@@ -25,7 +25,7 @@
   {
    "nivel": "OK",
    "verificacao": "Taxa de bits",
-   "detalhe": "8.2 Mbps (YouTube recomenda ~8–12 Mbps para 1080p30; 309 MB)"
+   "detalhe": "8.3 Mbps (YouTube recomenda ~8–12 Mbps para 1080p30; 314 MB)"
   },
   {
    "nivel": "OK",
@@ -35,7 +35,32 @@
   {
    "nivel": "OK",
    "verificacao": "Sincronia de durações A/V",
-   "detalhe": "vídeo 301.03s · áudio 301.05s"
+   "detalhe": "vídeo 301.03s · áudio 301.01s"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Duração",
+   "detalhe": "301.03s (esperado 301.05s)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Sincronização roteiro↔narração",
+   "detalhe": "96% das palavras do roteiro encontradas na narração (small)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Cortes",
+   "detalhe": "19 cenas, nenhuma curta demais"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Mídias ausentes",
+   "detalhe": "todas as cenas têm visual"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Licenças de mídia",
+   "detalhe": "todas as mídias com origem e licença registradas"
   },
   {
    "nivel": "OK",
@@ -63,9 +88,9 @@
    "detalhe": "nenhum"
   },
   {
-   "nivel": "ERRO",
+   "nivel": "OK",
    "verificacao": "Legendas (SRT)",
-   "detalhe": "arquivo não encontrado"
+   "detalhe": "EP01_atencao-roubada_PARTE_ate_cena19.pt-BR.srt válido"
   }
  ],
  "data": "2026-11-30"
