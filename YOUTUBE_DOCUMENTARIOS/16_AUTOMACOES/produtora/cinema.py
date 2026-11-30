@@ -214,7 +214,13 @@ class Plano:
                     inten *= 0.8 + 0.2 * math.sin(t * ef["pulso"] * 6.283)
                 if inten <= 0.002:
                     continue
-                lx, ly, esc = self.proj(*ef["xy"], ef.get("z", 0.6), g, caixa)
+                px_, py_ = ef["xy"]
+                if ef.get("caminho"):  # luz que se desloca (ex.: farol da rua passando)
+                    kk = ((t - ef.get("ini", 0)) / max(0.01, ef.get("dur", self.dur))) % (1.0 if ef.get("repete") else 1e9)
+                    kk = min(1.0, max(0.0, kk))
+                    px_ = px_ + (ef["caminho"][0] - px_) * kk
+                    py_ = py_ + (ef["caminho"][1] - py_) * kk
+                lx, ly, esc = self.proj(px_, py_, ef.get("z", 0.6), g, caixa)
                 R = ef.get("raio", 300) * esc
                 r2 = ((_U - lx) ** 2 + (_V - ly) ** 2) / (R * R)
                 fall = np.exp(-r2 * 2.2)
@@ -254,6 +260,12 @@ class Plano:
                     pos = cx_ - R + 2 * R * k
                     banda = np.exp(-((_U + (_V - cy_) * 0.6 - pos) / (R * 0.12)) ** 2) * dentro
                     img = 1 - (1 - img) * (1 - banda[..., None] * _cor(ef.get("cor", "#CFE3FF")) * ef.get("intens", 0.5))
+            elif tp == "escurecer":  # a luz é "roubada": o quadro escurece, exceto em torno de um ponto
+                k = curva(t, ef["curva"])
+                if k > 0.002:
+                    fx, fy, esc = self.proj(*ef.get("foco", (W / 2, H / 2)), ef.get("z", 0.5), g, caixa)
+                    dist = np.sqrt((_U - fx) ** 2 + (_V - fy) ** 2) / (ef.get("raio", 500) * esc)
+                    img = img * (1 - k * (0.3 + 0.65 * np.clip(dist, 0, 1) ** 1.5))[..., None]
             elif tp == "telas":  # cintilação de telas azuis (luz de celular nas janelas)
                 azul = np.clip((img[..., 2] - img[..., 0] - 0.12) * 3, 0, 1)
                 ruido = cv2.resize(np.random.default_rng(int(t * 3)).random((9, 16)).astype(np.float32), (W, H),
