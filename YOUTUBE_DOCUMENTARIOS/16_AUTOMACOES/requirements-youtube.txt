@@ -1,0 +1,4 @@
+# Opcional: publicação no YouTube (YouTube Data API v3, gratuita dentro da cota)
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.1
+google-auth-httplib2>=0.2

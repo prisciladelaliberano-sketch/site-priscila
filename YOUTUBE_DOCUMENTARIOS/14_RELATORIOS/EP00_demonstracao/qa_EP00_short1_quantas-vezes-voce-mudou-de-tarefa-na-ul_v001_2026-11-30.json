@@ -1,0 +1,77 @@
+{
+ "arquivo": "EP00_short1_quantas-vezes-voce-mudou-de-tarefa-na-ul_v001_2026-11-30.mp4",
+ "aprovado": true,
+ "itens": [
+  {
+   "nivel": "OK",
+   "verificacao": "Integridade (decodificação completa)",
+   "detalhe": "sem erros"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Resolução",
+   "detalhe": "1080x1920 (padrão 1080x1920)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Taxa de quadros",
+   "detalhe": "30.00 fps"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Codec de vídeo",
+   "detalhe": "h264 High yuv420p"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Taxa de bits",
+   "detalhe": "10.5 Mbps (YouTube recomenda ~8–12 Mbps para 1080p30; 65 MB)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Áudio",
+   "detalhe": "aac 48000 Hz 2 canais"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Sincronia de durações A/V",
+   "detalhe": "vídeo 49.47s · áudio 49.45s"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Loudness integrado",
+   "detalhe": "-14.0 LUFS (alvo -14)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Pico real (true peak)",
+   "detalhe": "-1.2 dBTP (máx. -1.0)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Tela preta (>1 s)",
+   "detalhe": "nenhuma"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Imagem congelada (>6 s)",
+   "detalhe": "nenhuma"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Silêncio (>3 s)",
+   "detalhe": "nenhum"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Legendas",
+   "detalhe": "queimadas no vídeo + SRT"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Duração do Short",
+   "detalhe": "49.5s (meta da série: 30–60 s)"
+  }
+ ],
+ "data": "2026-11-30"
+}

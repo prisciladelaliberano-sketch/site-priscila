@@ -1,0 +1,48 @@
+{
+ "taxa_correspondencia": 1.0,
+ "duracao_audio": 53.5661875,
+ "cenas": [
+  {
+   "indice": 0,
+   "id": "01",
+   "ini_audio": 0.0,
+   "fim_audio": 9.13
+  },
+  {
+   "indice": 2,
+   "id": "03",
+   "ini_audio": 9.13,
+   "fim_audio": 15.85
+  },
+  {
+   "indice": 3,
+   "id": "04",
+   "ini_audio": 15.85,
+   "fim_audio": 25.99
+  },
+  {
+   "indice": 4,
+   "id": "05",
+   "ini_audio": 25.99,
+   "fim_audio": 33.57
+  },
+  {
+   "indice": 5,
+   "id": "06",
+   "ini_audio": 33.57,
+   "fim_audio": 39.41
+  },
+  {
+   "indice": 6,
+   "id": "07",
+   "ini_audio": 39.41,
+   "fim_audio": 45.89
+  },
+  {
+   "indice": 7,
+   "id": "08",
+   "ini_audio": 45.89,
+   "fim_audio": 54.366
+  }
+ ]
+}

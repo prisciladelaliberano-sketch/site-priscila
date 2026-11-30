@@ -1,0 +1,25 @@
+# Credenciais (nunca versionar)
+client_secret*.json
+token*.json
+.env
+*.pem
+# Ambiente e caches
+16_AUTOMACOES/.venv/
+__pycache__/
+*.pyc
+16_AUTOMACOES/estado/
+# Arquivos pesados de produção (ficam só no seu computador)
+07_PROJETOS_DE_EDICAO/**/segmentos*/
+07_PROJETOS_DE_EDICAO/**/*.wav
+04_NARRACOES/**/*.wav
+04_NARRACOES/**/*.mp3
+04_NARRACOES/**/*.m4a
+04_NARRACOES/**/*.flac
+05_MIDIAS/EP[0-9]*/*.mp4
+08_DOCUMENTARIOS_FINALIZADOS/**/*.mp4
+09_SHORTS/**/*.mp4
+06_ANIMACOES/_marca/*.mp4
+# exceções: prévias leves do teste e materiais de demonstração
+!**/PREVIA_*.mp4
+!04_NARRACOES/EP00_demonstracao/*.wav
+!05_MIDIAS/EP00_demonstracao/*.mp4

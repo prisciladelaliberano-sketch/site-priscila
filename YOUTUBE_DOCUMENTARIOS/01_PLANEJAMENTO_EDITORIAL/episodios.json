@@ -1,0 +1,1194 @@
+{
+  "serie": {
+    "titulo": "31 Dias para Mudar a Direção",
+    "subtitulo": "Um experimento sobre comportamento, atenção e transformação",
+    "premissa": "Durante 31 dias, a série investiga — com a ciência disponível, seus limites e controvérsias — como atenção, recompensa, sono, hábitos, ambiente e emoções moldam nossas escolhas diárias. Cada documentário responde a uma pergunta; cada Short é um 'dia' do experimento: uma ideia ou prática observável, ligada à evidência.",
+    "arco": [
+      {
+        "ato": "I — Perceber",
+        "dias": "1–8",
+        "foco": "Atenção, recompensa, mente errante e sono: o que disputa e sustenta o nosso foco."
+      },
+      {
+        "ato": "II — Entender",
+        "dias": "11–19",
+        "foco": "Hábitos, procrastinação, ambiente e força de vontade: por que fazemos o que fazemos."
+      },
+      {
+        "ato": "III — Agir",
+        "dias": "22–31",
+        "foco": "Estresse, descanso, intenção e mudança real: o que a ciência sustenta para mudar de direção."
+      }
+    ]
+  },
+  "gerado_em": "2026-11-30T00:24:48",
+  "inicio": "2027-01-04",
+  "horario": "18:00",
+  "documentarios": [
+    {
+      "id": "EP00",
+      "numero": 0,
+      "slug": "demonstracao",
+      "ato": "—",
+      "titulo_provisorio": "Demonstração do sistema",
+      "tema": "Teste do pipeline",
+      "objetivo": "Validar o sistema de ponta a ponta",
+      "pergunta_central": "O sistema funciona?",
+      "duracao_estimada_min": 1,
+      "relacao": "Episódio técnico, não publicável.",
+      "demo": true,
+      "nao_publicar": true,
+      "titulos_opcoes": [
+        "Demonstração do sistema",
+        "Teste do pipeline",
+        "Fluxo de produção",
+        "Teste técnico",
+        "Demo"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Palavra única",
+          "descricao": "Teste",
+          "texto": "DEMO"
+        },
+        {
+          "conceito": "Objeto + contraste",
+          "descricao": "Teste",
+          "texto": "TESTE"
+        },
+        {
+          "conceito": "Dado",
+          "descricao": "Teste",
+          "texto": "40 s"
+        }
+      ],
+      "tags": [
+        "teste"
+      ],
+      "pergunta_comentarios": "Para onde foi a sua atenção hoje?",
+      "fontes_semente": [],
+      "palavras_chave": [
+        "teste"
+      ],
+      "shorts": [],
+      "data_publicacao": "",
+      "dia_serie": null
+    },
+    {
+      "id": "EP01",
+      "numero": 1,
+      "slug": "atencao-roubada",
+      "ato": "I — Perceber",
+      "titulo_provisorio": "Sua atenção está sendo roubada?",
+      "tema": "Atenção, interrupções, notificações e troca de tarefas",
+      "objetivo": "Mostrar o que a ciência sabe (e não sabe) sobre como interrupções e smartphones afetam o foco, separando evidência sólida de alarmismo.",
+      "pergunta_central": "Nossa atenção está sendo roubada — ou estamos entregando sem perceber?",
+      "duracao_estimada_min": 13,
+      "relacao": "Abre a série e o Ato I. Apresenta o 'experimento de 31 dias' e o conceito de atenção como recurso limitado, base para EP02 (recompensa) e EP03 (mente errante).",
+      "titulos_opcoes": [
+        "Sua atenção está sendo roubada?",
+        "O que a ciência sabe sobre o celular e o seu foco",
+        "Por que você não consegue se concentrar (e o que os estudos dizem)",
+        "O custo invisível de cada notificação",
+        "Atenção: o recurso mais disputado do seu dia"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Palavra única",
+          "descricao": "Fundo marrom profundo; a palavra ATENÇÃO em Playfair Black creme, com um 'recorte' bordô como se um pedaço tivesse sido levado.",
+          "texto": "ATENÇÃO?"
+        },
+        {
+          "conceito": "Objeto + contraste",
+          "descricao": "Foto de celular virado sobre a mesa em duotone bordô/creme, um único ponto de luz na tela; texto curto à esquerda.",
+          "texto": "ROUBADA?"
+        },
+        {
+          "conceito": "Dado",
+          "descricao": "Número '40s' gigante (mediana de foco medida por Mark et al., 2016) com anel bordô incompleto.",
+          "texto": "40 s"
+        }
+      ],
+      "tags": [
+        "atenção",
+        "concentração",
+        "foco",
+        "notificações",
+        "celular",
+        "multitarefa",
+        "neurociência",
+        "psicologia",
+        "produtividade",
+        "troca de tarefas",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Quantas vezes você acha que interrompeu o que estava fazendo hoje? Conte nos comentários — e se a interrupção veio de fora ou de dentro.",
+      "fontes_semente": [
+        "10.1145/1357054.1357072",
+        "10.1037/xhp0000100",
+        "10.1086/691462",
+        "10.1016/j.actpsy.2022.103717",
+        "10.3390/bs13090751",
+        "10.1016/S1364-6613(03)00028-7",
+        "10.1016/j.obhdp.2009.04.002",
+        "10.1073/pnas.0903620106",
+        "10.1073/pnas.1611612115"
+      ],
+      "palavras_chave": [
+        "atenção",
+        "foco",
+        "notificações",
+        "multitarefa",
+        "smartphone",
+        "interrupções"
+      ],
+      "dia_serie": 1,
+      "data_publicacao": "2027-01-04",
+      "shorts": [
+        "S01",
+        "S02",
+        "S04",
+        "S10"
+      ]
+    },
+    {
+      "id": "EP02",
+      "numero": 2,
+      "slug": "recompensa-imprevisivel",
+      "ato": "I — Perceber",
+      "titulo_provisorio": "Por que é tão difícil parar de rolar a tela?",
+      "tema": "Recompensa, aprendizagem, dopamina e reforço intermitente",
+      "objetivo": "Explicar o que a dopamina realmente sinaliza (previsão e saliência, não 'prazer') e por que recompensas incertas sustentam comportamentos repetitivos — sem o mito da 'dopamina barata'.",
+      "pergunta_central": "O que acontece no cérebro quando a próxima recompensa é incerta?",
+      "duracao_estimada_min": 12,
+      "relacao": "Aprofunda o 'porquê' do EP01: depois de ver que interrupções custam caro, investiga por que buscamos ativamente a próxima checagem.",
+      "titulos_opcoes": [
+        "Por que é tão difícil parar de rolar a tela?",
+        "Dopamina não é o que te contaram",
+        "O cérebro e a recompensa incerta",
+        "A ciência por trás do 'só mais um vídeo'",
+        "O que a dopamina realmente faz"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Gesto",
+          "descricao": "Dedo em gesto de rolagem em silhueta creme sobre bordô, com rastro de movimento infinito.",
+          "texto": "SÓ MAIS UM?"
+        },
+        {
+          "conceito": "Mito",
+          "descricao": "Palavra DOPAMINA riscada por um fio bordô; abaixo, em itálico, 'não é prazer'.",
+          "texto": "DOPAMINA"
+        },
+        {
+          "conceito": "Diagrama",
+          "descricao": "Ciclo minimalista gatilho→checagem→recompensa incerta com seta em loop.",
+          "texto": "O LOOP"
+        }
+      ],
+      "tags": [
+        "dopamina",
+        "recompensa",
+        "redes sociais",
+        "rolagem infinita",
+        "hábito",
+        "neurociência",
+        "comportamento",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Qual aplicativo você abre 'sem pensar'? O que você espera encontrar quando abre?",
+      "fontes_semente": [
+        "10.1126/science.275.5306.1593",
+        "10.1016/S0165-0173(98)00019-8",
+        "10.3389/fpsyg.2017.00605"
+      ],
+      "palavras_chave": [
+        "dopamina",
+        "recompensa",
+        "rolagem",
+        "reforço"
+      ],
+      "dia_serie": 3,
+      "data_publicacao": "2027-01-06",
+      "shorts": [
+        "S03",
+        "S05"
+      ]
+    },
+    {
+      "id": "EP03",
+      "numero": 3,
+      "slug": "mente-errante",
+      "ato": "I — Perceber",
+      "titulo_provisorio": "Para onde vai a sua mente quando você se distrai?",
+      "tema": "Divagação mental, rede de modo padrão, tédio e criatividade",
+      "objetivo": "Mostrar que a distração também nasce de dentro, o que a ciência associa à divagação mental (custos e benefícios) e o papel da rede de modo padrão.",
+      "pergunta_central": "Distração é sempre um problema — ou a mente precisa vagar?",
+      "duracao_estimada_min": 12,
+      "relacao": "Contraponto ao EP01/EP02: nem toda distração vem do celular; prepara o EP04 (sono) e o EP10 (descanso).",
+      "titulos_opcoes": [
+        "Para onde vai a sua mente quando você se distrai?",
+        "A mente que vagueia",
+        "Por que seu cérebro foge do presente",
+        "Distração: defeito ou função?",
+        "O que o cérebro faz quando você não está fazendo nada"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Silhueta",
+          "descricao": "Perfil humano creme com a área da cabeça 'aberta' em partículas que se espalham.",
+          "texto": "ONDE VOCÊ ESTAVA?"
+        },
+        {
+          "conceito": "Rede",
+          "descricao": "Rede neural minimalista bordô acesa no escuro.",
+          "texto": "MODO PADRÃO"
+        },
+        {
+          "conceito": "Citação",
+          "descricao": "Fundo creme com 'Uma mente que vagueia…' em itálico, reticências em bordô.",
+          "texto": "MENTE ERRANTE"
+        }
+      ],
+      "tags": [
+        "divagação mental",
+        "mind wandering",
+        "rede de modo padrão",
+        "tédio",
+        "criatividade",
+        "atenção",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Em que momento do dia sua mente mais 'viaja'? E o que costuma surgir nessas horas?",
+      "fontes_semente": [
+        "10.1126/science.1192439",
+        "10.1073/pnas.98.2.676",
+        "10.1146/annurev-psych-010814-015331",
+        "10.1177/0956797612446024"
+      ],
+      "palavras_chave": [
+        "mente errante",
+        "divagação",
+        "modo padrão",
+        "criatividade"
+      ],
+      "dia_serie": 6,
+      "data_publicacao": "2027-01-09",
+      "shorts": [
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "id": "EP04",
+      "numero": 4,
+      "slug": "sono-e-atencao",
+      "ato": "I — Perceber",
+      "titulo_provisorio": "O que uma noite mal dormida faz com a sua atenção",
+      "tema": "Privação de sono, vigilância, débito acumulado e limpeza cerebral",
+      "objetivo": "Apresentar a evidência sobre efeitos da privação de sono na atenção e o problema de não perceber o próprio déficit.",
+      "pergunta_central": "Por que dormir pouco parece normal — se a atenção paga a conta?",
+      "duracao_estimada_min": 13,
+      "relacao": "Fecha o Ato I: atenção depende de base biológica. Liga-se ao EP09 (estresse) e EP10 (descanso).",
+      "titulos_opcoes": [
+        "O que uma noite mal dormida faz com a sua atenção",
+        "Dormir pouco: o custo que você não percebe",
+        "Sono e foco: o que a ciência mostra",
+        "Por que você se acostuma a dormir mal (e o cérebro não)",
+        "A dívida de sono"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Relógio",
+          "descricao": "Ponteiros de relógio em linhas finas creme sobre marrom, um arco bordô marcando horas perdidas.",
+          "texto": "DÍVIDA"
+        },
+        {
+          "conceito": "Olho",
+          "descricao": "Close de olho semicerrado em duotone, luz azulada substituída por bordô.",
+          "texto": "ACORDADO?"
+        },
+        {
+          "conceito": "Curva",
+          "descricao": "Gráfico de linha descendente elegante (ilustrativo) com a palavra SONO.",
+          "texto": "SONO"
+        }
+      ],
+      "tags": [
+        "sono",
+        "privação de sono",
+        "atenção",
+        "memória",
+        "saúde do cérebro",
+        "neurociência",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Quantas horas você dormiu esta noite — e quantas acha que precisaria?",
+      "fontes_semente": [
+        "10.1037/a0018883",
+        "10.1093/sleep/26.2.117",
+        "10.1126/science.1241224"
+      ],
+      "palavras_chave": [
+        "sono",
+        "vigília",
+        "privação de sono",
+        "atenção"
+      ],
+      "dia_serie": 8,
+      "data_publicacao": "2027-01-11",
+      "shorts": [
+        "S08",
+        "S09"
+      ]
+    },
+    {
+      "id": "EP05",
+      "numero": 5,
+      "slug": "como-nasce-um-habito",
+      "ato": "II — Entender",
+      "titulo_provisorio": "Como um hábito nasce no cérebro",
+      "tema": "Automaticidade, contexto, repetição e o tempo real de formação de hábitos",
+      "objetivo": "Desmontar o mito dos '21 dias' com dados de estudos de formação de hábitos e explicar a relação entre contexto e automaticidade.",
+      "pergunta_central": "Quanto tempo leva, de fato, para um comportamento virar automático?",
+      "duracao_estimada_min": 13,
+      "relacao": "Abre o Ato II e conecta-se diretamente ao experimento de 31 dias: o que é realista esperar.",
+      "titulos_opcoes": [
+        "Como um hábito nasce no cérebro",
+        "21 dias para criar um hábito? A ciência discorda",
+        "O que transforma uma ação em hábito",
+        "Por que alguns hábitos grudam e outros não",
+        "A ciência da repetição"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Mito",
+          "descricao": "'21 DIAS' em Playfair com risco bordô; ao lado, um ponto de interrogação discreto.",
+          "texto": "21 DIAS?"
+        },
+        {
+          "conceito": "Trilha",
+          "descricao": "Caminho de pegadas em creme formando uma trilha cada vez mais nítida.",
+          "texto": "REPETIÇÃO"
+        },
+        {
+          "conceito": "Curva",
+          "descricao": "Curva assintótica de automaticidade (ilustrativa) em linha fina.",
+          "texto": "AUTOMÁTICO"
+        }
+      ],
+      "tags": [
+        "hábitos",
+        "formação de hábitos",
+        "21 dias",
+        "automaticidade",
+        "comportamento",
+        "psicologia",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Que hábito você já tentou criar e não 'grudou'? O que você acha que faltou?",
+      "fontes_semente": [
+        "10.1002/ejsp.674",
+        "10.1146/annurev-psych-122414-033417",
+        "10.1146/annurev.neuro.29.051605.112851",
+        "10.3399/bjgp12X659466"
+      ],
+      "palavras_chave": [
+        "hábito",
+        "automaticidade",
+        "repetição",
+        "contexto"
+      ],
+      "dia_serie": 11,
+      "data_publicacao": "2027-01-14",
+      "shorts": [
+        "S11",
+        "S12",
+        "S15"
+      ]
+    },
+    {
+      "id": "EP06",
+      "numero": 6,
+      "slug": "procrastinacao",
+      "ato": "II — Entender",
+      "titulo_provisorio": "Procrastinação não é preguiça",
+      "tema": "Procrastinação como regulação de humor de curto prazo",
+      "objetivo": "Mostrar a evidência de que procrastinar está ligado à evitação de emoções desconfortáveis e quais estratégias têm respaldo.",
+      "pergunta_central": "Se não é preguiça, por que adiamos o que importa?",
+      "duracao_estimada_min": 12,
+      "relacao": "Sequência do EP05: explica por que o hábito desejado muitas vezes não acontece; prepara EP07 (ambiente).",
+      "titulos_opcoes": [
+        "Procrastinação não é preguiça",
+        "Por que adiamos o que importa",
+        "A ciência da procrastinação",
+        "O que você está evitando quando procrastina",
+        "Procrastinar é uma questão de emoção?"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Amanhã",
+          "descricao": "A palavra AMANHÃ repetida desaparecendo em perspectiva.",
+          "texto": "AMANHÃ"
+        },
+        {
+          "conceito": "Emoção",
+          "descricao": "Lista de tarefas creme com um item sublinhado em bordô trêmulo.",
+          "texto": "NÃO É PREGUIÇA"
+        },
+        {
+          "conceito": "Relógio derretendo (estilizado)",
+          "descricao": "Relógio minimalista com ponteiro em bordô deslocado.",
+          "texto": "DEPOIS"
+        }
+      ],
+      "tags": [
+        "procrastinação",
+        "emoções",
+        "produtividade",
+        "comportamento",
+        "psicologia",
+        "autocontrole",
+        "documentário"
+      ],
+      "pergunta_comentarios": "O que você está adiando agora — e que emoção aparece quando pensa nisso?",
+      "fontes_semente": [
+        "10.1037/0033-2909.133.1.65",
+        "10.1111/spc3.12011",
+        "10.1111/j.1467-9280.1997.tb00460.x"
+      ],
+      "palavras_chave": [
+        "procrastinação",
+        "humor",
+        "emoção",
+        "adiamento"
+      ],
+      "dia_serie": 13,
+      "data_publicacao": "2027-01-16",
+      "shorts": [
+        "S13",
+        "S14"
+      ]
+    },
+    {
+      "id": "EP07",
+      "numero": 7,
+      "slug": "o-ambiente-decide",
+      "ato": "II — Entender",
+      "titulo_provisorio": "O ambiente decide antes de você",
+      "tema": "Contexto, fricção, pistas ambientais e arquitetura de escolhas (com o debate sobre 'nudges')",
+      "objetivo": "Explicar como pistas do ambiente disparam comportamentos e apresentar o debate atual sobre a eficácia de nudges.",
+      "pergunta_central": "Quanto das suas escolhas é decidido pelo lugar onde você está?",
+      "duracao_estimada_min": 12,
+      "relacao": "Ponte entre hábito (EP05) e força de vontade (EP08): muda o foco do 'esforço' para o 'contexto'.",
+      "titulos_opcoes": [
+        "O ambiente decide antes de você",
+        "Suas escolhas começam no ambiente",
+        "Mude o lugar, mude o comportamento?",
+        "Nudges funcionam? O debate científico",
+        "A arquitetura invisível das suas decisões"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Planta baixa",
+          "descricao": "Planta de um cômodo em linhas creme com um ponto bordô indicando o celular.",
+          "texto": "O LUGAR"
+        },
+        {
+          "conceito": "Caminho",
+          "descricao": "Duas portas, uma iluminada em bordô.",
+          "texto": "QUEM ESCOLHE?"
+        },
+        {
+          "conceito": "Debate",
+          "descricao": "Balança minimalista com 'nudge' e 'viés de publicação'.",
+          "texto": "FUNCIONA?"
+        }
+      ],
+      "tags": [
+        "ambiente",
+        "nudge",
+        "arquitetura de escolha",
+        "hábitos",
+        "economia comportamental",
+        "psicologia",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Que objeto no seu ambiente mais 'puxa' você para um hábito que quer mudar?",
+      "fontes_semente": [
+        "10.1037/0033-295X.114.4.843",
+        "10.1073/pnas.2107346118",
+        "10.1073/pnas.2200300119"
+      ],
+      "palavras_chave": [
+        "ambiente",
+        "contexto",
+        "nudge",
+        "fricção"
+      ],
+      "dia_serie": 16,
+      "data_publicacao": "2027-01-19",
+      "shorts": [
+        "S16",
+        "S17",
+        "S18"
+      ]
+    },
+    {
+      "id": "EP08",
+      "numero": 8,
+      "slug": "forca-de-vontade",
+      "ato": "II — Entender",
+      "titulo_provisorio": "Força de vontade é um tanque que esvazia?",
+      "tema": "Autocontrole, a teoria da depleção do ego e a crise de replicação",
+      "objetivo": "Contar a história da teoria da depleção do ego e de sua replicação fracassada, mostrando como a ciência se corrige.",
+      "pergunta_central": "A força de vontade realmente acaba ao longo do dia?",
+      "duracao_estimada_min": 13,
+      "relacao": "Fecha o Ato II com uma lição de método científico (replicação), reforçando a identidade editorial do canal.",
+      "titulos_opcoes": [
+        "Força de vontade é um tanque que esvazia?",
+        "O experimento que a ciência não conseguiu repetir",
+        "Autocontrole: o que sobrou da teoria da 'bateria'",
+        "A crise de replicação e a força de vontade",
+        "Sua força de vontade acaba?"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Bateria",
+          "descricao": "Ícone de bateria em linhas finas com um ponto de interrogação no lugar da carga.",
+          "texto": "ACABA?"
+        },
+        {
+          "conceito": "Replicação",
+          "descricao": "Dois gráficos lado a lado: um com efeito, outro plano.",
+          "texto": "NÃO REPLICOU"
+        },
+        {
+          "conceito": "Tipográfico",
+          "descricao": "FORÇA DE VONTADE com a palavra VONTADE esmaecendo.",
+          "texto": "VONTADE"
+        }
+      ],
+      "tags": [
+        "força de vontade",
+        "autocontrole",
+        "depleção do ego",
+        "crise de replicação",
+        "psicologia",
+        "ciência",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Você sente que tem menos autocontrole à noite? O que acha que explica isso?",
+      "fontes_semente": [
+        "10.1037/0022-3514.74.5.1252",
+        "10.1177/1745691616652873",
+        "10.1177/0956797610384745"
+      ],
+      "palavras_chave": [
+        "autocontrole",
+        "força de vontade",
+        "replicação"
+      ],
+      "dia_serie": 19,
+      "data_publicacao": "2027-01-22",
+      "shorts": [
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    {
+      "id": "EP09",
+      "numero": 9,
+      "slug": "estresse-mensageiro",
+      "ato": "III — Agir",
+      "titulo_provisorio": "Estresse: inimigo ou mensageiro?",
+      "tema": "Resposta ao estresse, carga alostática e reavaliação",
+      "objetivo": "Explicar a resposta de estresse, quando ela protege e quando desgasta, e a evidência (com limites) sobre reavaliação e mentalidade de estresse.",
+      "pergunta_central": "O estresse está sempre contra você?",
+      "duracao_estimada_min": 12,
+      "relacao": "Abre o Ato III: das explicações para a ação. Conecta sono (EP04) e descanso (EP10).",
+      "titulos_opcoes": [
+        "Estresse: inimigo ou mensageiro?",
+        "O que o estresse está tentando te dizer",
+        "Estresse bom existe? O que a ciência diz",
+        "Como o corpo responde à pressão",
+        "Repensar o estresse muda alguma coisa?"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Pulso",
+          "descricao": "Linha de batimento cardíaco creme que vira uma onda suave bordô.",
+          "texto": "MENSAGEIRO"
+        },
+        {
+          "conceito": "Duas faces",
+          "descricao": "Metade escura, metade creme, com a palavra ESTRESSE dividida.",
+          "texto": "ESTRESSE"
+        },
+        {
+          "conceito": "Pergunta",
+          "descricao": "'Inimigo?' em creme, 'Mensageiro?' em bordô.",
+          "texto": "INIMIGO?"
+        }
+      ],
+      "tags": [
+        "estresse",
+        "cortisol",
+        "reavaliação",
+        "saúde mental",
+        "carga alostática",
+        "psicologia",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Em que situação o estresse já te ajudou a fazer algo bem feito?",
+      "fontes_semente": [
+        "10.1056/NEJM199801153380307",
+        "10.1037/a0031201",
+        "10.1037/a0025719"
+      ],
+      "palavras_chave": [
+        "estresse",
+        "reavaliação",
+        "alostase"
+      ],
+      "dia_serie": 22,
+      "data_publicacao": "2027-01-25",
+      "shorts": [
+        "S22",
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "id": "EP10",
+      "numero": 10,
+      "slug": "descanso-nao-e-perda",
+      "ato": "III — Agir",
+      "titulo_provisorio": "Por que descansar não é perder tempo",
+      "tema": "Recuperação, pausas, desligamento psicológico e ambientes restauradores",
+      "objetivo": "Apresentar o que se sabe sobre recuperação (desligamento, relaxamento) e o debate sobre restauração da atenção em contato com a natureza.",
+      "pergunta_central": "Descanso é pausa no progresso — ou parte dele?",
+      "duracao_estimada_min": 12,
+      "relacao": "Integra mente errante (EP03), sono (EP04) e estresse (EP09) numa proposta prática.",
+      "titulos_opcoes": [
+        "Por que descansar não é perder tempo",
+        "A ciência do descanso",
+        "Pausas que recuperam a atenção (e as que não)",
+        "Desligar de verdade: o que os estudos dizem",
+        "O que a natureza faz com a sua atenção"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Janela",
+          "descricao": "Janela com luz natural e folhas em duotone suave.",
+          "texto": "PAUSA"
+        },
+        {
+          "conceito": "Bateria orgânica",
+          "descricao": "Folha em linhas finas recarregando um arco bordô.",
+          "texto": "RECUPERAR"
+        },
+        {
+          "conceito": "Tipográfico",
+          "descricao": "DESCANSO com espaçamento amplo e calmo.",
+          "texto": "DESCANSO"
+        }
+      ],
+      "tags": [
+        "descanso",
+        "recuperação",
+        "pausas",
+        "natureza",
+        "atenção",
+        "bem-estar",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Qual pausa realmente te recupera — e qual só parece descanso?",
+      "fontes_semente": [
+        "10.1016/0272-4944(95)90001-2",
+        "10.1111/j.1467-9280.2008.02225.x",
+        "10.1037/1076-8998.12.3.204"
+      ],
+      "palavras_chave": [
+        "descanso",
+        "recuperação",
+        "restauração"
+      ],
+      "dia_serie": 25,
+      "data_publicacao": "2027-01-28",
+      "shorts": [
+        "S25",
+        "S26",
+        "S27"
+      ]
+    },
+    {
+      "id": "EP11",
+      "numero": 11,
+      "slug": "da-intencao-a-acao",
+      "ato": "III — Agir",
+      "titulo_provisorio": "Por que saber o que fazer não basta",
+      "tema": "Lacuna intenção-comportamento e intenções de implementação ('se… então…')",
+      "objetivo": "Mostrar a evidência meta-analítica sobre a distância entre intenção e ação e sobre planos 'se-então'.",
+      "pergunta_central": "Se eu já sei o que fazer, por que não faço?",
+      "duracao_estimada_min": 12,
+      "relacao": "Prepara o encerramento: ferramentas com respaldo para o experimento continuar depois dos 31 dias.",
+      "titulos_opcoes": [
+        "Por que saber o que fazer não basta",
+        "A distância entre querer e fazer",
+        "O plano 'se… então' e o que a ciência diz",
+        "Intenção não é ação",
+        "Como transformar intenção em comportamento"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Ponte",
+          "descricao": "Ponte incompleta entre QUERER e FAZER.",
+          "texto": "QUERER ≠ FAZER"
+        },
+        {
+          "conceito": "Fórmula",
+          "descricao": "'SE ___ ENTÃO ___' em tipografia mono creme.",
+          "texto": "SE… ENTÃO"
+        },
+        {
+          "conceito": "Lacuna",
+          "descricao": "Duas linhas paralelas com um espaço bordô entre elas.",
+          "texto": "A LACUNA"
+        }
+      ],
+      "tags": [
+        "intenção",
+        "comportamento",
+        "metas",
+        "planejamento",
+        "intenções de implementação",
+        "psicologia",
+        "documentário"
+      ],
+      "pergunta_comentarios": "Escreva seu plano 'se… então…' para amanhã nos comentários.",
+      "fontes_semente": [
+        "10.1080/14792772143000003",
+        "10.1037/0033-2909.132.2.249",
+        "10.1016/S0065-2601(06)38002-1"
+      ],
+      "palavras_chave": [
+        "intenção",
+        "ação",
+        "planejamento"
+      ],
+      "dia_serie": 28,
+      "data_publicacao": "2027-01-31",
+      "shorts": [
+        "S28",
+        "S29"
+      ]
+    },
+    {
+      "id": "EP12",
+      "numero": 12,
+      "slug": "o-que-muda-em-31-dias",
+      "ato": "III — Agir",
+      "titulo_provisorio": "O que muda (de verdade) em 31 dias?",
+      "tema": "Síntese da série: plasticidade, hábitos e expectativas realistas",
+      "objetivo": "Revisitar as perguntas da série, mostrar o que é realista esperar em um mês e o que continua em aberto na ciência.",
+      "pergunta_central": "Um mês é suficiente para mudar de direção?",
+      "duracao_estimada_min": 14,
+      "relacao": "Episódio de síntese; retoma o EP01 e convida a continuar o experimento.",
+      "titulos_opcoes": [
+        "O que muda (de verdade) em 31 dias?",
+        "31 dias depois: o que a ciência permite esperar",
+        "Um mês muda o cérebro?",
+        "O fim do experimento (e o começo da mudança)",
+        "Mudar de direção: o que aprendemos"
+      ],
+      "thumbnail_conceitos": [
+        {
+          "conceito": "Calendário",
+          "descricao": "31 pontos em grade, o último aceso em bordô.",
+          "texto": "31 DIAS"
+        },
+        {
+          "conceito": "Bússola",
+          "descricao": "Agulha de bússola girando para nova direção.",
+          "texto": "DIREÇÃO"
+        },
+        {
+          "conceito": "Antes/depois honesto",
+          "descricao": "Duas linhas quase iguais com pequena divergência crescente.",
+          "texto": "PEQUENO ≠ NADA"
+        }
+      ],
+      "tags": [
+        "mudança de comportamento",
+        "neuroplasticidade",
+        "hábitos",
+        "31 dias",
+        "ciência",
+        "desenvolvimento pessoal",
+        "documentário"
+      ],
+      "pergunta_comentarios": "O que mudou para você nestes 31 dias — mesmo que pouco?",
+      "fontes_semente": [
+        "10.1038/427311a",
+        "10.1002/ejsp.674",
+        "10.3399/bjgp12X659466"
+      ],
+      "palavras_chave": [
+        "mudança",
+        "plasticidade",
+        "hábito"
+      ],
+      "dia_serie": 31,
+      "data_publicacao": "2027-02-03",
+      "shorts": [
+        "S30",
+        "S31"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "S01",
+      "dia_serie": 1,
+      "data_publicacao": "2027-01-04",
+      "documentario_origem": "EP01",
+      "titulo": "Sua atenção está sendo roubada?",
+      "gancho": "Pense na última vez em que leu uma página inteira sem pegar o celular.",
+      "pergunta_final": "Para onde foi a sua atenção hoje?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S02",
+      "dia_serie": 2,
+      "data_publicacao": "2027-01-05",
+      "documentario_origem": "EP01",
+      "titulo": "O som que interrompe — mesmo sem você tocar no celular",
+      "gancho": "Um estudo mediu o efeito de apenas ouvir uma notificação.",
+      "pergunta_final": "Suas notificações estão ligadas agora?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S03",
+      "dia_serie": 3,
+      "data_publicacao": "2027-01-06",
+      "documentario_origem": "EP02",
+      "titulo": "Dopamina não é prazer",
+      "gancho": "O que a dopamina sinaliza não é o que você ouviu por aí.",
+      "pergunta_final": "Qual app você abre sem pensar?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S04",
+      "dia_serie": 4,
+      "data_publicacao": "2027-01-07",
+      "documentario_origem": "EP01",
+      "titulo": "Trabalhar interrompido: mais rápido e mais estressado",
+      "gancho": "Interrompidos, os participantes terminaram mais rápido. O preço veio depois.",
+      "pergunta_final": "Você trabalha melhor com pressa?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S05",
+      "dia_serie": 5,
+      "data_publicacao": "2027-01-08",
+      "documentario_origem": "EP02",
+      "titulo": "A recompensa incerta",
+      "gancho": "Por que a próxima atualização parece tão importante?",
+      "pergunta_final": "O que você espera encontrar quando atualiza a tela?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S06",
+      "dia_serie": 6,
+      "data_publicacao": "2027-01-09",
+      "documentario_origem": "EP03",
+      "titulo": "Sua mente está aqui agora?",
+      "gancho": "Pesquisadores perguntaram a milhares de pessoas: em que você está pensando?",
+      "pergunta_final": "Onde sua mente estava há um minuto?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S07",
+      "dia_serie": 7,
+      "data_publicacao": "2027-01-10",
+      "documentario_origem": "EP03",
+      "titulo": "Distração também pode criar",
+      "gancho": "Uma tarefa simples, uma mente vagando — e ideias melhores.",
+      "pergunta_final": "Onde surgem suas melhores ideias?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S08",
+      "dia_serie": 8,
+      "data_publicacao": "2027-01-11",
+      "documentario_origem": "EP04",
+      "titulo": "Você não percebe o quanto o sono te faz falta",
+      "gancho": "Dormir pouco por dias seguidos tem um efeito traiçoeiro.",
+      "pergunta_final": "Quantas horas você dormiu hoje?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S09",
+      "dia_serie": 9,
+      "data_publicacao": "2027-01-12",
+      "documentario_origem": "EP04",
+      "titulo": "O que o cérebro faz enquanto você dorme",
+      "gancho": "Durante o sono, algo muda no espaço entre as células do cérebro.",
+      "pergunta_final": "Você trata o sono como prioridade?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S10",
+      "dia_serie": 10,
+      "data_publicacao": "2027-01-13",
+      "documentario_origem": "EP01",
+      "titulo": "O celular sobre a mesa: o estudo e a replicação",
+      "gancho": "Um estudo famoso disse que bastava o celular estar por perto. Depois tentaram repetir.",
+      "pergunta_final": "Onde está seu celular agora?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S11",
+      "dia_serie": 11,
+      "data_publicacao": "2027-01-14",
+      "documentario_origem": "EP05",
+      "titulo": "21 dias para criar um hábito?",
+      "gancho": "De onde veio esse número — e o que um estudo encontrou.",
+      "pergunta_final": "Que hábito você está tentando criar?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S12",
+      "dia_serie": 12,
+      "data_publicacao": "2027-01-15",
+      "documentario_origem": "EP05",
+      "titulo": "Hábito é contexto",
+      "gancho": "Não é só repetição: é repetição no mesmo lugar, na mesma situação.",
+      "pergunta_final": "Em que momento do dia seu novo hábito cabe?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S13",
+      "dia_serie": 13,
+      "data_publicacao": "2027-01-16",
+      "documentario_origem": "EP06",
+      "titulo": "Procrastinação não é preguiça",
+      "gancho": "Adiar pode ser uma forma de fugir de uma emoção.",
+      "pergunta_final": "O que você está adiando agora?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S14",
+      "dia_serie": 14,
+      "data_publicacao": "2027-01-17",
+      "documentario_origem": "EP06",
+      "titulo": "O alívio de agora, o custo de depois",
+      "gancho": "Um estudo acompanhou estudantes procrastinadores ao longo de um semestre.",
+      "pergunta_final": "Já sentiu esse alívio que vira peso?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S15",
+      "dia_serie": 15,
+      "data_publicacao": "2027-01-18",
+      "documentario_origem": "EP05",
+      "titulo": "Experimento do dia: um gatilho fixo",
+      "gancho": "Escolha um momento que já existe no seu dia e ancore algo pequeno nele.",
+      "pergunta_final": "Qual gatilho você vai usar?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "experimento"
+    },
+    {
+      "id": "S16",
+      "dia_serie": 16,
+      "data_publicacao": "2027-01-19",
+      "documentario_origem": "EP07",
+      "titulo": "O ambiente decide antes de você",
+      "gancho": "Quanto das suas escolhas acontece antes de você decidir?",
+      "pergunta_final": "O que no seu ambiente puxa você?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S17",
+      "dia_serie": 17,
+      "data_publicacao": "2027-01-20",
+      "documentario_origem": "EP07",
+      "titulo": "Nudges funcionam? O debate",
+      "gancho": "Uma metanálise disse que sim. Outra análise questionou.",
+      "pergunta_final": "Você confia mais em força de vontade ou em ambiente?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S18",
+      "dia_serie": 18,
+      "data_publicacao": "2027-01-21",
+      "documentario_origem": "EP07",
+      "titulo": "Experimento do dia: aumente a fricção",
+      "gancho": "Um passo a mais entre você e o hábito que quer reduzir.",
+      "pergunta_final": "Que atrito você vai criar?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "experimento"
+    },
+    {
+      "id": "S19",
+      "dia_serie": 19,
+      "data_publicacao": "2027-01-22",
+      "documentario_origem": "EP08",
+      "titulo": "Força de vontade acaba?",
+      "gancho": "Uma das teorias mais famosas da psicologia não se sustentou.",
+      "pergunta_final": "Você sente menos autocontrole à noite?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S20",
+      "dia_serie": 20,
+      "data_publicacao": "2027-01-23",
+      "documentario_origem": "EP08",
+      "titulo": "Quando a ciência se corrige",
+      "gancho": "Mais de vinte laboratórios tentaram repetir o mesmo experimento.",
+      "pergunta_final": "Você sabia que a ciência também erra — e corrige?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S21",
+      "dia_serie": 21,
+      "data_publicacao": "2027-01-24",
+      "documentario_origem": "EP08",
+      "titulo": "Crença e autocontrole",
+      "gancho": "Um estudo sugere que o que você acredita sobre força de vontade importa.",
+      "pergunta_final": "Você acredita que sua força de vontade é limitada?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S22",
+      "dia_serie": 22,
+      "data_publicacao": "2027-01-25",
+      "documentario_origem": "EP09",
+      "titulo": "Estresse: inimigo ou mensageiro?",
+      "gancho": "A mesma resposta do corpo pode proteger ou desgastar.",
+      "pergunta_final": "Quando o estresse já te ajudou?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S23",
+      "dia_serie": 23,
+      "data_publicacao": "2027-01-26",
+      "documentario_origem": "EP09",
+      "titulo": "Reinterpretar a ansiedade",
+      "gancho": "Um experimento pediu a estudantes que vissem a ativação do corpo de outro jeito.",
+      "pergunta_final": "Você já tentou reinterpretar seu nervosismo?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S24",
+      "dia_serie": 24,
+      "data_publicacao": "2027-01-27",
+      "documentario_origem": "EP09",
+      "titulo": "Experimento do dia: nomeie a pressão",
+      "gancho": "Antes de reagir, identifique o que está em jogo.",
+      "pergunta_final": "O que o seu estresse de hoje está sinalizando?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "experimento"
+    },
+    {
+      "id": "S25",
+      "dia_serie": 25,
+      "data_publicacao": "2027-01-28",
+      "documentario_origem": "EP10",
+      "titulo": "Descansar não é perder tempo",
+      "gancho": "Recuperar-se também é parte do desempenho.",
+      "pergunta_final": "Qual pausa realmente te recupera?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S26",
+      "dia_serie": 26,
+      "data_publicacao": "2027-01-29",
+      "documentario_origem": "EP10",
+      "titulo": "Uma caminhada e a sua atenção",
+      "gancho": "Pesquisadores compararam caminhar na natureza e na cidade.",
+      "pergunta_final": "Quando foi sua última pausa ao ar livre?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S27",
+      "dia_serie": 27,
+      "data_publicacao": "2027-01-30",
+      "documentario_origem": "EP10",
+      "titulo": "Desligar de verdade",
+      "gancho": "Pesquisadores medem o quanto você consegue se desligar do trabalho.",
+      "pergunta_final": "Você consegue não pensar no trabalho à noite?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S28",
+      "dia_serie": 28,
+      "data_publicacao": "2027-01-31",
+      "documentario_origem": "EP11",
+      "titulo": "Saber não basta",
+      "gancho": "Mudar a intenção muda o comportamento — mas menos do que imaginamos.",
+      "pergunta_final": "O que você sabe que deveria fazer e não faz?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S29",
+      "dia_serie": 29,
+      "data_publicacao": "2027-02-01",
+      "documentario_origem": "EP11",
+      "titulo": "O plano 'se… então…'",
+      "gancho": "Uma frase simples estudada em dezenas de experimentos.",
+      "pergunta_final": "Qual é o seu 'se… então…' de amanhã?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S30",
+      "dia_serie": 30,
+      "data_publicacao": "2027-02-02",
+      "documentario_origem": "EP12",
+      "titulo": "Um mês muda o cérebro?",
+      "gancho": "Um estudo observou mudanças em quem aprendeu malabarismo.",
+      "pergunta_final": "O que você aprendeu este mês?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    },
+    {
+      "id": "S31",
+      "dia_serie": 31,
+      "data_publicacao": "2027-02-03",
+      "documentario_origem": "EP12",
+      "titulo": "31 dias depois",
+      "gancho": "O fim do experimento — e a pergunta que fica.",
+      "pergunta_final": "Para qual direção você quer ir agora?",
+      "duracao_alvo_s": "30–60",
+      "tipo": "derivado"
+    }
+  ]
+}

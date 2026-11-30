@@ -1,0 +1,28 @@
+[
+  {
+    "arquivo": "05_MIDIAS/EP00_demonstracao/demo_paisagem.png",
+    "episodio": "EP00",
+    "cena": "01",
+    "origem": "Gerado pelo sistema (demonstração)",
+    "licenca": "Obra original do canal",
+    "autor": "produtora/demo.py",
+    "url": "",
+    "uso_comercial": true,
+    "id_externo": "",
+    "registrado_em": "2026-11-30 00:24:49",
+    "obs": ""
+  },
+  {
+    "arquivo": "05_MIDIAS/EP00_demonstracao/demo_video.mp4",
+    "episodio": "EP00",
+    "cena": "06",
+    "origem": "Gerado pelo sistema (fractal FFmpeg, demonstração)",
+    "licenca": "Obra original do canal",
+    "autor": "produtora/demo.py",
+    "url": "",
+    "uso_comercial": true,
+    "id_externo": "",
+    "registrado_em": "2026-11-30 00:24:55",
+    "obs": ""
+  }
+]

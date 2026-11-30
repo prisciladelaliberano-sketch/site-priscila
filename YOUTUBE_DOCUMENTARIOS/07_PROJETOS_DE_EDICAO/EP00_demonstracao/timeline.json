@@ -1,0 +1,264 @@
+{
+ "episodio": "EP00",
+ "gerado_em": "2026-11-30",
+ "rascunho": false,
+ "video": "EP00_demonstracao_v001_2026-11-30.mp4",
+ "resolucao": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "duracao_total": 71.37,
+ "duracao_concat": 71.37,
+ "narracao": "narracao_demo_VOZ_SINTETICA.wav",
+ "taxa_correspondencia": 1.0,
+ "transcricao_modelo": "small",
+ "partes_narracao": [
+  [
+   0.0,
+   9.13,
+   0.0
+  ],
+  [
+   9.13,
+   53.5661875,
+   14.13
+  ]
+ ],
+ "capitulos": [
+  {
+   "tempo": 0.0,
+   "titulo": "Abertura"
+  },
+  {
+   "tempo": 14.13,
+   "titulo": "O teste"
+  },
+  {
+   "tempo": 44.41,
+   "titulo": "Encerramento"
+  }
+ ],
+ "cenas": [
+  {
+   "indice": 0,
+   "id": "01",
+   "nome": "Pergunta de abertura",
+   "visual": "imagem",
+   "capitulo": "Abertura",
+   "inicio_capitulo": true,
+   "capitulo_n": 1,
+   "ini": 0.0,
+   "fim": 9.13,
+   "narrada": true,
+   "render": {
+    "tipo": "imagem",
+    "animacao": null,
+    "midia": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/05_MIDIAS/EP00_demonstracao/demo_paisagem.png",
+    "movimento": "pan_dir",
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP00_demonstracao/segmentos/01_948ecb3b3fc9.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "corte",
+   "midia_registro": {
+    "arquivo": "05_MIDIAS/EP00_demonstracao/demo_paisagem.png",
+    "episodio": "EP00",
+    "cena": "01",
+    "origem": "Gerado pelo sistema (demonstração)",
+    "licenca": "Obra original do canal",
+    "autor": "produtora/demo.py",
+    "url": "",
+    "uso_comercial": true,
+    "id_externo": "",
+    "registrado_em": "2026-11-30 00:24:49",
+    "obs": ""
+   }
+  },
+  {
+   "indice": 1,
+   "id": "02",
+   "nome": "Vinheta",
+   "visual": "vinheta",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 9.13,
+   "fim": 14.13,
+   "narrada": false,
+   "insercao": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "vinheta",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP00_demonstracao/segmentos/02_89476ad027c7.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "preto"
+  },
+  {
+   "indice": 2,
+   "id": "03",
+   "nome": "Capítulo",
+   "visual": "capitulo",
+   "capitulo": "O teste",
+   "inicio_capitulo": true,
+   "capitulo_n": 2,
+   "ini": 14.13,
+   "fim": 20.85,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP00_demonstracao/segmentos/03_9142330688a9.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "preto"
+  },
+  {
+   "indice": 3,
+   "id": "04",
+   "nome": "Notificações",
+   "visual": "animacao",
+   "capitulo": "O teste",
+   "inicio_capitulo": false,
+   "ini": 20.85,
+   "fim": 30.99,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "notificacoes",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP00_demonstracao/segmentos/04_b73d3702a3b0.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 4,
+   "id": "05",
+   "nome": "Número",
+   "visual": "animacao",
+   "capitulo": "O teste",
+   "inicio_capitulo": false,
+   "ini": 30.99,
+   "fim": 38.57,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "numero",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP00_demonstracao/segmentos/05_ba43a2bdd7b0.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 5,
+   "id": "06",
+   "nome": "B-roll de vídeo",
+   "visual": "broll",
+   "capitulo": "O teste",
+   "inicio_capitulo": false,
+   "ini": 38.57,
+   "fim": 44.41,
+   "narrada": true,
+   "render": {
+    "tipo": "video",
+    "animacao": null,
+    "midia": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/05_MIDIAS/EP00_demonstracao/demo_video.mp4",
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP00_demonstracao/segmentos/06_1be42a16854a.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade",
+   "midia_registro": {
+    "arquivo": "05_MIDIAS/EP00_demonstracao/demo_video.mp4",
+    "episodio": "EP00",
+    "cena": "06",
+    "origem": "Gerado pelo sistema (fractal FFmpeg, demonstração)",
+    "licenca": "Obra original do canal",
+    "autor": "produtora/demo.py",
+    "url": "",
+    "uso_comercial": true,
+    "id_externo": "",
+    "registrado_em": "2026-11-30 00:24:55",
+    "obs": ""
+   }
+  },
+  {
+   "indice": 6,
+   "id": "07",
+   "nome": "Diagrama",
+   "visual": "animacao",
+   "capitulo": "Encerramento",
+   "inicio_capitulo": true,
+   "capitulo_n": 3,
+   "ini": 44.41,
+   "fim": 50.89,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "diagrama",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP00_demonstracao/segmentos/07_c0a701b22a4c.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 7,
+   "id": "08",
+   "nome": "Pergunta final",
+   "visual": "animacao",
+   "capitulo": "Encerramento",
+   "inicio_capitulo": false,
+   "ini": 50.89,
+   "fim": 59.366,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "pergunta",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP00_demonstracao/segmentos/08_099685544a8e.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": -1,
+   "id": "FIM",
+   "nome": "Encerramento",
+   "visual": "encerramento",
+   "ini": 59.366,
+   "fim": 71.366,
+   "narrada": false,
+   "insercao": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "encerramento",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP00_demonstracao/segmentos/FIM_70d218c97f7c.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "preto"
+  }
+ ],
+ "trilha": "trilha_contemplativo.wav",
+ "efeitos": [
+  [
+   "whoosh.wav",
+   0
+  ],
+  [
+   "notificacao.wav",
+   20.85
+  ]
+ ]
+}

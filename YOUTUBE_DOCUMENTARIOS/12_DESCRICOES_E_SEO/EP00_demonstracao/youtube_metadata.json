@@ -1,0 +1,32 @@
+{
+  "titulo": "Demonstração do sistema",
+  "descricao": "Validar o sistema de ponta a ponta\n\nO sistema funciona? Neste documentário da série “31 Dias para Mudar a Direção”, investigamos o que os estudos realmente mostram — e onde a ciência ainda tem dúvidas.\n\nCAPÍTULOS\n0:00 Abertura\n0:14 O teste\n0:44 Encerramento\n\nSOBRE A SÉRIE — 31 Dias para Mudar a Direção: Um experimento sobre comportamento, atenção e transformação.\n\nTRANSPARÊNCIA: narração humana; roteiro e pesquisa próprios; animações e trilha sonora originais do canal; imagens de apoio de bancos com licença de uso comercial (registro de origem mantido pelo canal).\nConteúdo de divulgação científica com fins educativos. Não substitui orientação de profissionais de saúde.\n\n#teste",
+  "tags": [
+    "teste",
+    "31 Dias para Mudar a Direção",
+    "Mente Aplicada",
+    "divulgação científica",
+    "ciência"
+  ],
+  "categoria_id": "27",
+  "idioma": "pt-BR",
+  "capitulos": [
+    {
+      "tempo": 0.0,
+      "titulo": "Abertura"
+    },
+    {
+      "tempo": 14.13,
+      "titulo": "O teste"
+    },
+    {
+      "tempo": 44.41,
+      "titulo": "Encerramento"
+    }
+  ],
+  "capitulos_reais": true,
+  "comentario_fixado": "📌 Para onde foi a sua atenção hoje?\n\nTodas as referências estão na descrição. Se encontrar algum erro ou tiver um estudo que contradiga o que mostramos, comente — atualizamos as fontes do canal.",
+  "pergunta_comentarios": "Para onde foi a sua atenção hoje?",
+  "conteudo_sintetico_realista": false,
+  "feito_para_criancas": false
+}

@@ -1,0 +1,657 @@
+{
+ "audio": "narracao_demo_VOZ_SINTETICA.wav",
+ "idioma": "pt",
+ "duracao": 53.5661875,
+ "modelo": "small",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 8.74,
+   "texto": "Quantas vezes você mudou de tarefa na última hora? Esta é uma demonstração do sistema de produção do canal.",
+   "palavras": [
+    {
+     "p": "Quantas",
+     "ini": 0.0,
+     "fim": 0.52,
+     "conf": 0.813
+    },
+    {
+     "p": "vezes",
+     "ini": 0.52,
+     "fim": 0.9,
+     "conf": 0.976
+    },
+    {
+     "p": "você",
+     "ini": 0.9,
+     "fim": 1.46,
+     "conf": 0.986
+    },
+    {
+     "p": "mudou",
+     "ini": 1.46,
+     "fim": 1.94,
+     "conf": 0.997
+    },
+    {
+     "p": "de",
+     "ini": 1.94,
+     "fim": 2.28,
+     "conf": 0.985
+    },
+    {
+     "p": "tarefa",
+     "ini": 2.28,
+     "fim": 2.78,
+     "conf": 0.246
+    },
+    {
+     "p": "na",
+     "ini": 2.78,
+     "fim": 3.08,
+     "conf": 0.821
+    },
+    {
+     "p": "última",
+     "ini": 3.08,
+     "fim": 3.58,
+     "conf": 0.934
+    },
+    {
+     "p": "hora?",
+     "ini": 3.58,
+     "fim": 4.0,
+     "conf": 0.589
+    },
+    {
+     "p": "Esta",
+     "ini": 4.48,
+     "fim": 4.82,
+     "conf": 0.897
+    },
+    {
+     "p": "é",
+     "ini": 4.82,
+     "fim": 5.08,
+     "conf": 0.973
+    },
+    {
+     "p": "uma",
+     "ini": 5.08,
+     "fim": 5.32,
+     "conf": 0.989
+    },
+    {
+     "p": "demonstração",
+     "ini": 5.32,
+     "fim": 6.14,
+     "conf": 0.97
+    },
+    {
+     "p": "do",
+     "ini": 6.14,
+     "fim": 6.5,
+     "conf": 0.988
+    },
+    {
+     "p": "sistema",
+     "ini": 6.5,
+     "fim": 7.04,
+     "conf": 0.905
+    },
+    {
+     "p": "de",
+     "ini": 7.04,
+     "fim": 7.34,
+     "conf": 0.998
+    },
+    {
+     "p": "produção",
+     "ini": 7.34,
+     "fim": 7.86,
+     "conf": 0.974
+    },
+    {
+     "p": "do",
+     "ini": 7.86,
+     "fim": 8.3,
+     "conf": 0.978
+    },
+    {
+     "p": "canal.",
+     "ini": 8.3,
+     "fim": 8.74,
+     "conf": 0.998
+    }
+   ]
+  },
+  {
+   "ini": 9.38,
+   "fim": 15.56,
+   "texto": "Primeiro, o sistema transcreve a narração e encontra o início de cada cena.",
+   "palavras": [
+    {
+     "p": "Primeiro,",
+     "ini": 9.38,
+     "fim": 9.98,
+     "conf": 0.964
+    },
+    {
+     "p": "o",
+     "ini": 10.32,
+     "fim": 10.42,
+     "conf": 0.995
+    },
+    {
+     "p": "sistema",
+     "ini": 10.42,
+     "fim": 10.9,
+     "conf": 0.998
+    },
+    {
+     "p": "transcreve",
+     "ini": 10.9,
+     "fim": 11.9,
+     "conf": 0.477
+    },
+    {
+     "p": "a",
+     "ini": 11.9,
+     "fim": 12.18,
+     "conf": 0.707
+    },
+    {
+     "p": "narração",
+     "ini": 12.18,
+     "fim": 12.72,
+     "conf": 0.484
+    },
+    {
+     "p": "e",
+     "ini": 12.72,
+     "fim": 13.12,
+     "conf": 0.982
+    },
+    {
+     "p": "encontra",
+     "ini": 13.12,
+     "fim": 13.68,
+     "conf": 0.977
+    },
+    {
+     "p": "o",
+     "ini": 13.68,
+     "fim": 14.06,
+     "conf": 0.992
+    },
+    {
+     "p": "início",
+     "ini": 14.06,
+     "fim": 14.44,
+     "conf": 0.837
+    },
+    {
+     "p": "de",
+     "ini": 14.44,
+     "fim": 14.78,
+     "conf": 0.996
+    },
+    {
+     "p": "cada",
+     "ini": 14.78,
+     "fim": 15.12,
+     "conf": 0.999
+    },
+    {
+     "p": "cena.",
+     "ini": 15.12,
+     "fim": 15.56,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 16.1,
+   "fim": 26.24,
+   "texto": "Depois, cada trecho recebe uma imagem, um vídeo de apoio ou uma animação própria, como estas notificações chegando.",
+   "palavras": [
+    {
+     "p": "Depois,",
+     "ini": 16.1,
+     "fim": 16.46,
+     "conf": 0.993
+    },
+    {
+     "p": "cada",
+     "ini": 16.96,
+     "fim": 17.24,
+     "conf": 0.998
+    },
+    {
+     "p": "trecho",
+     "ini": 17.24,
+     "fim": 17.8,
+     "conf": 0.479
+    },
+    {
+     "p": "recebe",
+     "ini": 17.8,
+     "fim": 18.44,
+     "conf": 0.992
+    },
+    {
+     "p": "uma",
+     "ini": 18.44,
+     "fim": 18.74,
+     "conf": 0.992
+    },
+    {
+     "p": "imagem,",
+     "ini": 18.74,
+     "fim": 19.34,
+     "conf": 0.986
+    },
+    {
+     "p": "um",
+     "ini": 19.72,
+     "fim": 19.9,
+     "conf": 0.988
+    },
+    {
+     "p": "vídeo",
+     "ini": 19.9,
+     "fim": 20.3,
+     "conf": 0.927
+    },
+    {
+     "p": "de",
+     "ini": 20.3,
+     "fim": 20.6,
+     "conf": 0.997
+    },
+    {
+     "p": "apoio",
+     "ini": 20.6,
+     "fim": 21.12,
+     "conf": 0.999
+    },
+    {
+     "p": "ou",
+     "ini": 21.12,
+     "fim": 21.4,
+     "conf": 0.943
+    },
+    {
+     "p": "uma",
+     "ini": 21.4,
+     "fim": 21.72,
+     "conf": 0.993
+    },
+    {
+     "p": "animação",
+     "ini": 21.72,
+     "fim": 22.32,
+     "conf": 0.994
+    },
+    {
+     "p": "própria,",
+     "ini": 22.32,
+     "fim": 23.08,
+     "conf": 0.941
+    },
+    {
+     "p": "como",
+     "ini": 23.44,
+     "fim": 23.72,
+     "conf": 0.994
+    },
+    {
+     "p": "estas",
+     "ini": 23.72,
+     "fim": 24.08,
+     "conf": 0.981
+    },
+    {
+     "p": "notificações",
+     "ini": 24.08,
+     "fim": 25.26,
+     "conf": 0.997
+    },
+    {
+     "p": "chegando.",
+     "ini": 25.26,
+     "fim": 26.24,
+     "conf": 0.984
+    }
+   ]
+  },
+  {
+   "ini": 26.24,
+   "fim": 33.26,
+   "texto": "Dados aparecem com a fonte na tela, sempre ligados à tabela de evidências.",
+   "palavras": [
+    {
+     "p": "Dados",
+     "ini": 26.24,
+     "fim": 27.14,
+     "conf": 0.712
+    },
+    {
+     "p": "aparecem",
+     "ini": 27.14,
+     "fim": 27.94,
+     "conf": 0.982
+    },
+    {
+     "p": "com",
+     "ini": 27.94,
+     "fim": 28.34,
+     "conf": 0.959
+    },
+    {
+     "p": "a",
+     "ini": 28.34,
+     "fim": 28.64,
+     "conf": 0.928
+    },
+    {
+     "p": "fonte",
+     "ini": 28.64,
+     "fim": 29.08,
+     "conf": 0.975
+    },
+    {
+     "p": "na",
+     "ini": 29.08,
+     "fim": 29.42,
+     "conf": 0.017
+    },
+    {
+     "p": "tela,",
+     "ini": 29.42,
+     "fim": 29.86,
+     "conf": 0.332
+    },
+    {
+     "p": "sempre",
+     "ini": 30.18,
+     "fim": 30.5,
+     "conf": 0.98
+    },
+    {
+     "p": "ligados",
+     "ini": 30.5,
+     "fim": 31.16,
+     "conf": 0.996
+    },
+    {
+     "p": "à",
+     "ini": 31.16,
+     "fim": 31.58,
+     "conf": 0.751
+    },
+    {
+     "p": "tabela",
+     "ini": 31.58,
+     "fim": 32.12,
+     "conf": 0.441
+    },
+    {
+     "p": "de",
+     "ini": 32.12,
+     "fim": 32.36,
+     "conf": 0.997
+    },
+    {
+     "p": "evidências.",
+     "ini": 32.36,
+     "fim": 33.26,
+     "conf": 0.885
+    }
+   ]
+  },
+  {
+   "ini": 33.82,
+   "fim": 39.04,
+   "texto": "Vídeos de apoio recebem o tratamento de cor da identidade visual.",
+   "palavras": [
+    {
+     "p": "Vídeos",
+     "ini": 33.82,
+     "fim": 34.32,
+     "conf": 0.878
+    },
+    {
+     "p": "de",
+     "ini": 34.32,
+     "fim": 34.56,
+     "conf": 0.998
+    },
+    {
+     "p": "apoio",
+     "ini": 34.56,
+     "fim": 35.04,
+     "conf": 0.998
+    },
+    {
+     "p": "recebem",
+     "ini": 35.04,
+     "fim": 35.74,
+     "conf": 0.985
+    },
+    {
+     "p": "o",
+     "ini": 35.74,
+     "fim": 35.96,
+     "conf": 0.986
+    },
+    {
+     "p": "tratamento",
+     "ini": 35.96,
+     "fim": 36.66,
+     "conf": 0.49
+    },
+    {
+     "p": "de",
+     "ini": 36.66,
+     "fim": 37.0,
+     "conf": 0.993
+    },
+    {
+     "p": "cor",
+     "ini": 37.0,
+     "fim": 37.32,
+     "conf": 0.011
+    },
+    {
+     "p": "da",
+     "ini": 37.32,
+     "fim": 37.56,
+     "conf": 0.94
+    },
+    {
+     "p": "identidade",
+     "ini": 37.56,
+     "fim": 38.42,
+     "conf": 0.99
+    },
+    {
+     "p": "visual.",
+     "ini": 38.42,
+     "fim": 39.04,
+     "conf": 0.988
+    }
+   ]
+  },
+  {
+   "ini": 39.66,
+   "fim": 45.68,
+   "texto": "Assim, o fluxo vai do roteiro à narração, da montagem à revisão.",
+   "palavras": [
+    {
+     "p": "Assim,",
+     "ini": 39.66,
+     "fim": 40.0,
+     "conf": 0.992
+    },
+    {
+     "p": "o",
+     "ini": 40.56,
+     "fim": 40.64,
+     "conf": 0.994
+    },
+    {
+     "p": "fluxo",
+     "ini": 40.64,
+     "fim": 41.18,
+     "conf": 0.994
+    },
+    {
+     "p": "vai",
+     "ini": 41.18,
+     "fim": 41.5,
+     "conf": 0.99
+    },
+    {
+     "p": "do",
+     "ini": 41.5,
+     "fim": 41.7,
+     "conf": 0.485
+    },
+    {
+     "p": "roteiro",
+     "ini": 41.7,
+     "fim": 42.36,
+     "conf": 0.924
+    },
+    {
+     "p": "à",
+     "ini": 42.36,
+     "fim": 42.64,
+     "conf": 0.184
+    },
+    {
+     "p": "narração,",
+     "ini": 42.64,
+     "fim": 43.28,
+     "conf": 0.492
+    },
+    {
+     "p": "da",
+     "ini": 43.76,
+     "fim": 43.9,
+     "conf": 0.834
+    },
+    {
+     "p": "montagem",
+     "ini": 43.9,
+     "fim": 44.48,
+     "conf": 0.989
+    },
+    {
+     "p": "à",
+     "ini": 44.48,
+     "fim": 44.88,
+     "conf": 0.976
+    },
+    {
+     "p": "revisão.",
+     "ini": 44.88,
+     "fim": 45.68,
+     "conf": 0.988
+    }
+   ]
+  },
+  {
+   "ini": 46.14,
+   "fim": 52.46,
+   "texto": "E no fim, uma pergunta para você. Para onde foi a sua atenção hoje?",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 46.14,
+     "fim": 46.34,
+     "conf": 0.965
+    },
+    {
+     "p": "no",
+     "ini": 46.34,
+     "fim": 46.58,
+     "conf": 0.645
+    },
+    {
+     "p": "fim,",
+     "ini": 46.58,
+     "fim": 46.94,
+     "conf": 0.99
+    },
+    {
+     "p": "uma",
+     "ini": 47.36,
+     "fim": 47.56,
+     "conf": 0.985
+    },
+    {
+     "p": "pergunta",
+     "ini": 47.56,
+     "fim": 48.08,
+     "conf": 0.997
+    },
+    {
+     "p": "para",
+     "ini": 48.08,
+     "fim": 48.62,
+     "conf": 0.911
+    },
+    {
+     "p": "você.",
+     "ini": 48.62,
+     "fim": 49.14,
+     "conf": 0.998
+    },
+    {
+     "p": "Para",
+     "ini": 49.74,
+     "fim": 49.98,
+     "conf": 0.953
+    },
+    {
+     "p": "onde",
+     "ini": 49.98,
+     "fim": 50.38,
+     "conf": 0.986
+    },
+    {
+     "p": "foi",
+     "ini": 50.38,
+     "fim": 50.74,
+     "conf": 0.997
+    },
+    {
+     "p": "a",
+     "ini": 50.74,
+     "fim": 51.02,
+     "conf": 0.951
+    },
+    {
+     "p": "sua",
+     "ini": 51.02,
+     "fim": 51.28,
+     "conf": 0.993
+    },
+    {
+     "p": "atenção",
+     "ini": 51.28,
+     "fim": 51.92,
+     "conf": 0.916
+    },
+    {
+     "p": "hoje?",
+     "ini": 51.92,
+     "fim": 52.46,
+     "conf": 0.987
+    }
+   ]
+  }
+ ]
+}

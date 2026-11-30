@@ -1,0 +1,14 @@
+[
+  {
+    "id": "R01",
+    "doi": "10.0000/exemplo",
+    "url": "https://doi.org/10.0000/exemplo",
+    "autores": ["Sobrenome", "Sobrenome"],
+    "ano": 2020,
+    "titulo": "Título exato do artigo",
+    "periodico": "Nome do periódico",
+    "tipo_estudo": "Metanálise | Revisão | Experimento | Observacional | ...",
+    "verificado": false,
+    "usar_na_descricao": true
+  }
+]

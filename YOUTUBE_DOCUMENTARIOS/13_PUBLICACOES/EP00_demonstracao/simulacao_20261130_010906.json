@@ -1,0 +1,29 @@
+{
+  "episodio": "EP00",
+  "quando": "2026-11-30 01:09:06",
+  "video": "EP00_demonstracao_v001_2026-11-30.mp4",
+  "thumbnail": "EP00_thumb_1_palavra.png",
+  "legenda": "EP00_demonstracao.pt-BR.srt",
+  "playlist": null,
+  "requisicao": {
+    "snippet": {
+      "title": "",
+      "description": "",
+      "tags": [],
+      "categoryId": "27",
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "pendencias": [
+    "Episódio marcado como NÃO PUBLICÁVEL (demonstração/voz sintética)",
+    "Status atual 'Em edição' — precisa estar 'Aprovado'",
+    "QA do vídeo final ausente ou reprovado",
+    "Sem metadados de SEO (rode: seo EP)"
+  ]
+}

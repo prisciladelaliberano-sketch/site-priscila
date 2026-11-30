@@ -1,0 +1,467 @@
+[
+  {
+    "id": "R01",
+    "doi": "10.1145/1357054.1357072",
+    "url": "https://doi.org/10.1145/1357054.1357072",
+    "autores": [
+      "Mark",
+      "Gudith",
+      "Klocke"
+    ],
+    "ano": 2008,
+    "titulo": "The cost of interrupted work: more speed and stress",
+    "periodico": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '08)",
+    "tipo_estudo": "Experimento de laboratório",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:10",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "The cost of interrupted work",
+    "ano_crossref": 2008
+  },
+  {
+    "id": "R02",
+    "doi": "10.1037/xhp0000100",
+    "url": "https://doi.org/10.1037/xhp0000100",
+    "autores": [
+      "Stothart",
+      "Mitchum",
+      "Yehnert"
+    ],
+    "ano": 2015,
+    "titulo": "The attentional cost of receiving a cell phone notification",
+    "periodico": "Journal of Experimental Psychology: Human Perception and Performance",
+    "tipo_estudo": "Experimento de laboratório",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:10",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "The attentional cost of receiving a cell phone notification.",
+    "ano_crossref": 2015
+  },
+  {
+    "id": "R03",
+    "doi": "10.1016/S1364-6613(03)00028-7",
+    "url": "https://doi.org/10.1016/S1364-6613(03)00028-7",
+    "autores": [
+      "Monsell"
+    ],
+    "ano": 2003,
+    "titulo": "Task switching",
+    "periodico": "Trends in Cognitive Sciences",
+    "tipo_estudo": "Revisão",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:10",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Task switching",
+    "ano_crossref": 2003
+  },
+  {
+    "id": "R04",
+    "doi": "10.1037/0096-1523.27.4.763",
+    "url": "https://doi.org/10.1037/0096-1523.27.4.763",
+    "autores": [
+      "Rubinstein",
+      "Meyer",
+      "Evans"
+    ],
+    "ano": 2001,
+    "titulo": "Executive control of cognitive processes in task switching",
+    "periodico": "Journal of Experimental Psychology: Human Perception and Performance",
+    "tipo_estudo": "Série de 4 experimentos",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:11",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Executive control of cognitive processes in task switching.",
+    "ano_crossref": 2001
+  },
+  {
+    "id": "R05",
+    "doi": "10.1016/j.obhdp.2009.04.002",
+    "url": "https://doi.org/10.1016/j.obhdp.2009.04.002",
+    "autores": [
+      "Leroy"
+    ],
+    "ano": 2009,
+    "titulo": "Why is it so hard to do my work? The challenge of attention residue when switching between work tasks",
+    "periodico": "Organizational Behavior and Human Decision Processes",
+    "tipo_estudo": "Experimentos",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:11",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Why is it so hard to do my work? The challenge of attention residue when switching between work tasks",
+    "ano_crossref": 2009
+  },
+  {
+    "id": "R06",
+    "doi": "10.1073/pnas.0903620106",
+    "url": "https://doi.org/10.1073/pnas.0903620106",
+    "autores": [
+      "Ophir",
+      "Nass",
+      "Wagner"
+    ],
+    "ano": 2009,
+    "titulo": "Cognitive control in media multitaskers",
+    "periodico": "PNAS",
+    "tipo_estudo": "Estudo de grupos (quase-experimental, correlacional)",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:12",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Cognitive control in media multitaskers",
+    "ano_crossref": 2009
+  },
+  {
+    "id": "R07",
+    "doi": "10.1073/pnas.1611612115",
+    "url": "https://doi.org/10.1073/pnas.1611612115",
+    "autores": [
+      "Uncapher",
+      "Wagner"
+    ],
+    "ano": 2018,
+    "titulo": "Minds and brains of media multitaskers: Current findings and future directions",
+    "periodico": "PNAS",
+    "tipo_estudo": "Revisão",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:12",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Minds and brains of media multitaskers: Current findings and future directions",
+    "ano_crossref": 2018
+  },
+  {
+    "id": "R08",
+    "doi": "10.1086/691462",
+    "url": "https://doi.org/10.1086/691462",
+    "autores": [
+      "Ward",
+      "Duke",
+      "Gneezy",
+      "Bos"
+    ],
+    "ano": 2017,
+    "titulo": "Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity",
+    "periodico": "Journal of the Association for Consumer Research",
+    "tipo_estudo": "2 experimentos",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:13",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Brain Drain: The Mere Presence of One’s Own Smartphone Reduces Available Cognitive Capacity",
+    "ano_crossref": 2017
+  },
+  {
+    "id": "R09",
+    "doi": "10.1016/j.actpsy.2022.103717",
+    "url": "https://doi.org/10.1016/j.actpsy.2022.103717",
+    "autores": [
+      "Ruiz Pardo",
+      "Minda"
+    ],
+    "ano": 2022,
+    "titulo": "Reexamining the “brain drain” effect: A replication of Ward et al. (2017)",
+    "periodico": "Acta Psychologica",
+    "tipo_estudo": "Replicação direta pré-registrada",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:13",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Reexamining the “brain drain” effect: A replication of Ward et al. (2017)",
+    "ano_crossref": 2022
+  },
+  {
+    "id": "R10",
+    "doi": "10.3390/bs13090751",
+    "url": "https://doi.org/10.3390/bs13090751",
+    "autores": [
+      "Böttger",
+      "Poschik",
+      "Zierer"
+    ],
+    "ano": 2023,
+    "titulo": "Does the Brain Drain Effect Really Exist? A Meta-Analysis",
+    "periodico": "Behavioral Sciences",
+    "tipo_estudo": "Metanálise (22 estudos, 43 efeitos)",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:13",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Does the Brain Drain Effect Really Exist? A Meta-Analysis",
+    "ano_crossref": 2023
+  },
+  {
+    "id": "R11",
+    "doi": "10.1145/2858036.2858202",
+    "url": "https://doi.org/10.1145/2858036.2858202",
+    "autores": [
+      "Mark",
+      "Iqbal",
+      "Czerwinski",
+      "Johns"
+    ],
+    "ano": 2016,
+    "titulo": "Neurotics Can't Focus: An in situ Study of Online Multitasking in the Workplace",
+    "periodico": "Proceedings of CHI 2016",
+    "tipo_estudo": "Estudo observacional in situ (40 participantes, 2 semanas)",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:14",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Neurotics Can't Focus",
+    "ano_crossref": 2016
+  },
+  {
+    "id": "R12",
+    "doi": "10.1126/science.1192439",
+    "url": "https://doi.org/10.1126/science.1192439",
+    "autores": [
+      "Killingsworth",
+      "Gilbert"
+    ],
+    "ano": 2010,
+    "titulo": "A Wandering Mind Is an Unhappy Mind",
+    "periodico": "Science",
+    "tipo_estudo": "Amostragem de experiência por smartphone",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:14",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "A Wandering Mind Is an Unhappy Mind",
+    "ano_crossref": 2010
+  },
+  {
+    "id": "R13",
+    "doi": "10.1177/0956797612446024",
+    "url": "https://doi.org/10.1177/0956797612446024",
+    "autores": [
+      "Baird",
+      "Smallwood",
+      "Mrazek",
+      "Kam",
+      "Franklin",
+      "Schooler"
+    ],
+    "ano": 2012,
+    "titulo": "Inspired by Distraction: Mind Wandering Facilitates Creative Incubation",
+    "periodico": "Psychological Science",
+    "tipo_estudo": "Experimento",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:15",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Inspired by Distraction",
+    "ano_crossref": 2012
+  },
+  {
+    "id": "R14",
+    "doi": "10.1146/annurev.ne.13.030190.000325",
+    "url": "https://doi.org/10.1146/annurev.ne.13.030190.000325",
+    "autores": [
+      "Posner",
+      "Petersen"
+    ],
+    "ano": 1990,
+    "titulo": "The Attention System of the Human Brain",
+    "periodico": "Annual Review of Neuroscience",
+    "tipo_estudo": "Revisão teórica",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:15",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "The Attention System of the Human Brain",
+    "ano_crossref": 1990
+  },
+  {
+    "id": "R15",
+    "doi": "10.1146/annurev-neuro-062111-150525",
+    "url": "https://doi.org/10.1146/annurev-neuro-062111-150525",
+    "autores": [
+      "Petersen",
+      "Posner"
+    ],
+    "ano": 2012,
+    "titulo": "The Attention System of the Human Brain: 20 Years After",
+    "periodico": "Annual Review of Neuroscience",
+    "tipo_estudo": "Revisão",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:16",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "The Attention System of the Human Brain: 20 Years After",
+    "ano_crossref": 2012
+  },
+  {
+    "id": "R16",
+    "doi": "10.1068/p281059",
+    "url": "https://doi.org/10.1068/p281059",
+    "autores": [
+      "Simons",
+      "Chabris"
+    ],
+    "ano": 1999,
+    "titulo": "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events",
+    "periodico": "Perception",
+    "tipo_estudo": "Experimento",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:16",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events",
+    "ano_crossref": 1999
+  },
+  {
+    "id": "R17",
+    "doi": "10.1126/science.275.5306.1593",
+    "url": "https://doi.org/10.1126/science.275.5306.1593",
+    "autores": [
+      "Schultz",
+      "Dayan",
+      "Montague"
+    ],
+    "ano": 1997,
+    "titulo": "A Neural Substrate of Prediction and Reward",
+    "periodico": "Science",
+    "tipo_estudo": "Revisão/integração teórica de dados em primatas",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:16",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "A Neural Substrate of Prediction and Reward",
+    "ano_crossref": 1997
+  },
+  {
+    "id": "R18",
+    "doi": "10.1145/2858036.2858359",
+    "url": "https://doi.org/10.1145/2858036.2858359",
+    "autores": [
+      "Kushlev",
+      "Proulx",
+      "Dunn"
+    ],
+    "ano": 2016,
+    "titulo": "\"Silence Your Phones\": Smartphone Notifications Increase Inattention and Hyperactivity Symptoms",
+    "periodico": "Proceedings of CHI 2016",
+    "tipo_estudo": "Experimento de campo cruzado (221 participantes)",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:17",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "\"Silence Your Phones\"",
+    "ano_crossref": 2016
+  },
+  {
+    "id": "R19",
+    "doi": "10.1016/j.chb.2019.07.016",
+    "url": "https://doi.org/10.1016/j.chb.2019.07.016",
+    "autores": [
+      "Fitz",
+      "Kushlev",
+      "Jagannathan",
+      "Lewis",
+      "Paliwal",
+      "Ariely"
+    ],
+    "ano": 2019,
+    "titulo": "Batching smartphone notifications can improve well-being",
+    "periodico": "Computers in Human Behavior",
+    "tipo_estudo": "Experimento de campo",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:17",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Batching smartphone notifications can improve well-being",
+    "ano_crossref": 2019
+  },
+  {
+    "id": "R20",
+    "doi": "10.1038/s41562-018-0506-1",
+    "url": "https://doi.org/10.1038/s41562-018-0506-1",
+    "autores": [
+      "Orben",
+      "Przybylski"
+    ],
+    "ano": 2019,
+    "titulo": "The association between adolescent well-being and digital technology use",
+    "periodico": "Nature Human Behaviour",
+    "tipo_estudo": "Análise de grandes bases (curva de especificação)",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:18",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "The association between adolescent well-being and digital technology use",
+    "ano_crossref": 2019
+  },
+  {
+    "id": "R21",
+    "doi": "10.3389/fpsyg.2017.00605",
+    "url": "https://doi.org/10.3389/fpsyg.2017.00605",
+    "autores": [
+      "Wilmer",
+      "Sherman",
+      "Chein"
+    ],
+    "ano": 2017,
+    "titulo": "Smartphones and Cognition: A Review of Research Exploring the Links between Mobile Technology Habits and Cognitive Functioning",
+    "periodico": "Frontiers in Psychology",
+    "tipo_estudo": "Revisão",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:18",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Smartphones and Cognition: A Review of Research Exploring the Links between Mobile Technology Habits and Cognitive Functioning",
+    "ano_crossref": 2017
+  },
+  {
+    "id": "R22",
+    "doi": "10.1002/wps.20617",
+    "url": "https://doi.org/10.1002/wps.20617",
+    "autores": [
+      "Firth",
+      "Torous",
+      "Stubbs",
+      "Firth",
+      "Steiner",
+      "Smith"
+    ],
+    "ano": 2019,
+    "titulo": "The “online brain”: how the Internet may be changing our cognition",
+    "periodico": "World Psychiatry",
+    "tipo_estudo": "Revisão",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:19",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "The “online brain”: how the Internet may be changing our cognition",
+    "ano_crossref": 2019
+  },
+  {
+    "id": "R23",
+    "doi": "10.1145/3290605.3300361",
+    "url": "https://doi.org/10.1145/3290605.3300361",
+    "autores": [
+      "Lyngs",
+      "Lukoff",
+      "Slovak",
+      "Binns",
+      "Slack",
+      "Inzlicht",
+      "Van Kleek",
+      "Shadbolt"
+    ],
+    "ano": 2019,
+    "titulo": "Self-Control in Cyberspace: Applying Dual Systems Theory to a Review of Digital Self-Control Tools",
+    "periodico": "Proceedings of CHI 2019",
+    "tipo_estudo": "Revisão de ferramentas (367 apps/extensões)",
+    "verificado": true,
+    "usar_na_descricao": true,
+    "verificado_em": "2026-11-30 00:56:19",
+    "fonte_verificacao": "Crossref",
+    "titulo_crossref": "Self-Control in Cyberspace",
+    "ano_crossref": 2019
+  }
+]

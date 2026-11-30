@@ -1,0 +1,44 @@
+{
+ "episodio": "EP00",
+ "gerado_em": "2026-11-30",
+ "candidatos": [
+  {
+   "cenas": [
+    "01",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07"
+   ],
+   "indices": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ini_audio": 0.0,
+   "fim_audio": 45.89,
+   "duracao": 45.9,
+   "texto": "Quantas vezes você mudou de tarefa na última hora? Esta é uma demonstração do sistema de produção do canal. Primeiro, o sistema transcreve a narração e encontra o início de cada cena. Depois, cada trecho recebe uma imagem, um vídeo de apoio ou uma animação própria, como estas notificações chegando. Dados aparecem com a fonte na tela, sempre ligados à tabela de evidências. Vídeos de apoio recebem o tratamento de cor da identidade visual. Assim, o fluxo vai do roteiro à narração, da montagem à revisão.",
+   "pontuacao": 6.96,
+   "motivos": [
+    "marcado no roteiro (short: sim)",
+    "abre com pergunta",
+    "vocabulário de curiosidade/ciência",
+    "tem animação própria"
+   ],
+   "n": 1,
+   "status": "aprovado",
+   "short_plano": "",
+   "titulo": "Quantas vezes você mudou de tarefa na última hora?",
+   "gancho": "Quantas vezes você mudou de tarefa na última hora?",
+   "pergunta": "Para onde foi a sua atenção hoje?",
+   "dia": null,
+   "arquivo": "EP00_short1_quantas-vezes-voce-mudou-de-tarefa-na-ul_v001_2026-11-30.mp4",
+   "status_render": "renderizado"
+  }
+ ]
+}

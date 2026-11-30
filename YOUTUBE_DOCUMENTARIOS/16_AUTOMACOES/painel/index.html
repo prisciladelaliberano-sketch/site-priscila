@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel da Produtora</title>
+<style>
+@font-face{font-family:'Playfair Display';font-weight:700;src:url('/arquivo?p=00_IDENTIDADE_VISUAL/fontes/PlayfairDisplay-Bold.ttf')}
+@font-face{font-family:Inter;font-weight:400;src:url('/arquivo?p=00_IDENTIDADE_VISUAL/fontes/Inter-Regular.ttf')}
+@font-face{font-family:Inter;font-weight:600 700;src:url('/arquivo?p=00_IDENTIDADE_VISUAL/fontes/Inter-SemiBold.ttf')}
+:root{--bordo:#6F263D;--bordo2:#9A4560;--creme:#F6F1E8;--creme2:#E6DCCB;--marrom:#352A26;--noite:#1E1715;--medio:#5B4A43;--cinza:#A99C90;--ouro:#B8925A;--ok:#7FA37A;--erro:#C0584F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--noite);color:var(--creme);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:28px 32px 18px;border-bottom:1px solid var(--marrom);flex-wrap:wrap}
+.k{color:var(--bordo2);letter-spacing:.25em;font-size:11px;font-weight:700;text-transform:uppercase}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:30px;margin:4px 0 0}
+h2{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:24px;margin:0 0 4px}
+h3{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ouro);margin:26px 0 10px}
+nav button,.btn{background:transparent;border:1px solid var(--medio);color:var(--creme);padding:8px 14px;border-radius:999px;cursor:pointer;font:inherit;font-size:13px}
+nav button.on{background:var(--creme);color:var(--noite);border-color:var(--creme)}
+.btn:hover{border-color:var(--creme2)} .btn.pesado{border-color:var(--bordo2)} .btn.perigo{background:var(--bordo);border-color:var(--bordo)}
+main{display:grid;grid-template-columns:minmax(300px,380px) 1fr;min-height:calc(100vh - 100px)}
+#lista{border-right:1px solid var(--marrom);overflow:auto;max-height:calc(100vh - 100px)}
+.ep{padding:14px 20px;border-bottom:1px solid var(--marrom);cursor:pointer}
+.ep:hover,.ep.sel{background:var(--marrom)}
+.ep .t{font-family:"Playfair Display",Georgia,serif;font-size:17px;margin:2px 0 6px}
+.meta{color:var(--cinza);font-size:12px}
+.pill{display:inline-block;font-size:11px;padding:2px 9px;border-radius:999px;background:var(--medio);color:var(--creme);margin-right:6px}
+.pill.s6,.pill.s7{background:var(--bordo)} .pill.s8{background:var(--ok);color:var(--noite)}
+.dots{display:flex;gap:4px;margin-top:8px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--medio)}.dots i.on{background:var(--bordo2)}
+#det{padding:24px 32px;overflow:auto;max-height:calc(100vh - 100px)}
+.acoes{display:flex;flex-wrap:wrap;gap:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+video,img.th{width:100%;border-radius:4px;background:#000}
+img.th{cursor:pointer;border:2px solid transparent} img.th.esc{border-color:var(--ouro)}
+pre{white-space:pre-wrap;background:#160F0E;border:1px solid var(--marrom);padding:14px;border-radius:6px;max-height:380px;overflow:auto;font-size:12.5px;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:12.5px} td,th{border-bottom:1px solid var(--marrom);padding:7px 6px;text-align:left;vertical-align:top} th{color:var(--cinza);font-weight:600}
+.cand{border:1px solid var(--marrom);border-radius:8px;padding:12px;margin-bottom:10px}
+#jobs{position:fixed;right:18px;bottom:18px;width:min(520px,92vw);background:#120C0B;border:1px solid var(--medio);border-radius:10px;box-shadow:0 10px 40px #0008;display:none}
+#jobs header{padding:10px 14px;border:0;align-items:center} #jobs pre{margin:0 12px 12px;max-height:240px}
+select{background:var(--marrom);color:var(--creme);border:1px solid var(--medio);padding:7px;border-radius:6px;font:inherit}
+.drop{border:1px dashed var(--medio);border-radius:8px;padding:18px;text-align:center;color:var(--cinza)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.dia{border:1px solid var(--marrom);border-radius:6px;padding:8px;min-height:92px;font-size:12px}
+.dia b{color:var(--ouro)} .dia .d{color:var(--creme);font-family:"Playfair Display",Georgia,serif;font-size:13px;margin:4px 0}
+@media(max-width:900px){main{grid-template-columns:1fr}#lista{max-height:none;border-right:0}.cal{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div><div class="k" id="serie">—</div><h1 id="canal">Painel da Produtora</h1></div>
+  <nav><button data-v="eps" class="on">Episódios</button> <button data-v="cal">Calendário 31 dias</button> <button data-v="ajuda">Como usar</button></nav>
+</header>
+<main id="vEps"><div id="lista"></div><div id="det"><p class="meta">Selecione um episódio.</p></div></main>
+<section id="vCal" style="display:none;padding:24px 32px"></section>
+<section id="vAjuda" style="display:none;padding:24px 32px;max-width:900px;line-height:1.6"></section>
+<div id="jobs"><header><b id="jobT">Tarefa</b><button class="btn" onclick="jobs.style.display='none'">fechar</button></header><pre id="jobL"></pre></div>
+<script>
+const $=s=>document.querySelector(s);let EST=null,SEL=null,JOB=null;
+const ETAPAS=[["pesquisa","Pesquisa"],["roteiro","Roteiro"],["narracao","Narração"],["midias","Mídias"],["edicao","Edição"],["documentario","Documentário"],["shorts","Shorts"],["thumbnails","Thumbnail"],["seo","Descrição"],["qa","QA"],["publicacao","Publicação"]];
+const api=(u,b)=>fetch(u,b?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)}:{}).then(r=>r.json());
+const esc=s=>(s??"").toString().replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const arq=p=>"/arquivo?p="+encodeURIComponent(p);
+async function carregar(){EST=await api("/api/estado");$("#canal").textContent=EST.canal.nome;$("#serie").textContent=EST.canal.serie;
+ $("#lista").innerHTML=EST.episodios.map(e=>`<div class="ep ${SEL==e.id?"sel":""}" onclick="abrir('${e.id}')"><div class="meta">${e.id}${e.dia?" · dia "+e.dia+" · "+e.data:""}${e.demo?" · demonstração":""}</div>
+ <div class="t">${esc(e.titulo)}</div><span class="pill s${EST.estados.indexOf(e.status)}">${e.status}</span><div class="dots">${ETAPAS.map(([k,n])=>`<i title="${n}" class="${e.etapas[k]?"on":""}"></i>`).join("")}</div></div>`).join("");
+ calendario();}
+function calendario(){const d={};EST.episodios.forEach(e=>{if(e.dia)(d[e.dia]=d[e.dia]||{}).doc=e});EST.shorts.forEach(s=>(d[s.dia_serie]=d[s.dia_serie]||{}).sh=s);
+ let h=`<h2>${esc(EST.serie.titulo||"")}</h2><p class="meta">${esc(EST.serie.subtitulo||"")}</p><div class="cal">`;
+ for(let i=1;i<=31;i++){const x=d[i]||{};h+=`<div class="dia"><b>Dia ${i}</b> <span class="meta">${x.sh?x.sh.data_publicacao.slice(5):""}</span>${x.doc?`<div class="d">▶ ${x.doc.id} — ${esc(x.doc.titulo)}</div>`:""}${x.sh?`<div class="meta">${x.sh.id} · ${esc(x.sh.titulo)}</div>`:""}</div>`}
+ $("#vCal").innerHTML=h+"</div>";}
+function botao(a,txt){const ac=EST.acoes[a];return `<button class="btn ${ac.pesado?"pesado":""} ${a=="publicar"?"perigo":""}" onclick="acao('${a}')">${txt||ac.nome}${ac.pesado?" ⚡":""}</button>`}
+async function abrir(id){SEL=id;const d=await api("/api/episodio?id="+id);const e=d.ep;document.querySelectorAll(".ep").forEach(x=>x.classList.toggle("sel",x.textContent.startsWith(id)));
+ const escolhida=d.status.aprovacoes?.thumbnail?.valor;
+ $("#det").innerHTML=`<div class="k">${e.id} · ${esc(e.ato||"")}${e.data_publicacao?" · publicação "+e.data_publicacao:""}</div><h2>${esc(e.titulo_provisorio)}</h2>
+ <p class="meta">${esc(e.pergunta_central)}</p>
+ <p>Status: <select onchange="mudarStatus(this.value)">${EST.estados.map(s=>`<option ${s==d.status.status?"selected":""}>${s}</option>`).join("")}</select></p>
+ <h3>1 · Pesquisa e roteiro</h3><div class="acoes">${botao("verificar_referencias")}${botao("verificar_roteiro")}${botao("storyboard")}
+ ${d.storyboard.length?`<a class="btn" target="_blank" href="${arq(d.storyboard[0])}">Abrir storyboard ↗</a>`:""}</div>
+ <h3>2 · Narração</h3><div class="drop" id="drop">${d.narracao?`Narração recebida: <b>${esc(d.narracao.split("/").pop())}</b><br><audio controls src="${arq(d.narracao)}"></audio><br>`:"Nenhuma narração ainda. "}
+ Arraste um áudio aqui ou <input type="file" accept="audio/*" onchange="enviar(this.files[0])"><div class="meta">ou salve em ${esc(d.pasta_narracao)}</div></div>
+ <div class="acoes" style="margin-top:10px">${botao("transcrever")}</div>
+ <h3>3 · Mídias e edição</h3><div class="acoes">${botao("buscar_midias")}${botao("montar_rascunho")}${botao("montar_final")}${botao("qa")}</div>
+ <p class="meta">${d.midias.length} mídias na pasta do episódio. ⚡ = tarefa pesada (usa CPU por vários minutos).</p>
+ <div class="grid">${d.videos.slice(-2).reverse().map(v=>`<div><video controls preload="metadata" src="${arq(v)}"></video><div class="meta">${esc(v.split("/").pop())}</div></div>`).join("")}</div>
+ <h3>4 · Shorts</h3><div class="acoes">${botao("sugerir_shorts")}${botao("renderizar_shorts")}</div><div style="margin-top:10px">
+ ${d.candidatos.map(c=>`<div class="cand"><b>${c.n}. ${esc(c.titulo)}</b> <span class="pill">${c.status}</span> <span class="meta">${c.duracao}s · pontuação ${c.pontuacao}</span>
+ <div class="meta" style="margin:6px 0">${esc(c.texto).slice(0,260)}…</div><button class="btn" onclick="short(${c.n},'aprovado')">Aprovar</button> <button class="btn" onclick="short(${c.n},'reprovado')">Reprovar</button></div>`).join("")||'<p class="meta">Sem candidatos (monte o vídeo e clique em Sugerir Shorts).</p>'}</div>
+ <div class="grid">${d.shorts.slice(-4).map(v=>`<div><video controls preload="metadata" src="${arq(v)}" style="max-height:420px"></video><div class="meta">${esc(v.split("/").pop())}</div></div>`).join("")}</div>
+ <h3>5 · Thumbnail e descrição</h3><div class="acoes">${botao("thumbnails")}${botao("seo")}</div>
+ <div class="grid" style="margin-top:10px">${d.thumbnails.map(t=>`<div><img class="th ${t.endsWith(escolhida)?"esc":""}" src="${arq(t)}" onclick="thumb('${t}')"><div class="meta">${t.endsWith(escolhida)?"★ escolhida":"clique para escolher"}</div></div>`).join("")}</div>
+ ${d.seo?`<pre>${esc(d.seo)}</pre>`:""}
+ <h3>6 · Revisão, aprovação e publicação</h3>${d.qa?`<pre>${esc(d.qa)}</pre>`:""}<div class="acoes">${botao("aprovar")}${botao("publicar_simulacao")}${botao("publicar","Publicar no YouTube…")}</div>
+ <p class="meta">A publicação real exige status Aprovado, QA aprovado e confirmação digitada. O vídeo sobe como PRIVADO.</p>
+ <h3>Tabela de evidências (${d.evidencias.length})</h3><table><tr><th>ID</th><th>Afirmação</th><th>Fonte</th><th>Segurança</th><th>Limitações</th></tr>
+ ${d.evidencias.map(v=>`<tr><td>${v.id}</td><td>${esc(v.afirmacao)}</td><td>${esc(v.fonte)}</td><td>${esc(v.grau_seguranca)}</td><td class="meta">${esc(v.limitacoes)}</td></tr>`).join("")}</table>
+ <h3>Roteiro</h3><pre>${esc(d.roteiro)||"(sem roteiro)"}</pre>`;
+ const dr=$("#drop");dr.ondragover=ev=>{ev.preventDefault();dr.style.borderColor="#B8925A"};dr.ondrop=ev=>{ev.preventDefault();enviar(ev.dataTransfer.files[0])};}
+async function acao(a){let conf="";const ac=EST.acoes[a];
+ if(a=="publicar"){conf=prompt(`Publicação REAL no YouTube (vídeo sobe privado).\nDigite exatamente: PUBLICAR ${SEL}`);if(!conf)return}
+ else if(ac.pesado&&!confirm(`${ac.nome}: tarefa pesada. Pode levar de alguns minutos a mais de meia hora e usar a CPU intensamente. Continuar?`))return;
+ const r=await api("/api/acao",{acao:a,ep:SEL,confirmacao:conf});if(r.erro)return alert(r.erro);acompanhar(r.job,ac.nome);}
+function acompanhar(id,nome){JOB=id;jobs.style.display="block";$("#jobT").textContent=nome+" — "+SEL;
+ const t=setInterval(async()=>{const j=await api("/api/job?id="+id);$("#jobL").textContent=`[${j.estado}]\n`+j.log.join("\n");$("#jobL").scrollTop=1e9;
+ if(j.estado!="na fila"&&j.estado!="executando"){clearInterval(t);carregar();if(SEL)abrir(SEL)}},1200);}
+async function mudarStatus(s){await api("/api/status",{ep:SEL,status:s});carregar();}
+async function short(n,dec){await api("/api/shorts",{ep:SEL,n,decisao:dec});abrir(SEL);}
+async function thumb(t){await api("/api/thumbnail",{ep:SEL,arquivo:t});abrir(SEL);}
+async function enviar(f){if(!f)return;$("#drop").innerHTML="Enviando "+esc(f.name)+"…";
+ const r=await fetch(`/api/upload?ep=${SEL}&nome=${encodeURIComponent(f.name)}`,{method:"POST",body:f}).then(r=>r.json());if(r.erro)alert(r.erro);carregar();abrir(SEL);}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("on"));b.classList.add("on");
+ $("#vEps").style.display=b.dataset.v=="eps"?"grid":"none";$("#vCal").style.display=b.dataset.v=="cal"?"block":"none";$("#vAjuda").style.display=b.dataset.v=="ajuda"?"block":"none";});
+$("#vAjuda").innerHTML=`<h2>Seu fluxo, em 6 passos</h2><ol><li><b>Revise o roteiro</b> (storyboard e tabela de evidências).</li><li><b>Grave</b> lendo os blocos NARRAÇÃO.</li>
+<li><b>Coloque o áudio</b> na pasta do episódio (ou arraste aqui). O vigia detecta e transcreve sozinho.</li><li>Clique <b>Montar documentário final</b> ⚡, depois <b>QA</b>.</li>
+<li><b>Confira</b> o vídeo, os Shorts sugeridos (aprove os melhores) e a thumbnail.</li><li><b>Aprove</b> e, quando quiser, <b>publique</b> (sempre privado/agendado).</li></ol>
+<p class="meta">Tudo roda no seu computador. Nenhum serviço pago é usado. Documentação completa: README.md na pasta YOUTUBE_DOCUMENTARIOS.</p>`;
+carregar();setInterval(carregar,15000);
+</script>
+</body>
+</html>

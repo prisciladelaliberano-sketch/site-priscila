@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:04,000
+Quantas vezes você mudou
+de tarefa na última hora?
+
+2
+00:00:04,480 --> 00:00:08,740
+Esta é uma demonstração do
+sistema de produção do canal.
+
+3
+00:00:14,380 --> 00:00:19,740
+Primeiro, o sistema transcreve a
+narração e encontra o início de
+
+4
+00:00:19,780 --> 00:00:20,780
+cada cena.
+
+5
+00:00:21,100 --> 00:00:26,360
+Depois, cada trecho recebe uma
+imagem, um vídeo de apoio ou
+
+6
+00:00:26,400 --> 00:00:31,200
+uma animação própria, como
+estas notificações chegando.
+
+7
+00:00:31,240 --> 00:00:36,540
+Dados aparecem com a fonte
+na tela, sempre ligados à
+
+8
+00:00:36,580 --> 00:00:38,260
+tabela de evidências.
+
+9
+00:00:38,820 --> 00:00:44,040
+Vídeos de apoio recebem o tratamento
+de cor da identidade visual.
+
+10
+00:00:44,660 --> 00:00:49,840
+Assim, o fluxo vai do roteiro
+à narração, da montagem à
+
+11
+00:00:49,880 --> 00:00:50,880
+revisão.
+
+12
+00:00:51,140 --> 00:00:54,140
+E no fim, uma pergunta para você.
+
+13
+00:00:54,740 --> 00:00:57,460
+Para onde foi a sua atenção hoje?

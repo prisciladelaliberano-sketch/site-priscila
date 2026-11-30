@@ -1,0 +1,5 @@
+A Wandering Mind Is an Unhappy Mind (2010)
+DOI: 10.1126/science.1192439
+
+RESUMO (OpenAlex):
+We developed a smartphone technology to sample people's ongoing thoughts, feelings, and actions and found (i) that people are thinking about what is not happening almost as often as they are thinking about what is and (ii) found that doing so typically makes them unhappy.
