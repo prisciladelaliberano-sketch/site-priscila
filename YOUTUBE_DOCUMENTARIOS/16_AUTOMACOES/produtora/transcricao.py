@@ -26,8 +26,9 @@ def transcrever(audio: Path, saida: Path, dica: str = "") -> dict:
     pcm = rodar([ffmpeg_bin(), "-hide_banner", "-loglevel", "error", "-i", str(audio), "-f", "s16le", "-ac", "1",
                  "-ar", "16000", "-"]).stdout
     amostras = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
-    segs, info = modelo.transcribe(amostras, language=w["idioma"], word_timestamps=True, vad_filter=True,
-                                   initial_prompt=dica[:600] or None, beam_size=5)
+    # Sem initial_prompt: com o texto do roteiro como dica, o Whisper pode "inventar" frases no início (testado).
+    # A grafia é corrigida depois pelo roteiro (palavras_corrigidas).
+    segs, info = modelo.transcribe(amostras, language=w["idioma"], word_timestamps=True, vad_filter=True, beam_size=5)
     out = {"audio": audio.name, "idioma": info.language, "duracao": info.duration, "modelo": w["modelo"], "segmentos": []}
     for s in segs:
         out["segmentos"].append({"ini": round(s.start, 3), "fim": round(s.end, 3), "texto": s.text.strip(),

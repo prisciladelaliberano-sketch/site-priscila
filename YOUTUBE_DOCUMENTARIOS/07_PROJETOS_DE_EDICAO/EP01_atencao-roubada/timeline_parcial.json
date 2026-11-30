@@ -1,0 +1,464 @@
+{
+ "episodio": "EP01",
+ "gerado_em": "2026-11-30",
+ "rascunho": false,
+ "video": "EP01_atencao-roubada_PARTE_ate_cena19_v001_2026-11-30.mp4",
+ "resolucao": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "duracao_total": 301.05,
+ "duracao_concat": 301.05,
+ "narracao": "narracao_EP01_parte1.m4a",
+ "taxa_correspondencia": 0.884,
+ "transcricao_modelo": "small",
+ "partes_narracao": [
+  [
+   0.0,
+   67.79,
+   0.0
+  ],
+  [
+   67.79,
+   295.2533125,
+   72.79
+  ]
+ ],
+ "capitulos": [
+  {
+   "tempo": 0.0,
+   "titulo": "Abertura"
+  },
+  {
+   "tempo": 72.79,
+   "titulo": "O que é atenção"
+  },
+  {
+   "tempo": 157.79,
+   "titulo": "O preço da interrupção"
+  },
+  {
+   "tempo": 268.39,
+   "titulo": "O custo de trocar de tarefa"
+  }
+ ],
+ "cenas": [
+  {
+   "indice": 0,
+   "id": "01",
+   "nome": "Uma página inteira",
+   "visual": "ilustracao",
+   "capitulo": "Abertura",
+   "inicio_capitulo": true,
+   "capitulo_n": 1,
+   "ini": 0.0,
+   "fim": 7.13,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/01_00452eaedf89.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "corte"
+  },
+  {
+   "indice": 1,
+   "id": "02",
+   "nome": "O impulso",
+   "visual": "ilustracao",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 7.13,
+   "fim": 28.71,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/02_4dcb8e0a53ee.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 2,
+   "id": "03",
+   "nome": "A pergunta",
+   "visual": "texto",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 28.71,
+   "fim": 32.81,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/03_20868635fe46.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 3,
+   "id": "04",
+   "nome": "A promessa do episódio",
+   "visual": "quadrinhos",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 32.81,
+   "fim": 50.39,
+   "narrada": true,
+   "render": {
+    "tipo": "quadrinhos",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/04_85c9e4490e27.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 4,
+   "id": "05",
+   "nome": "O experimento de 31 dias",
+   "visual": "ilustracao",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 50.39,
+   "fim": 67.79,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/05_47dfa052e9af.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 5,
+   "id": "06",
+   "nome": "Vinheta",
+   "visual": "vinheta",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 67.79,
+   "fim": 72.79,
+   "narrada": false,
+   "insercao": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "vinheta",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/06_28411625886c.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "preto"
+  },
+  {
+   "indice": 6,
+   "id": "07",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": true,
+   "capitulo_n": 2,
+   "ini": 72.79,
+   "fim": 80.13,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/07_dfa6e84a9024.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "preto"
+  },
+  {
+   "indice": 7,
+   "id": "08",
+   "nome": "Redes de atenção",
+   "visual": "animacao",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": false,
+   "ini": 80.13,
+   "fim": 111.17,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "rede_neural",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/08_ba9ab66463b7.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 8,
+   "id": "09",
+   "nome": "Foco seletivo",
+   "visual": "animacao",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": false,
+   "ini": 111.17,
+   "fim": 122.63,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "foco",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/09_596b802a4eaf.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 9,
+   "id": "10",
+   "nome": "O gorila invisível",
+   "visual": "animacao",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": false,
+   "ini": 122.63,
+   "fim": 145.51,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "citacao",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/10_9b61bc074591.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 10,
+   "id": "11",
+   "nome": "Um recurso que se distribui",
+   "visual": "texto",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": false,
+   "ini": 145.51,
+   "fim": 157.79,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/11_1b1e8ebf390e.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 11,
+   "id": "12",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": true,
+   "capitulo_n": 3,
+   "ini": 157.79,
+   "fim": 163.17,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/12_14fa49b6477d.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 12,
+   "id": "13",
+   "nome": "O experimento de 2008",
+   "visual": "ilustracao",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 163.17,
+   "fim": 178.97,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/13_a87d022b6505.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 13,
+   "id": "14",
+   "nome": "Mais rápido, mais estressado",
+   "visual": "animacao",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 178.97,
+   "fim": 205.77,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "comparacao",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/14_a3657255f91e.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 14,
+   "id": "15",
+   "nome": "Nem precisa tocar no celular",
+   "visual": "ilustracao",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 205.77,
+   "fim": 229.23,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/15_d2bf01992e77.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 15,
+   "id": "16",
+   "nome": "Só o aviso",
+   "visual": "texto",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 229.23,
+   "fim": 251.83,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/16_cec4ebbd8bfb.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 16,
+   "id": "17",
+   "nome": "Um cuidado",
+   "visual": "ilustracao",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 251.83,
+   "fim": 268.39,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/17_985874725501.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 17,
+   "id": "18",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "O custo de trocar de tarefa",
+   "inicio_capitulo": true,
+   "capitulo_n": 4,
+   "ini": 268.39,
+   "fim": 276.69,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/18_11181299dbd8.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 18,
+   "id": "19",
+   "nome": "Custo de troca",
+   "visual": "animacao",
+   "capitulo": "O custo de trocar de tarefa",
+   "inicio_capitulo": false,
+   "ini": 276.69,
+   "fim": 301.053,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "troca_tarefas",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/19_0102e8651589.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  }
+ ],
+ "trilha": "trilha_contemplativo.wav",
+ "efeitos": [
+  [
+   "notificacao.wav",
+   7.13
+  ],
+  [
+   "impacto.wav",
+   28.71
+  ],
+  [
+   "whoosh.wav",
+   72.29
+  ],
+  [
+   "whoosh.wav",
+   157.29
+  ],
+  [
+   "notificacao.wav",
+   205.77
+  ],
+  [
+   "whoosh.wav",
+   267.89
+  ],
+  [
+   "tique.wav",
+   276.69
+  ]
+ ]
+}

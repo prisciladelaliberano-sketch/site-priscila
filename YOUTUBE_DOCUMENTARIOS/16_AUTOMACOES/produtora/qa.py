@@ -83,7 +83,7 @@ def executar(ep_id: str, arquivo: str | None = None) -> bool:
     else:
         item("ERRO", "Áudio", "sem trilha de áudio")
     # duração esperada
-    tl_arq = episodios.pasta(ep, "edicao") / ("timeline_sem_narracao.json" if sem_narr else
+    tl_arq = episodios.pasta(ep, "edicao") / ("timeline_parcial.json" if "_PARTE_" in arq.name else "timeline_sem_narracao.json" if sem_narr else
                                                ("timeline_rascunho.json" if rascunho else "timeline.json"))
     tl = json.loads(tl_arq.read_text(encoding="utf-8")) if tl_arq.exists() and not vertical else None
     if tl:
@@ -135,7 +135,8 @@ def executar(ep_id: str, arquivo: str | None = None) -> bool:
     if sem_narr:
         item("OK", "Legendas", "versão sem narração: legenda será gerada após a gravação (guia de narração em .srt ao lado do vídeo)")
     elif not vertical:
-        srt = episodios.pasta(ep, "legendas") / f"{ep['id']}_{ep['slug']}.pt-BR.srt"
+        m_parte = re.search(r"_PARTE_ate_cena\d+", arq.name)
+        srt = episodios.pasta(ep, "legendas") / f"{ep['id']}_{ep['slug']}{m_parte.group(0) if m_parte else ''}.pt-BR.srt"
         if srt.exists():
             e = transcricao.validar_srt(srt, dur)
             item("ERRO" if e else "OK", "Legendas (SRT)", "; ".join(e[:5]) if e else f"{srt.name} válido")
