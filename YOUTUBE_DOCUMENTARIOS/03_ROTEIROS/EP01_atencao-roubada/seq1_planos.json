@@ -1,0 +1,264 @@
+{
+ "sequencia": "S1 — A página",
+ "pasta_imagens": "05_MIDIAS/EP01_atencao-roubada/cenarios_ia",
+ "observacao": "Tempos alinhados à narração real (parte 1). Sem texto, sem música.",
+ "planos": [
+  {
+   "id": "P01",
+   "imagem": "S1_P01_livro.png",
+   "ini": 0.0,
+   "fim": 4.9,
+   "camera": {
+    "de": [
+     0.56,
+     0.52,
+     1.0
+    ],
+    "para": [
+     0.58,
+     0.55,
+     1.14
+    ],
+    "curva": "suave"
+   },
+   "efeitos": [
+    {
+     "tipo": "poeira",
+     "area": [
+      420,
+      40,
+      1050,
+      520
+     ],
+     "n": 45,
+     "raio": [
+      1.5,
+      3.5
+     ],
+     "cor": "#FFE2B0",
+     "intens": 0.45,
+     "ciclo": 7
+    },
+    {
+     "tipo": "brilho",
+     "xy": [
+      700,
+      140
+     ],
+     "raio": 260,
+     "cor": "#FFB45A",
+     "intens": 0.25,
+     "tremula": true
+    }
+   ],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "P02",
+   "imagem": "S1_P02_lia_lendo.png",
+   "ini": 4.9,
+   "fim": 6.9,
+   "camera": {
+    "de": [
+     0.42,
+     0.5,
+     1.45
+    ],
+    "para": [
+     0.66,
+     0.5,
+     1.45
+    ],
+    "curva": "suave"
+   },
+   "efeitos": [
+    {
+     "tipo": "brilho",
+     "xy": [
+      1440,
+      535
+     ],
+     "raio": 150,
+     "cor": "#5C93FF",
+     "curva": [
+      [
+       0,
+       0.0
+      ],
+      [
+       0.6,
+       0.0
+      ],
+      [
+       1.1,
+       0.85
+      ],
+      [
+       2.0,
+       0.7
+      ]
+     ],
+     "pulso": 1.2
+    }
+   ],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "P03",
+   "imagem": "S1_P03_olhos.png",
+   "ini": 6.9,
+   "fim": 8.2,
+   "camera": {
+    "de": [
+     0.5,
+     0.55,
+     1.0
+    ],
+    "para": [
+     0.52,
+     0.55,
+     1.06
+    ],
+    "curva": "suave"
+   },
+   "efeitos": [
+    {
+     "tipo": "brilho",
+     "xy": [
+      1700,
+      620
+     ],
+     "raio": 220,
+     "cor": "#5C93FF",
+     "curva": [
+      [
+       0,
+       0.15
+      ],
+      [
+       1.3,
+       0.6
+      ]
+     ],
+     "pulso": 1.5
+    }
+   ],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "P04",
+   "imagem": "S1_P04_plongee.png",
+   "ini": 8.2,
+   "fim": 13.9,
+   "camera": {
+    "de": [
+     0.58,
+     0.45,
+     1.3
+    ],
+    "para": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "curva": "desacelera"
+   },
+   "efeitos": [
+    {
+     "tipo": "brilho",
+     "xy": [
+      1460,
+      240
+     ],
+     "raio": 110,
+     "cor": "#7FB8FF",
+     "curva": [
+      [
+       0,
+       0.0
+      ],
+      [
+       0.8,
+       0.0
+      ],
+      [
+       1.6,
+       0.75
+      ]
+     ],
+     "pulso": 1.6
+    },
+    {
+     "tipo": "brilho",
+     "xy": [
+      1285,
+      365
+     ],
+     "raio": 90,
+     "cor": "#7FB8FF",
+     "curva": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2.6,
+       0.0
+      ],
+      [
+       3.4,
+       0.7
+      ]
+     ],
+     "pulso": 1.9
+    },
+    {
+     "tipo": "brilho",
+     "xy": [
+      350,
+      380
+     ],
+     "raio": 200,
+     "cor": "#FFB45A",
+     "intens": 0.25,
+     "tremula": true
+    }
+   ],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.6
+  },
+  {
+   "id": "P05",
+   "imagem": "S1_P05_fachada.png",
+   "ini": 13.9,
+   "fim": 18.3,
+   "camera": {
+    "de": [
+     0.2,
+     0.78,
+     2.6
+    ],
+    "para": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "curva": "desacelera"
+   },
+   "efeitos": [
+    {
+     "tipo": "brilho",
+     "xy": [
+      370,
+      840
+     ],
+     "raio": 160,
+     "cor": "#FFB45A",
+     "intens": 0.4,
+     "tremula": true
+    }
+   ],
+   "transicao_saida": "corte"
+  }
+ ]
+}
