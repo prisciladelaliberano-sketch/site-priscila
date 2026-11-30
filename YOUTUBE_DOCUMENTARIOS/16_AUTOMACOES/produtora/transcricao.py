@@ -136,6 +136,44 @@ def alinhar(rot: dict, trans: dict) -> dict:
     return resultado
 
 
+def palavras_corrigidas(rot: dict, trans: dict) -> list:
+    """Palavras com tempo da fala real, mas com a grafia do roteiro onde a fala coincide (corrige erros do Whisper).
+
+    Trechos iguais e substituições de mesmo tamanho recebem o texto do roteiro; falas fora do roteiro ficam como transcritas.
+    """
+    ws = palavras(trans)
+    r_orig = [p for c in rot["cenas"] for p in c["narracao"].split()]
+    r_tok = [tokens(p) for p in r_orig]
+    r_flat, r_map = [], []
+    for i, tk in enumerate(r_tok):
+        for t in tk:
+            r_flat.append(t)
+            r_map.append(i)
+    t_flat, t_map = [], []
+    for i, w in enumerate(ws):
+        for t in tokens(w["p"]):
+            t_flat.append(t)
+            t_map.append(i)
+    sm = difflib.SequenceMatcher(None, r_flat, t_flat, autojunk=False)
+    troca = {}
+    for op, a0, a1, b0, b1 in sm.get_opcodes():
+        if op == "equal" or (op == "replace" and (a1 - a0) == (b1 - b0) and (a1 - a0) <= 3):
+            for k in range(a1 - a0):
+                troca[t_map[b0 + k]] = r_map[a0 + k]
+    out, usados = [], set()
+    for i, w in enumerate(ws):
+        j = troca.get(i)
+        if j is None:
+            out.append(w)
+        elif j not in usados:
+            usados.add(j)
+            out.append(dict(w, p=r_orig[j]))
+        else:  # palavra do roteiro já usada (ex.: "e-mail" vira 2 tokens): estende o tempo da anterior
+            if out:
+                out[-1] = dict(out[-1], fim=w["fim"])
+    return out
+
+
 # ---------------------------------------------------------------- legendas
 def _fmt(t, sep=","):
     t = max(0, t)

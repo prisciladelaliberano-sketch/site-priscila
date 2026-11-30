@@ -25,7 +25,7 @@
     }
   },
   "EP01": {
-    "status": "Aguardando gravação",
+    "status": "Em edição",
     "historico": [
       {
         "de": "Não iniciado",
@@ -38,6 +38,18 @@
         "para": "Aguardando gravação",
         "quando": "2026-11-30 01:09:44",
         "nota": "roteiro v1.0, pesquisa verificada, storyboard, thumbnails e SEO preliminar prontos"
+      },
+      {
+        "de": "Aguardando gravação",
+        "para": "Narração recebida",
+        "quando": "2026-11-30 19:18:14",
+        "nota": "narracao_EP01_parte1.m4a"
+      },
+      {
+        "de": "Narração recebida",
+        "para": "Em edição",
+        "quando": "2026-11-30 19:18:59",
+        "nota": "montagem iniciada"
       }
     ],
     "aprovacoes": {}

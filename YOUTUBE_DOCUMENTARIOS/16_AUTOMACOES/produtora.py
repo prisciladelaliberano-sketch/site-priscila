@@ -58,6 +58,7 @@ def main(argv=None):
     p.add_argument("--estimar", action="store_true", help="sem Whisper: distribui o texto pela duração do áudio")
     p.add_argument("--retranscrever", action="store_true")
     p.add_argument("--sem-narracao", action="store_true", help="só imagens + trilha, com guia de narração cronometrado")
+    p.add_argument("--ate-cena", help="monta só até esta cena (para conferir uma parte gravada)")
     p = sub.add_parser("shorts"); p.add_argument("acao", choices=["sugerir", "aprovar", "reprovar", "renderizar", "listar"])
     p.add_argument("ep"); p.add_argument("ids", nargs="*")
     p = sub.add_parser("thumbnails"); p.add_argument("ep")
@@ -139,7 +140,7 @@ def main(argv=None):
         print(f"✔ Transcrição pronta. Correspondência com o roteiro: {al['taxa_correspondencia'] * 100:.0f}%")
     elif a.cmd == "montar":
         from produtora import montagem
-        montagem.montar(a.ep, rascunho=a.rascunho, estimar=a.estimar, retranscrever=a.retranscrever, sem_narracao=a.sem_narracao)
+        montagem.montar(a.ep, rascunho=a.rascunho, estimar=a.estimar, retranscrever=a.retranscrever, sem_narracao=a.sem_narracao, ate_cena=a.ate_cena)
     elif a.cmd == "shorts":
         from produtora import shorts
         getattr(shorts, a.acao)(a.ep.upper(), *a.ids)

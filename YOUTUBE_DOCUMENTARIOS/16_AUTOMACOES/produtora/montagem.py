@@ -259,11 +259,18 @@ def guia_narracao(ep, rot, linha, saida_video: Path):
     return pasta / "GUIA_DE_NARRACAO.md"
 
 
-def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_narracao=False) -> Path:
+def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_narracao=False, ate_cena=None) -> Path:
     t_ini = time.time()
     ep = episodios.obter(ep_id)
     episodios.criar_pastas(ep)
     rot = roteiro.ler(caminho_roteiro(ep))
+    if ate_cena:  # montagem parcial (ex.: primeira parte gravada)
+        ids = [c["id"] for c in rot["cenas"]]
+        alvo = str(ate_cena).zfill(2)
+        if alvo not in ids:
+            raise SystemExit(f"Cena {alvo} não existe no roteiro.")
+        rot["cenas"] = rot["cenas"][:ids.index(alvo) + 1]
+        log(f"Montagem PARCIAL: cenas {ids[0]} a {alvo}")
     ed = episodios.pasta(ep, "edicao")
     if sem_narracao:
         narr, trans = None, {"segmentos": [], "modelo": "sem narração"}
@@ -280,6 +287,9 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_n
         (ed / "alinhamento.json").write_text(json.dumps(alinh, ensure_ascii=False, indent=1), encoding="utf-8")
         log(f"Correspondência roteiro↔narração: {alinh['taxa_correspondencia'] * 100:.0f}%")
     linha = construir_linha(rot, alinh)
+    if ate_cena:  # sem encerramento no trecho parcial
+        linha["cenas"] = [c for c in linha["cenas"] if c["id"] != "FIM"]
+        linha["total"] = linha["cenas"][-1]["fim"]
 
     ex = cfg()["exportacao"]
     W, H, fps = ex["documentario"]["largura"], ex["documentario"]["altura"], ex["documentario"]["fps"]
@@ -362,7 +372,8 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_n
 
     # ---------------- vídeo final
     fin = episodios.pasta(ep, "finalizados")
-    pref = f"{ep['id']}_{ep['slug']}" + ("_SEM_NARRACAO" if sem_narracao else "") + ("_RASCUNHO" if rascunho else "")
+    pref = (f"{ep['id']}_{ep['slug']}" + ("_SEM_NARRACAO" if sem_narracao else "") +
+            (f"_PARTE_ate_cena{str(ate_cena).zfill(2)}" if ate_cena else "") + ("_RASCUNHO" if rascunho else ""))
     v = episodios.proxima_versao(fin, pref)
     saida = fin / f"{pref}_v{v:03d}_{hoje()}.mp4"
     segs = [(Path(t["saida"]), t["dur"]) for t in tarefas]
@@ -380,10 +391,11 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_n
 
     # ---------------- legendas
     desl = desloc_func(linha["partes"])
-    blocos = transcricao.blocos_legenda(transcricao.palavras(trans), desl)
+    blocos = transcricao.blocos_legenda(transcricao.palavras_corrigidas(rot, trans), desl)
     leg = episodios.pasta(ep, "legendas")
-    transcricao.salvar_srt(blocos, leg / f"{ep['id']}_{ep['slug']}.pt-BR.srt")
-    transcricao.salvar_vtt(blocos, leg / f"{ep['id']}_{ep['slug']}.pt-BR.vtt")
+    nome_leg = f"{ep['id']}_{ep['slug']}" + (f"_PARTE_ate_cena{str(ate_cena).zfill(2)}" if ate_cena else "")
+    transcricao.salvar_srt(blocos, leg / f"{nome_leg}.pt-BR.srt")
+    transcricao.salvar_vtt(blocos, leg / f"{nome_leg}.pt-BR.vtt")
 
     caps = []
     for it in itens:
@@ -398,9 +410,9 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_n
                "narracao": narr.name, "taxa_correspondencia": alinh["taxa_correspondencia"],
                "transcricao_modelo": trans.get("modelo"), "partes_narracao": linha["partes"], "capitulos": caps,
                "cenas": itens, "trilha": str(trilha.name), "efeitos": [(Path(a).name, round(i, 2)) for a, i, _ in sfx]}
-    (ed / ("timeline_rascunho.json" if rascunho else "timeline.json")).write_text(
+    (ed / ("timeline_parcial.json" if ate_cena else ("timeline_rascunho.json" if rascunho else "timeline.json"))).write_text(
         json.dumps(projeto, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
-    if not rascunho:
+    if not rascunho and not ate_cena:
         episodios.avancar_status(ep["id"], "Aguardando revisão", f"render {saida.name}")
     log(f"✔ Documentário pronto: {saida}  ({time.time() - t_ini:.0f} s)")
     return saida
