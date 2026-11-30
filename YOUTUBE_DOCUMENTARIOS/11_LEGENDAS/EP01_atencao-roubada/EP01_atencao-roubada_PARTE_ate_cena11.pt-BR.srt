@@ -1,0 +1,372 @@
+1
+00:00:01,040 --> 00:00:06,520
+Pense na última vez em que você leu
+uma página inteira sem pegar o celular.
+
+2
+00:00:07,020 --> 00:00:08,180
+Não parágrafo.
+
+3
+00:00:08,340 --> 00:00:13,480
+Uma página inteira, do começo ao
+fim, sem checar absolutamente nada.
+
+4
+00:00:14,200 --> 00:00:17,960
+Se você precisou pensar para
+lembrar, você não está sozinho.
+
+5
+00:00:18,500 --> 00:00:23,660
+Em algum momento, a sensação de estar sempre
+um pouco distraído virou parte do nosso
+
+6
+00:00:23,700 --> 00:00:24,700
+cotidiano.
+
+7
+00:00:25,080 --> 00:00:27,940
+E daí surge uma pergunta
+que aparece em livros,
+
+8
+00:00:28,080 --> 00:00:32,360
+manchetes e conversas: a nossa
+atenção está sendo roubada?
+
+9
+00:00:33,140 --> 00:00:37,020
+Neste documentário, quero responder
+essa pergunta com cuidado.
+
+10
+00:00:37,760 --> 00:00:43,260
+Vamos ver o que os estudos mostram, onde
+eles discordam e o que ainda ninguém sabe.
+
+11
+00:00:43,740 --> 00:00:47,720
+Porque, quando o assunto é atenção,
+há muita certeza circulando,
+
+12
+00:00:47,980 --> 00:00:49,780
+e nem toda ela vem da ciência.
+
+13
+00:00:50,700 --> 00:00:53,480
+Este é também o primeiro
+dia de um experimento.
+
+14
+00:00:53,520 --> 00:00:57,660
+Durante 31 dias, vamos
+investigar como o cérebro,
+
+15
+00:00:58,060 --> 00:01:01,240
+o ambiente e os hábitos
+moldam as nossas escolhas.
+
+16
+00:01:01,680 --> 00:01:05,200
+E começamos pelo recurso que
+sustenta todos os outros.
+
+17
+00:01:13,060 --> 00:01:15,700
+Antes de perguntar se a
+atenção pode ser roubada,
+
+18
+00:01:16,100 --> 00:01:19,500
+vale perguntar: o que,
+exatamente, é a atenção?
+
+19
+00:01:20,340 --> 00:01:23,660
+Na neurociência, atenção
+não é uma coisa só.
+
+20
+00:01:24,280 --> 00:01:29,400
+Os pesquisadores Michael Posner e
+Steven Petersen propuseram que ela
+
+21
+00:01:29,440 --> 00:01:32,600
+funciona como um conjunto
+de redes no nosso cérebro.
+
+22
+00:01:33,240 --> 00:01:35,480
+Uma nos mantém em alerta.
+
+23
+00:01:35,920 --> 00:01:40,620
+Outra orienta o foco
+para um lugar, um som,
+
+24
+00:01:41,300 --> 00:01:42,280
+uma ideia.
+
+25
+00:01:42,320 --> 00:01:44,980
+E uma terceira, que é
+de controle executivo,
+
+26
+00:01:45,420 --> 00:01:50,260
+ajuda a resolver conflitos: a decidir
+o que importa quando tudo pede uma
+
+27
+00:01:50,300 --> 00:01:51,300
+prioridade.
+
+28
+00:01:51,480 --> 00:01:54,780
+O ponto central é que
+esse sistema é seletivo.
+
+29
+00:01:54,820 --> 00:01:59,420
+Para dar atenção a uma coisa,
+o nosso cérebro precisa,
+
+30
+00:01:59,460 --> 00:02:02,140
+de algum modo, deixar
+outras em segundo plano.
+
+31
+00:02:02,760 --> 00:02:07,960
+Um dos experimentos mais conhecidos
+sobre isso pediu que pessoas contassem
+
+32
+00:02:08,000 --> 00:02:10,320
+passes de bola em um determinado vídeo.
+
+33
+00:02:10,900 --> 00:02:15,620
+No meio da cena, alguém fantasiado
+de gorila atravessava a quadra.
+
+34
+00:02:16,180 --> 00:02:18,640
+Muitos participantes
+simplesmente não viram.
+
+35
+00:02:18,680 --> 00:02:24,020
+isso, Não porque não estivessem olhando,
+mas porque a atenção estava ocupada
+
+36
+00:02:24,060 --> 00:02:25,180
+com outra tarefa.
+
+37
+00:02:25,820 --> 00:02:30,920
+Então, a atenção funciona menos como
+um holofote infinito e mais como um
+
+38
+00:02:30,960 --> 00:02:33,040
+recurso que precisa ser distribuído.
+
+39
+00:02:33,580 --> 00:02:37,520
+E é exatamente por isso que
+tanta coisa disputa por ela.
+
+40
+00:02:38,080 --> 00:02:41,300
+Agora imagine que você está
+concentrado em uma tarefa,
+
+41
+00:02:41,340 --> 00:02:42,820
+e algo o interrompe.
+
+42
+00:02:42,860 --> 00:02:47,520
+Em 2008, pesquisadores
+liderados por Gloria Mark,
+
+43
+00:02:47,560 --> 00:02:51,360
+da Universidade da Califórnia
+testaram esse cenário.
+
+44
+00:02:51,780 --> 00:02:54,460
+Os participantes respondiam
+a e-mails de trabalho,
+
+45
+00:02:54,500 --> 00:02:58,420
+e alguns eram interrompidos
+ao longo da tarefa.
+
+46
+00:02:59,100 --> 00:03:00,560
+O resultado surpreendeu.
+
+47
+00:03:01,400 --> 00:03:04,780
+Quem foi interrompido terminou
+as tarefas em menos tempo,
+
+48
+00:03:04,820 --> 00:03:06,680
+e sem perda de qualidade.
+
+49
+00:03:06,720 --> 00:03:11,620
+Mas pagou um preço: relatou mais
+estresse, e mais frustração,
+
+50
+00:03:12,080 --> 00:03:14,580
+mais pressão de tempo e mais esforço.
+
+51
+00:03:15,120 --> 00:03:20,020
+A interpretação dos autores é que
+as pessoas compensam a interrupção
+
+52
+00:03:20,060 --> 00:03:21,100
+acelerando.
+
+53
+00:03:21,660 --> 00:03:22,520
+O trabalho sai.
+
+54
+00:03:22,560 --> 00:03:25,360
+e O custo fica com quem trabalha.
+
+55
+00:03:26,220 --> 00:03:28,520
+E nem é preciso atender a interrupção.
+
+56
+00:03:28,560 --> 00:03:33,160
+Então, Em 2015, um estudo
+publicado no Journal of
+
+57
+00:03:33,200 --> 00:03:38,500
+Experimental Psychology
+mediu o desempenho de pessoas
+
+58
+00:03:38,540 --> 00:03:41,360
+em uma tarefa que exigia
+atenção constante.
+
+59
+00:03:42,120 --> 00:03:47,360
+Durante a tarefa, alguns participantes
+recebiam notificações no próprio celular,
+
+60
+00:03:47,400 --> 00:03:49,000
+sem tocar no aparelho.
+
+61
+00:03:49,420 --> 00:03:51,840
+Só o aviso já prejudicou o desempenho.
+
+62
+00:03:51,880 --> 00:03:57,280
+E o tamanho do efeito foi comparável
+ao observado quando as pessoas usavam
+
+63
+00:03:57,320 --> 00:04:00,400
+o celular de fato, para
+ligações ou mensagens.
+
+64
+00:04:01,100 --> 00:04:06,340
+Os autores sugerem que a notificação
+dispara pensamentos que não têm
+
+65
+00:04:06,380 --> 00:04:07,900
+nada a ver com a tarefa.
+
+66
+00:04:08,320 --> 00:04:09,200
+Quem será?
+
+67
+00:04:09,240 --> 00:04:10,240
+O que será?
+
+68
+00:04:10,300 --> 00:04:11,300
+Preciso responder?
+
+69
+00:04:12,060 --> 00:04:15,540
+Vale o cuidado: são
+experimentos de laboratório,
+
+70
+00:04:15,580 --> 00:04:18,000
+com tarefas específicas e duração curta.
+
+71
+00:04:19,040 --> 00:04:24,120
+Eles mostram um mecanismo plausível,
+não retrato completo da vida real.
+
+72
+00:04:24,580 --> 00:04:27,760
+Mas esse mecanismo nos ajuda
+a entender o que vem a seguir.
+
+73
+00:04:28,740 --> 00:04:31,140
+Toda interrupção cria uma troca.
+
+74
+00:04:31,920 --> 00:04:36,060
+Você sai de uma tarefa, entra
+em outra, e depois tenta voltar.
+
+75
+00:04:36,960 --> 00:04:41,400
+A psicologia estuda isso há
+décadas, com um nome técnico:
+
+76
+00:04:41,640 --> 00:04:43,240
+custo de troca de tarefa.
+
+77
+00:04:43,280 --> 00:04:48,180
+Em experimentos controlados,
+alternar entre tarefas deixa as
+
+78
+00:04:48,220 --> 00:04:53,360
+respostas mais lentas e mais sujeitas
+a erro do que repetir a mesma
+
+79
+00:04:53,400 --> 00:04:54,400
+tarefa.
+
+80
+00:04:54,600 --> 00:05:00,020
+E, em um estudo de 2001, esse custo aumentou
+quando as regras eram mais complexas.

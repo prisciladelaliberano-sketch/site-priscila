@@ -16,6 +16,9 @@ from .graficos import (Camada, Particulas, brilho_suave, compor, ease_in_out, ea
 from .config import rgb
 
 
+CARTELAS_CLARAS = {"Texto", "Capitulo", "Numero", "Comparacao", "LinhaDoTempo", "Diagrama", "TrocaTarefas", "Barras"}
+
+
 def _lista(v, padrao=None):
     if v is None or v == "":
         return padrao or []
@@ -35,7 +38,12 @@ class Base:
         self.rnd = random.Random(semente)
         self.texto_tela = texto_tela
         self.fonte_ref = fonte_ref
-        self.estilo = self.p.get("fundo", self.estilo_fundo)
+        estilo = self.estilo_fundo
+        if type(self).__name__ in CARTELAS_CLARAS:
+            from .config import cfg
+            if cfg().get("edicao", {}).get("cartelas") == "claro":
+                estilo = "creme"
+        self.estilo = self.p.get("fundo", estilo)
         self.bg = fundo(self.estilo, w, h, semente % 5)
         self.part = Particulas(w, h, n=int(45 * (w * h) / (1920 * 1080)) + 20, semente=semente,
                                cor="creme" if self.estilo != "creme" else "marrom") if self.particulas else None
@@ -171,7 +179,7 @@ class Capitulo(Base):
         lw = self.w * 0.32 * ease_in_out(prog(t, 0.1, 1.4))
         yl = cy + (len(linhas)) * ft.size * 0.6 + 40 * self.u
         cam.linha([(cx - lw, yl), (cx + lw, yl)], "bordo_claro", 220 * fd, 2 * self.u)
-        cam.circulo(cx + lw, yl, 5 * self.u, "creme", 255 * fd * prog(t, 0.1, 0.3))
+        cam.circulo(cx + lw, yl, 6 * self.u, "bordo" if self.estilo == "creme" else "creme", 255 * fd * prog(t, 0.1, 0.3))
         return self.montar(t, cam, img)
 
 
@@ -423,7 +431,7 @@ class TrocaTarefas(Base):
             py = y - bh / 2 - 40 * self.u - math.sin(k * math.pi) * 80 * self.u
         else:
             px, py = xs[ativo], y - bh / 2 - 40 * self.u
-        cam.circulo(px, py, 12 * self.u, "creme", 255 * fd)
+        cam.circulo(px, py, 12 * self.u, self.cor_txt, 255 * fd)
         # linha do tempo com lacunas de troca (esquema ilustrativo)
         yt = self.h * (0.68 if not self.vertical else 0.62)
         x0 = self.w / 2 - larg / 2
@@ -562,7 +570,7 @@ class Comparacao(Base):
         cam = self.nova_camada()
         img, d = self.txt_layer()
         cols = [(self.p.get("esquerda_titulo", ""), _lista(self.p.get("esquerda")), "bordo_claro"),
-                (self.p.get("direita_titulo", ""), _lista(self.p.get("direita")), "cinza_quente")]
+                (self.p.get("direita_titulo", ""), _lista(self.p.get("direita")), "marrom_medio" if self.estilo == "creme" else "cinza_quente")]
         fh = fonte("texto_semi", 30 * self.u)
         fi = fonte("titulo_regular", (46 if not self.vertical else 48) * self.u)
         k = 0

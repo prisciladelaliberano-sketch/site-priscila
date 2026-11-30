@@ -1,5 +1,5 @@
 {
- "taxa_correspondencia": 0.962,
+ "taxa_correspondencia": 0.344,
  "duracao_audio": 295.2533125,
  "cenas": [
   {
@@ -108,6 +108,162 @@
    "indice": 18,
    "id": "19",
    "ini_audio": 271.71,
+   "fim_audio": 295.07
+  },
+  {
+   "indice": 19,
+   "id": "20",
+   "ini_audio": 295.07,
+   "fim_audio": 295.87
+  },
+  {
+   "indice": 20,
+   "id": "21",
+   "ini_audio": 295.87,
+   "fim_audio": 296.67
+  },
+  {
+   "indice": 21,
+   "id": "22",
+   "ini_audio": 296.67,
+   "fim_audio": 297.47
+  },
+  {
+   "indice": 22,
+   "id": "23",
+   "ini_audio": 297.47,
+   "fim_audio": 298.27
+  },
+  {
+   "indice": 23,
+   "id": "24",
+   "ini_audio": 298.27,
+   "fim_audio": 299.07
+  },
+  {
+   "indice": 24,
+   "id": "25",
+   "ini_audio": 299.07,
+   "fim_audio": 299.87
+  },
+  {
+   "indice": 25,
+   "id": "26",
+   "ini_audio": 299.87,
+   "fim_audio": 300.67
+  },
+  {
+   "indice": 26,
+   "id": "27",
+   "ini_audio": 300.67,
+   "fim_audio": 301.47
+  },
+  {
+   "indice": 27,
+   "id": "28",
+   "ini_audio": 301.47,
+   "fim_audio": 302.27
+  },
+  {
+   "indice": 28,
+   "id": "29",
+   "ini_audio": 302.27,
+   "fim_audio": 303.07
+  },
+  {
+   "indice": 29,
+   "id": "30",
+   "ini_audio": 303.07,
+   "fim_audio": 303.87
+  },
+  {
+   "indice": 30,
+   "id": "31",
+   "ini_audio": 303.87,
+   "fim_audio": 304.67
+  },
+  {
+   "indice": 31,
+   "id": "32",
+   "ini_audio": 304.67,
+   "fim_audio": 305.47
+  },
+  {
+   "indice": 32,
+   "id": "33",
+   "ini_audio": 305.47,
+   "fim_audio": 306.27
+  },
+  {
+   "indice": 33,
+   "id": "34",
+   "ini_audio": 306.27,
+   "fim_audio": 307.07
+  },
+  {
+   "indice": 34,
+   "id": "35",
+   "ini_audio": 307.07,
+   "fim_audio": 307.87
+  },
+  {
+   "indice": 35,
+   "id": "36",
+   "ini_audio": 307.87,
+   "fim_audio": 308.67
+  },
+  {
+   "indice": 36,
+   "id": "37",
+   "ini_audio": 308.67,
+   "fim_audio": 309.47
+  },
+  {
+   "indice": 37,
+   "id": "38",
+   "ini_audio": 309.47,
+   "fim_audio": 310.27
+  },
+  {
+   "indice": 38,
+   "id": "39",
+   "ini_audio": 310.27,
+   "fim_audio": 311.07
+  },
+  {
+   "indice": 39,
+   "id": "40",
+   "ini_audio": 311.07,
+   "fim_audio": 311.87
+  },
+  {
+   "indice": 40,
+   "id": "41",
+   "ini_audio": 311.87,
+   "fim_audio": 312.67
+  },
+  {
+   "indice": 41,
+   "id": "42",
+   "ini_audio": 312.67,
+   "fim_audio": 313.47
+  },
+  {
+   "indice": 42,
+   "id": "43",
+   "ini_audio": 313.47,
+   "fim_audio": 314.27
+  },
+  {
+   "indice": 43,
+   "id": "44",
+   "ini_audio": 314.27,
+   "fim_audio": 315.07
+  },
+  {
+   "indice": 44,
+   "id": "45",
+   "ini_audio": 315.07,
    "fim_audio": 296.053
   }
  ]

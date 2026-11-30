@@ -86,7 +86,8 @@ def _trabalho(tarefa: dict) -> dict:
     tipo = tarefa["tipo"]
     if tipo == "animacao":
         render.render_animacao(saida, tarefa["animacao"], tarefa["dur"], w, h, fps, tarefa["params"], tarefa["semente"],
-                               tarefa.get("texto_tela", ""), tarefa.get("fonte", ""), crf, preset, tarefa.get("ss"))
+                               tarefa.get("texto_tela", ""), tarefa.get("fonte", ""), crf, preset, tarefa.get("ss"),
+                               tarefa.get("palavras"), tarefa.get("cortes", False))
     elif tipo == "imagem":
         render.render_imagem(saida, Path(tarefa["midia"]), tarefa["dur"], w, h, fps, tarefa["movimento"], tarefa["semente"],
                              tarefa.get("texto_tela", ""), tarefa.get("fonte", ""), crf, preset)
@@ -94,7 +95,7 @@ def _trabalho(tarefa: dict) -> dict:
         from . import render_ilustracao as RI
         fn = RI.render_ilustracao if tipo == "ilustracao" else RI.render_quadrinhos
         fn(saida, tarefa["params"], tarefa["dur"], w, h, fps, tarefa["semente"], Path(tarefa["cache_ilu"]),
-           tarefa.get("texto_tela", ""), tarefa.get("fonte", ""), crf, preset)
+           tarefa.get("texto_tela", ""), tarefa.get("fonte", ""), crf, preset, tarefa.get("palavras"))
     elif tipo == "video":
         render.render_video(saida, Path(tarefa["midia"]), tarefa["dur"], w, h, fps, float(tarefa.get("inicio_midia", 0)),
                             tarefa.get("texto_tela", ""), tarefa.get("fonte", ""), crf, preset)
@@ -118,7 +119,7 @@ def tarefa_da_cena(c: dict, item: dict, dur: float, w: int, h: int, fps: int, pa
     elif visual == "texto":
         base.update(tipo="animacao", animacao="texto", params=params)
     elif visual in ("ilustracao", "quadrinhos"):
-        base.update(tipo=visual, params=params, cache_ilu=str(CACHE_ILU))
+        base.update(tipo=visual, params=params, cache_ilu=str(CACHE_ILU), palavras=(c or {}).get("_palavras", []))
     elif visual in ("broll", "imagem"):
         m = midias.resolver(c, pasta_midia)
         if m is None:
@@ -132,6 +133,11 @@ def tarefa_da_cena(c: dict, item: dict, dur: float, w: int, h: int, fps: int, pa
             base.update(tipo="imagem", midia=str(m), movimento=mov, mtime=m.stat().st_mtime)
     else:  # animacao
         base.update(tipo="animacao", animacao=c.get("animacao", "atmosfera"), params=params)
+    if base.get("tipo") == "animacao" and visual not in ("vinheta", "encerramento"):
+        if c and c.get("_palavras") and visual not in ("texto", "capitulo"):
+            base["palavras"] = c["_palavras"]
+        if cfg().get("edicao", {}).get("cortes_em_animacoes", True) and base.get("animacao") not in ("pergunta",):
+            base["cortes"] = True
     base["versao_render"] = RENDER_VERSAO
     chave = hashlib.sha1(json.dumps(base, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
     base["saida"] = str(pasta_seg / f"{item['id']}{sufixo}_{chave}.mp4")
@@ -188,13 +194,13 @@ def concatenar(segs: list, transicoes: list, saida_video: Path, audio_wav: Path 
     entradas, filtros = [], []
     for k, (arq, _) in enumerate(segs):
         entradas += ["-i", str(arq)]
-        filtros.append(f"[{k}:v]settb=AVTB,fps={fps},format=yuv420p,setsar=1[s{k}]")
+        filtros.append(f"[{k}:v]settb=AVTB,fps={fps},format=yuv420p,setsar=1,settb=1/{fps}[s{k}]")
     atual, T = "s0", segs[0][1]
     for k in range(1, len(segs)):
         tipo, d = transicoes[k]
         nome = f"x{k}"
         if tipo == "corte" or d <= 0:
-            filtros.append(f"[{atual}][s{k}]concat=n=2:v=1:a=0[{nome}]")
+            filtros.append(f"[{atual}][s{k}]concat=n=2:v=1:a=0,fps={fps},settb=1/{fps}[{nome}]")
             T += segs[k][1]
         else:
             filtros.append(f"[{atual}][s{k}]xfade=transition={XFADE.get(tipo, 'fade')}:duration={d:.3f}:offset={T - d:.3f}[{nome}]")
@@ -219,6 +225,43 @@ def concatenar(segs: list, transicoes: list, saida_video: Path, audio_wav: Path 
 
 # ---------------------------------------------------------------- principal
 PAUSA_ENTRE_CENAS = 0.7
+
+PARADAS = set("""a o as os um uma uns umas de da do das dos em na no nas nos por para pra com sem que se e é ou mas
+mais menos muito muita muitos muitas como quando onde porque porquê já não sim isso isto esse essa este esta aquele
+aquela ele ela eles elas você vocês nós eu me te nos lhe seu sua seus suas nosso nossa ao aos à às pelo pela pelos
+pelas também ainda até sobre entre depois antes mesmo mesma outro outra outros outras todo toda todos todas cada
+quem qual quais algum alguma alguns algumas coisa coisas fazer feito foi era ser estar está estão tem têm ter vai
+vamos pode podem tudo nada assim então aqui ali lá hoje agora sempre nunca vez vezes""".split())
+
+
+def escolher_palavras(cena: dict, ws: list, ini: float, fim: float, desl) -> list:
+    """Palavras-chave da cena para aparecer na tela no instante em que são faladas: [(t_global, palavra)]."""
+    dest = {roteiro.normalizar(x) for x in cena.get("destaques", "").split(",") if x.strip()}
+    dest |= {roteiro.normalizar(x) for x in cena.get("params", {}).get("destaque", "").split("|") if x.strip()}
+    cands = []
+    for w in ws:
+        t = desl(w["ini"])
+        if not (ini + 0.3 <= t <= fim - 1.4):
+            continue
+        limpa = w["p"].strip(".,;:!?…“”\"'()")
+        n = roteiro.normalizar(limpa)
+        if not n or n in PARADAS:
+            continue
+        verbal = n.endswith(("mente", "ando", "endo", "indo", "aram", "eram", "iram", "ou", "ava", "ia", "ar", "er", "ir", "am", "em"))
+        if dest:
+            pts = 3 if n in dest else (2 if any(ch.isdigit() for ch in n) else 0)
+        else:
+            pts = 2 if any(ch.isdigit() for ch in n) else (1 if len(n) >= 7 and not verbal else 0)
+        if pts:
+            cands.append((pts, t, limpa))
+    maximo = max(1, int((fim - ini) / 4.5))
+    escolhidas = []
+    for pts, t, p in sorted(cands, key=lambda c: (-c[0], c[1])):
+        if len(escolhidas) >= maximo:
+            break
+        if all(abs(t - t2) >= 2.6 for t2, _ in escolhidas) and p.lower() not in {x.lower() for _, x in escolhidas}:
+            escolhidas.append((t, p))
+    return sorted(escolhidas)
 
 
 def alinhamento_estimado(rot: dict) -> dict:
@@ -264,12 +307,13 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_n
     ep = episodios.obter(ep_id)
     episodios.criar_pastas(ep)
     rot = roteiro.ler(caminho_roteiro(ep))
-    if ate_cena:  # montagem parcial (ex.: primeira parte gravada)
+    corte_idx = None
+    if ate_cena:  # montagem parcial (ex.: primeira parte gravada); o alinhamento usa o roteiro inteiro
         ids = [c["id"] for c in rot["cenas"]]
         alvo = str(ate_cena).zfill(2)
         if alvo not in ids:
             raise SystemExit(f"Cena {alvo} não existe no roteiro.")
-        rot["cenas"] = rot["cenas"][:ids.index(alvo) + 1]
+        corte_idx = ids.index(alvo)
         log(f"Montagem PARCIAL: cenas {ids[0]} a {alvo}")
     ed = episodios.pasta(ep, "edicao")
     if sem_narracao:
@@ -287,8 +331,8 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_n
         (ed / "alinhamento.json").write_text(json.dumps(alinh, ensure_ascii=False, indent=1), encoding="utf-8")
         log(f"Correspondência roteiro↔narração: {alinh['taxa_correspondencia'] * 100:.0f}%")
     linha = construir_linha(rot, alinh)
-    if ate_cena:  # sem encerramento no trecho parcial
-        linha["cenas"] = [c for c in linha["cenas"] if c["id"] != "FIM"]
+    if corte_idx is not None:  # mantém só as cenas pedidas, sem encerramento
+        linha["cenas"] = [c for c in linha["cenas"] if 0 <= c["indice"] <= corte_idx]
         linha["total"] = linha["cenas"][-1]["fim"]
 
     ex = cfg()["exportacao"]
@@ -313,12 +357,22 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_n
         tipo = (c.get("transicao") if c else None) or ("preto" if itens[k]["visual"] in ("vinheta", "encerramento") or
                                                           itens[k - 1]["visual"] == "vinheta" else tcfg["padrao"])
         trans_lista.append((tipo, 0.0 if tipo == "corte" else tcfg["duracao"]))
+    ws_corr = [] if sem_narracao else transcricao.palavras_corrigidas(rot, trans)
+    desl_g = desloc_func(linha["partes"])
+    palavras_cena = {}
+    if cfg().get("edicao", {}).get("palavras_na_tela", True) and ws_corr:
+        for it in itens:
+            if it["visual"] not in ("vinheta", "encerramento", "capitulo") and it["indice"] >= 0 and it.get("narrada"):
+                palavras_cena[it["id"]] = escolher_palavras(rot["cenas"][it["indice"]], ws_corr, it["ini"], it["fim"], desl_g)
     tarefas = []
     for k, it in enumerate(itens):
         d_in = trans_lista[k][1] / 2 if k > 0 else 0
         d_out = trans_lista[k + 1][1] / 2 if k + 1 < len(itens) else 0
         dur = (it["fim"] - it["ini"]) + d_in + d_out
         c = rot["cenas"][it["indice"]] if it["indice"] >= 0 else {}
+        if it["id"] in palavras_cena:
+            seg_ini = it["ini"] - d_in
+            c = dict(c, _palavras=[(round(t0 - seg_ini, 3), p) for t0, p in palavras_cena[it["id"]]])
         t = tarefa_da_cena(c, it, dur, W, H, fps, pasta_midia, pasta_seg, crf_i, preset_i, ss, semente=k * 7 + 1)
         it["render"] = {k2: t.get(k2) for k2 in ("tipo", "animacao", "midia", "movimento", "saida", "nota")}
         it["transicao_entrada"] = trans_lista[k][0]
@@ -367,6 +421,11 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_n
                 arq = BIBLIOTECA / "sfx" / f"{s.strip()}.wav"
                 if arq.exists():
                     sfx.append((arq, max(0, it["ini"] - (0.5 if s == "whoosh" else 0)), a_cfg["sfx_db"]))
+    pop = BIBLIOTECA / "sfx" / "pop.wav"
+    if pop.exists():
+        for lst in palavras_cena.values():
+            for t0, _ in lst:
+                sfx.append((pop, max(0, t0 - 0.02), a_cfg["sfx_db"] - 6))
     mix = ed / ("mix_sem_narracao.wav" if sem_narracao else ("mix_rascunho.wav" if rascunho else "mix_final.wav"))
     audio.mixar(narr_linha, trilha, linha["total"], mix, sfx, mudos, extras)
 

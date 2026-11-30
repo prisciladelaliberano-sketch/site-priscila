@@ -345,6 +345,17 @@ POSICAO_PERSONAGEM = {  # (x, y, escala) em pé
 POSICAO_SENTADA = {"sala": (620, 650, 1.25), "escritorio": (600, 830, 1.2), "quarto": (700, 640, 1.2)}
 
 
+def pos_personagem(cen, pose):
+    """(x, y_cabeca, y_corpo, escala) da personagem em coordenadas 1920×1080, ou None se não houver personagem."""
+    if not pose or pose == "nenhuma" or cen == "mesa_de_cima":
+        return None
+    if pose.startswith("sentada"):
+        x, y, e = POSICAO_SENTADA.get(cen, (960, 800, 1.25))
+        return x, y - 360 * e, y - 200 * e, e
+    x, y, e = POSICAO_PERSONAGEM.get(cen) or (960, 1060, 1.32)
+    return x, y - 560 * e, y - 380 * e, e
+
+
 def svg(conteudo: str, w=W, h=H) -> str:
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">{conteudo}</svg>'
 
@@ -416,7 +427,7 @@ class Renderizador:
             self._b = self._pw.chromium.launch()
         except Exception:
             self._b = self._pw.chromium.launch(executable_path="/opt/pw-browsers/chromium")
-        self._pg = self._b.new_page(viewport={"width": W, "height": H}, device_scale_factor=1.25)
+        self._pg = self._b.new_page(viewport={"width": W, "height": H}, device_scale_factor=2.0)
 
     def png(self, conteudo_svg: str, saida: Path, transparente=False):
         fundo = "transparent" if transparente else "#fff"

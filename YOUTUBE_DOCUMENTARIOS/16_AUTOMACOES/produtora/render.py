@@ -41,13 +41,32 @@ def _quadros(dur, fps):
 
 
 # ---------------------------------------------------------------- animação
+ZOOM_PLANO = {"geral": (1.0, 0.5, 0.5), "medio": (1.16, 0.5, 0.47), "close": (1.3, 0.5, 0.45)}
+
+
 def render_animacao(saida: Path, nome: str, dur: float, w: int, h: int, fps: int, params: dict, semente: int,
-                    texto_tela="", fonte_ref="", crf=15, preset="veryfast", ss=None):
+                    texto_tela="", fonte_ref="", crf=15, preset="veryfast", ss=None, palavras=None, cortes=False):
     ss = ss or cfg()["exportacao"].get("supersampling_animacoes", 2)
     anim = animacoes.criar(nome, w, h, dur, params, ss=ss, semente=semente, texto_tela=texto_tela, fonte_ref=fonte_ref)
+    from .render_ilustracao import desenhar_palavras, plano_de_cortes
+    planos = plano_de_cortes(dur, semente, True, cfg().get("edicao", {}).get("duracao_plano_s", 3.6)) if cortes else None
     g = Gravador(saida, w, h, fps, crf, preset)
     for i in range(_quadros(dur, fps)):
-        g.escrever(finalizar(anim.quadro(i / fps), i))
+        t = i / fps
+        q = anim.quadro(t)
+        if planos:  # "cortes de câmera" sobre a animação: enquadramentos alternados com aproximação lenta
+            c0, c1, tipo = next((c for c in planos if c[0] <= t < c[1]), planos[-1])
+            z, cx, cy = ZOOM_PLANO[tipo]
+            z *= 1 + 0.04 * ease_in_out((t - c0) / max(0.01, c1 - c0))
+            if z > 1.001:
+                bw, bh = w / z, h / z
+                x0 = min(max(cx * w - bw / 2, 0), w - bw)
+                y0 = min(max(cy * h - bh / 2, 0), h - bh)
+                q = q.resize((w, h), Image.BICUBIC, box=(x0, y0, x0 + bw, y0 + bh))
+        if palavras:
+            q = q.convert("RGBA")
+            desenhar_palavras(q, t, palavras, w, h)
+        g.escrever(finalizar(q, i))
     g.fechar()
 
 

@@ -35,6 +35,8 @@ HUMORES = {
                                   ["C3", "G3", "D4", "E4"]], "dur": 8.0, "piano": 0.35},
     "tensao": {"acordes": [["D2", "A2", "D3", "F3", "G#3"], ["C#2", "G#2", "C#3", "E3"], ["D2", "A2", "D3", "F3"],
                            ["A#1", "F2", "A#2", "C#3"]], "dur": 9.0, "piano": 0.15},
+    "pulsante": {"acordes": [["D3", "A3", "D4", "F4"], ["A#2", "F3", "A#3", "D4"], ["F2", "C3", "F3", "A3"],
+                             ["C3", "G3", "C4", "E4"]], "dur": 8.0, "piano": 0.4, "ritmo": True},
     "resolucao": {"acordes": [["F2", "C3", "A3", "C4", "G4"], ["C3", "G3", "E4", "D4"], ["D3", "A3", "F4", "C4"],
                               ["A#2", "F3", "D4", "A4"]], "dur": 7.0, "piano": 0.5},
 }
@@ -116,6 +118,30 @@ def gerar_trilha(saida: Path, duracao_s: float, humor: str = "contemplativo", se
                     fim = min(len(s), ini + len(nota))
                     s[ini:fim, 0] += nota[:fim - ini] * 0.9
                     s[ini:fim, 1] += nota[:fim - ini]
+            if h.get("ritmo"):  # batida suave: bumbo nos tempos 1 e 3, chimbal nos contratempos, arpejo em colcheias
+                batida = h["dur"] / 12  # 12 tempos por bloco (90 bpm)
+                for b in range(12):
+                    i0 = int(b * batida * SR)
+                    if b % 2 == 0:
+                        nb = int(0.35 * SR)
+                        tb = np.arange(nb) / SR
+                        kick = np.sin(2 * np.pi * np.cumsum(55 + 70 * np.exp(-tb * 30)) / SR) * np.exp(-tb * 9) * 0.22
+                        s[i0:i0 + nb] += kick[:len(s) - i0, None] if i0 + nb > len(s) else kick[:, None]
+                    ih_ = int((b + 0.5) * batida * SR)
+                    nh = int(0.06 * SR)
+                    if ih_ + nh < len(s):
+                        hat = rng.normal(0, 1, nh) * np.exp(-np.arange(nh) / SR * 70) * 0.035
+                        hat = hat - np.convolve(hat, np.ones(8) / 8, "same")
+                        s[ih_:ih_ + nh] += hat[:, None]
+                    for meia in (0, 0.5):
+                        ip = int((b + meia) * batida * SR)
+                        npl = int(0.5 * SR)
+                        if ip + npl < len(s):
+                            fp = _hz(acorde[(b * 2 + int(meia * 2)) % len(acorde)]) * 2
+                            tp = np.arange(npl) / SR
+                            pl = (np.sin(2 * np.pi * fp * tp) + 0.3 * np.sin(4 * np.pi * fp * tp)) * np.exp(-tp * 7) * 0.035
+                            s[ip:ip + npl, 0] += pl * 0.8
+                            s[ip:ip + npl, 1] += pl
             ar = _passa_baixa(rng.normal(0, 1, (L + cauda, 2)).astype(np.float32), 900) * 0.012 * env[:, None]
             s += ar
             s = _passa_baixa(s, 4200)
@@ -191,6 +217,12 @@ def gerar_sfx(pasta: Path):
     y = (np.sin(2 * np.pi * (200 + 500 * (t / 2.2) ** 2) * t) * 0.3 + _passa_baixa(rng.normal(0, 1, n).astype(np.float32), 2500) * 0.5)
     y *= (t / 2.2) ** 2
     sons["subida"] = np.stack([y, y], 1) * 0.5
+    # pop (entrada de palavras-chave): bolha curta com queda de tom
+    n = int(0.18 * SR)
+    t = np.arange(n) / SR
+    f = 900 * np.exp(-t * 18) + 380
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(n, 0.002, 28)
+    sons["pop"] = np.stack([y, y], 1) * 0.8
     for nome, x in sons.items():
         x = x.astype(np.float32)
         molhado = _conv(x, ir)[:len(x) + int(0.8 * SR)]
@@ -227,7 +259,7 @@ def gerar_audio_vinheta(saida: Path, dur: float):
 
 def garantir_biblioteca():
     sfx = BIBLIOTECA / "sfx"
-    if not (sfx / "whoosh.wav").exists():
+    if not (sfx / "whoosh.wav").exists() or not (sfx / "pop.wav").exists():
         log("Gerando biblioteca de efeitos sonoros originais…")
         gerar_sfx(sfx)
     reg = sfx / "LICENCA.json"

@@ -9,35 +9,90 @@
   },
   "calendario": {
     "inicio": "2027-01-04",
-    "dias_documentarios": [1, 3, 6, 8, 11, 13, 16, 19, 22, 25, 28, 31],
+    "dias_documentarios": [
+      1,
+      3,
+      6,
+      8,
+      11,
+      13,
+      16,
+      19,
+      22,
+      25,
+      28,
+      31
+    ],
     "horario_publicacao": "18:00",
     "fuso": "America/Sao_Paulo"
   },
   "exportacao": {
-    "documentario": {"largura": 1920, "altura": 1080, "fps": 30, "crf": 18, "preset": "medium", "audio_kbps": 320},
-    "short": {"largura": 1080, "altura": 1920, "fps": 30, "crf": 18, "preset": "medium", "audio_kbps": 256},
-    "rascunho": {"escala": 0.5, "crf": 26, "preset": "veryfast"},
-    "intermediario": {"crf": 15, "preset": "veryfast"},
+    "documentario": {
+      "largura": 1920,
+      "altura": 1080,
+      "fps": 30,
+      "crf": 18,
+      "preset": "medium",
+      "audio_kbps": 320
+    },
+    "short": {
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "crf": 18,
+      "preset": "medium",
+      "audio_kbps": 256
+    },
+    "rascunho": {
+      "escala": 0.5,
+      "crf": 26,
+      "preset": "veryfast"
+    },
+    "intermediario": {
+      "crf": 15,
+      "preset": "veryfast"
+    },
     "supersampling_animacoes": 2,
     "processos_paralelos": 0
   },
   "audio": {
     "lufs_alvo": -14,
     "true_peak": -1.5,
-    "musica_db": -20,
+    "musica_db": -18,
     "sfx_db": -10,
     "duracao_vinheta": 5.0,
     "duracao_encerramento": 12.0
   },
-  "transicoes": {"padrao": "fade", "duracao": 0.6},
-  "whisper": {"modelo": "small", "idioma": "pt", "dispositivo": "cpu", "compute_type": "int8"},
-  "painel": {"porta": 8765, "transcrever_automaticamente": true, "renderizar_automaticamente": false, "intervalo_vigia_s": 10},
-  "midias": {"pexels_env": "PEXELS_API_KEY", "max_por_busca": 6},
+  "transicoes": {
+    "padrao": "corte",
+    "duracao": 0.35
+  },
+  "whisper": {
+    "modelo": "small",
+    "idioma": "pt",
+    "dispositivo": "cpu",
+    "compute_type": "int8"
+  },
+  "painel": {
+    "porta": 8765,
+    "transcrever_automaticamente": true,
+    "renderizar_automaticamente": false,
+    "intervalo_vigia_s": 10
+  },
+  "midias": {
+    "pexels_env": "PEXELS_API_KEY",
+    "max_por_busca": 6
+  },
   "youtube": {
     "pasta_credenciais": "~/.produtora_youtube",
     "privacidade_padrao": "private",
     "categoria_id": "27",
     "idioma_padrao": "pt-BR",
     "playlist_serie": ""
+  },
+  "edicao": {
+    "palavras_na_tela": true,
+    "duracao_plano_s": 3.6,
+    "cartelas": "claro"
   }
 }
