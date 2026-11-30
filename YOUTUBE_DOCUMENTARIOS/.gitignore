@@ -24,3 +24,6 @@ __pycache__/
 !04_NARRACOES/EP00_demonstracao/*.wav
 !05_MIDIAS/EP00_demonstracao/*.mp4
 06_ANIMACOES/_ilustracoes_cache/
+07_PROJETOS_DE_EDICAO/**/profundidade/
+07_PROJETOS_DE_EDICAO/**/planos/
+07_PROJETOS_DE_EDICAO/**/planos_cine/

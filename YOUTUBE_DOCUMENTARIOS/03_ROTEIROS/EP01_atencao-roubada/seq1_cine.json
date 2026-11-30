@@ -1,0 +1,573 @@
+{
+ "sequencia": "S1 — A página (padrão de qualidade, planos 1–5)",
+ "pasta_imagens": "05_MIDIAS/EP01_atencao-roubada/cenarios_ia",
+ "planos": [
+  {
+   "id": "P01",
+   "imagem": "S1_P01_livro.png",
+   "ini": 0.0,
+   "fim": 4.9,
+   "intencao": "Intimidade da leitura profunda; o foco passa do ombro dela para a página.",
+   "camera": {
+    "cx": [
+     [
+      0,
+      0.5
+     ],
+     [
+      4.9,
+      0.58
+     ]
+    ],
+    "cy": [
+     [
+      0,
+      0.5
+     ],
+     [
+      4.9,
+      0.56
+     ]
+    ],
+    "zoom": [
+     [
+      0,
+      1.06
+     ],
+     [
+      4.9,
+      1.24
+     ]
+    ],
+    "tx": [
+     [
+      0,
+      23.799999999999997
+     ],
+     [
+      4.9,
+      -21.0
+     ]
+    ],
+    "dolly": [
+     [
+      0,
+      0.0
+     ],
+     [
+      4.9,
+      0.14
+     ]
+    ],
+    "dref": 0.6
+   },
+   "foco": {
+    "plano": [
+     [
+      0,
+      0.95
+     ],
+     [
+      0.9,
+      0.95
+     ],
+     [
+      2.8,
+      0.6
+     ]
+    ],
+    "abertura": 1.7
+   },
+   "efeitos": [
+    {
+     "tipo": "raios",
+     "xy": [
+      700,
+      150
+     ],
+     "z": 0.35,
+     "cor": "#FFD29A",
+     "intens": 0.42,
+     "tremula": true,
+     "raio_fonte": 520,
+     "alcance": 0.45
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      700,
+      160
+     ],
+     "z": 0.4,
+     "faixa_z": 0.5,
+     "raio": 700,
+     "cor": "#FFB86A",
+     "intens": 0.12,
+     "tremula": true
+    },
+    {
+     "tipo": "poeira",
+     "area": [
+      380,
+      0,
+      1150,
+      620
+     ],
+     "prof": [
+      0.35,
+      0.85
+     ],
+     "n": 80,
+     "raio": [
+      1.2,
+      3.2
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.55,
+     "ciclo": 8
+    }
+   ],
+   "bloom": 0.4,
+   "transicao_saida": "corte",
+   "camadas": [
+    0.42
+   ]
+  },
+  {
+   "id": "P02",
+   "imagem": "S1_P02_lia_lendo.png",
+   "ini": 4.9,
+   "fim": 6.9,
+   "intencao": "O celular desperta: a luz fria invade o espaço quente.",
+   "camera": {
+    "cx": [
+     [
+      0,
+      0.4
+     ],
+     [
+      2.0,
+      0.63
+     ]
+    ],
+    "cy": 0.5,
+    "zoom": 1.42,
+    "tx": [
+     [
+      0,
+      29.4
+     ],
+     [
+      2.0,
+      -29.4
+     ]
+    ],
+    "dref": 0.42
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      1440,
+      535
+     ],
+     "z": 0.55,
+     "faixa_z": 0.35,
+     "raio": 440,
+     "cor": "#5C93FF",
+     "curva": [
+      [
+       0,
+       0.0
+      ],
+      [
+       0.45,
+       0.0
+      ],
+      [
+       1.0,
+       0.95
+      ],
+      [
+       2.0,
+       0.8
+      ]
+     ],
+     "pulso": 1.1
+    },
+    {
+     "tipo": "raios",
+     "xy": [
+      165,
+      360
+     ],
+     "z": 0.35,
+     "cor": "#FFD29A",
+     "intens": 0.25,
+     "tremula": true,
+     "raio_fonte": 300
+    }
+   ],
+   "bloom": 0.5,
+   "transicao_saida": "corte",
+   "camadas": [
+    0.38
+   ]
+  },
+  {
+   "id": "P03",
+   "imagem": "S1_P03_olhos.png",
+   "ini": 6.9,
+   "fim": 8.2,
+   "intencao": "O olhar escapa: a luz azul atravessa a lente.",
+   "camera": {
+    "cx": 0.5,
+    "cy": 0.56,
+    "zoom": [
+     [
+      0,
+      1.0
+     ],
+     [
+      1.3,
+      1.08
+     ]
+    ],
+    "tx": [
+     [
+      0,
+      0.0
+     ],
+     [
+      1.3,
+      -12.6
+     ]
+    ],
+    "dolly": 0.06,
+    "dref": 0.5
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      1760,
+      640
+     ],
+     "z": 0.5,
+     "faixa_z": 0.8,
+     "raio": 560,
+     "cor": "#5C93FF",
+     "curva": [
+      [
+       0,
+       0.15
+      ],
+      [
+       1.3,
+       0.7
+      ]
+     ]
+    },
+    {
+     "tipo": "reflexo",
+     "xy": [
+      1490,
+      670
+     ],
+     "raio": 260,
+     "curva": [
+      [
+       0,
+       0.0
+      ],
+      [
+       1.3,
+       1.0
+      ]
+     ],
+     "cor": "#D6E6FF",
+     "intens": 0.5
+    }
+   ],
+   "bloom": 0.35,
+   "transicao_saida": "corte",
+   "camadas": []
+  },
+  {
+   "id": "P04",
+   "imagem": "S1_P04_plongee.png",
+   "ini": 8.2,
+   "fim": 13.9,
+   "intencao": "Revelar a sala inteira: ilhas de luz quente cercadas pelo azul que entra pela janela; a câmera é atraída para fora.",
+   "camera": {
+    "cx": [
+     [
+      0,
+      0.38
+     ],
+     [
+      4.8,
+      0.55
+     ],
+     [
+      5.7,
+      0.76
+     ]
+    ],
+    "cy": [
+     [
+      0,
+      0.56
+     ],
+     [
+      4.8,
+      0.44
+     ],
+     [
+      5.7,
+      0.22
+     ]
+    ],
+    "zoom": [
+     [
+      0,
+      1.45
+     ],
+     [
+      4.8,
+      1.0
+     ],
+     [
+      5.7,
+      2.0
+     ]
+    ],
+    "tx": [
+     [
+      0,
+      0.0
+     ],
+     [
+      4.8,
+      -25.2
+     ]
+    ],
+    "ty": [
+     [
+      0,
+      21.0
+     ],
+     [
+      4.8,
+      0.0
+     ]
+    ],
+    "dref": 0.5
+   },
+   "efeitos": [
+    {
+     "tipo": "raios",
+     "xy": [
+      1460,
+      200
+     ],
+     "z": 0.3,
+     "cor": "#9CC3FF",
+     "intens": 0.5,
+     "raio_fonte": 420,
+     "alcance": 0.5,
+     "limiar": 0.55
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      1460,
+      240
+     ],
+     "z": 0.3,
+     "faixa_z": 0.6,
+     "raio": 260,
+     "cor": "#7FB8FF",
+     "curva": [
+      [
+       0,
+       0.0
+      ],
+      [
+       0.8,
+       0.0
+      ],
+      [
+       1.6,
+       0.8
+      ]
+     ],
+     "pulso": 1.6
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      1285,
+      365
+     ],
+     "z": 0.5,
+     "faixa_z": 0.4,
+     "raio": 230,
+     "cor": "#7FB8FF",
+     "curva": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2.4,
+       0.0
+      ],
+      [
+       3.2,
+       0.75
+      ]
+     ],
+     "pulso": 1.9
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      350,
+      380
+     ],
+     "z": 0.5,
+     "faixa_z": 0.4,
+     "raio": 380,
+     "cor": "#FFB45A",
+     "intens": 0.2,
+     "tremula": true
+    },
+    {
+     "tipo": "raios",
+     "xy": [
+      350,
+      380
+     ],
+     "z": 0.5,
+     "cor": "#FFD29A",
+     "intens": 0.3,
+     "tremula": true,
+     "raio_fonte": 260
+    }
+   ],
+   "bloom": 0.45,
+   "desfoque_movimento": true,
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.35,
+   "camadas": [
+    0.6
+   ]
+  },
+  {
+   "id": "P05",
+   "imagem": "S1_P05_fachada.png",
+   "ini": 13.9,
+   "fim": 18.3,
+   "intencao": "Ela não está sozinha: a janela quente se perde num prédio inteiro de janelas azuis.",
+   "camera": {
+    "cx": [
+     [
+      0,
+      0.2
+     ],
+     [
+      4.4,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0,
+      0.78
+     ],
+     [
+      4.4,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0,
+      2.4
+     ],
+     [
+      4.4,
+      1.0
+     ]
+    ],
+    "tx": [
+     [
+      0,
+      0.0
+     ],
+     [
+      4.4,
+      18.2
+     ]
+    ],
+    "dolly": [
+     [
+      0,
+      0.0
+     ],
+     [
+      4.4,
+      0.08
+     ]
+    ],
+    "dref": 0.6
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      370,
+      840
+     ],
+     "z": 0.7,
+     "faixa_z": 0.5,
+     "raio": 240,
+     "cor": "#FFB45A",
+     "intens": 0.5,
+     "tremula": true
+    },
+    {
+     "tipo": "telas",
+     "intens": 0.4
+    },
+    {
+     "tipo": "nevoa",
+     "area": [
+      0,
+      0,
+      1920,
+      1080
+     ],
+     "prof": [
+      0.88,
+      1.0
+     ],
+     "n": 22,
+     "raio": [
+      6,
+      12
+     ],
+     "cor": "#9DB7E8",
+     "intens": 0.14,
+     "ciclo": 9
+    }
+   ],
+   "bloom": 0.5,
+   "transicao_saida": "corte",
+   "camadas": [
+    0.4
+   ]
+  }
+ ]
+}
