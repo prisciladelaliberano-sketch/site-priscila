@@ -61,6 +61,7 @@ def executar(ep_id: str, arquivo: str | None = None) -> bool:
     dur = float(p["format"]["duration"])
     vertical = v and int(v["height"]) > int(v["width"])
     rascunho = "RASCUNHO" in arq.name
+    sem_narr = "SEM_NARRACAO" in arq.name
     spec = cfg()["exportacao"]["short" if vertical else "documentario"]
     if v:
         res_ok = (int(v["width"]), int(v["height"])) == (spec["largura"], spec["altura"])
@@ -82,12 +83,14 @@ def executar(ep_id: str, arquivo: str | None = None) -> bool:
     else:
         item("ERRO", "Áudio", "sem trilha de áudio")
     # duração esperada
-    tl_arq = episodios.pasta(ep, "edicao") / ("timeline_rascunho.json" if rascunho else "timeline.json")
+    tl_arq = episodios.pasta(ep, "edicao") / ("timeline_sem_narracao.json" if sem_narr else
+                                               ("timeline_rascunho.json" if rascunho else "timeline.json"))
     tl = json.loads(tl_arq.read_text(encoding="utf-8")) if tl_arq.exists() and not vertical else None
     if tl:
         item("OK" if abs(tl["duracao_total"] - dur) < 0.6 else "ERRO", "Duração", f"{dur:.2f}s (esperado {tl['duracao_total']:.2f}s)")
-        taxa = tl.get("taxa_correspondencia", 0)
-        item("OK" if taxa >= 0.85 else ("AVISO" if taxa >= 0.7 else "ERRO"), "Sincronização roteiro↔narração",
+        taxa = tl.get("taxa_correspondencia") or 0
+        if not sem_narr:
+          item("OK" if taxa >= 0.85 else ("AVISO" if taxa >= 0.7 else "ERRO"), "Sincronização roteiro↔narração",
              f"{taxa * 100:.0f}% das palavras do roteiro encontradas na narração ({tl.get('transcricao_modelo')})")
         curtas = [c["id"] for c in tl["cenas"] if c["fim"] - c["ini"] < 1.2]
         item("AVISO" if curtas else "OK", "Cortes", f"cenas com menos de 1,2 s: {', '.join(curtas)}" if curtas else
@@ -129,7 +132,9 @@ def executar(ep_id: str, arquivo: str | None = None) -> bool:
     sil = [s for s in sil if not any(a0 - 0.5 <= s[0] and s[1] <= b0 + 0.5 for a0, b0 in insercoes)]
     item("AVISO" if sil else "OK", "Silêncio (>3 s)", ", ".join(f"{x:.1f}–{y:.1f}s" for x, y in sil) or "nenhum")
     # legendas
-    if not vertical:
+    if sem_narr:
+        item("OK", "Legendas", "versão sem narração: legenda será gerada após a gravação (guia de narração em .srt ao lado do vídeo)")
+    elif not vertical:
         srt = episodios.pasta(ep, "legendas") / f"{ep['id']}_{ep['slug']}.pt-BR.srt"
         if srt.exists():
             e = transcricao.validar_srt(srt, dur)

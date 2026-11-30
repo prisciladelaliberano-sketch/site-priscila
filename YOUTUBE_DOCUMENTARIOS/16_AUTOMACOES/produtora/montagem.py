@@ -8,7 +8,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 from . import audio, episodios, midias, render, roteiro, transcricao
-from .config import BIBLIOTECA, RENDER_VERSAO, cfg, duracao, ffmpeg, hoje, log, n_processos, x264_args
+from .config import BIBLIOTECA, PASTAS, RENDER_VERSAO, cfg, duracao, ffmpeg, hoje, log, n_processos, x264_args
 
 XFADE = {"fade": "fade", "dissolver": "dissolve", "preto": "fadeblack", "deslizar": "smoothleft", "branco": "fadewhite"}
 
@@ -90,6 +90,11 @@ def _trabalho(tarefa: dict) -> dict:
     elif tipo == "imagem":
         render.render_imagem(saida, Path(tarefa["midia"]), tarefa["dur"], w, h, fps, tarefa["movimento"], tarefa["semente"],
                              tarefa.get("texto_tela", ""), tarefa.get("fonte", ""), crf, preset)
+    elif tipo in ("ilustracao", "quadrinhos"):
+        from . import render_ilustracao as RI
+        fn = RI.render_ilustracao if tipo == "ilustracao" else RI.render_quadrinhos
+        fn(saida, tarefa["params"], tarefa["dur"], w, h, fps, tarefa["semente"], Path(tarefa["cache_ilu"]),
+           tarefa.get("texto_tela", ""), tarefa.get("fonte", ""), crf, preset)
     elif tipo == "video":
         render.render_video(saida, Path(tarefa["midia"]), tarefa["dur"], w, h, fps, float(tarefa.get("inicio_midia", 0)),
                             tarefa.get("texto_tela", ""), tarefa.get("fonte", ""), crf, preset)
@@ -112,6 +117,8 @@ def tarefa_da_cena(c: dict, item: dict, dur: float, w: int, h: int, fps: int, pa
         base.update(tipo="animacao", animacao="capitulo", params=params, texto_tela="")
     elif visual == "texto":
         base.update(tipo="animacao", animacao="texto", params=params)
+    elif visual in ("ilustracao", "quadrinhos"):
+        base.update(tipo=visual, params=params, cache_ilu=str(CACHE_ILU))
     elif visual in ("broll", "imagem"):
         m = midias.resolver(c, pasta_midia)
         if m is None:
@@ -132,7 +139,35 @@ def tarefa_da_cena(c: dict, item: dict, dur: float, w: int, h: int, fps: int, pa
     return base
 
 
+CACHE_ILU = PASTAS["animacoes"] / "_ilustracoes_cache"
+
+
+def preparar_ilustracoes(tarefas: list):
+    """Desenha (uma vez, num só navegador) as camadas de todas as cenas ilustradas antes do render paralelo."""
+    ilus = [t for t in tarefas if t.get("tipo") in ("ilustracao", "quadrinhos")]
+    if not ilus:
+        return
+    from . import ilustracoes as I, render_ilustracao as RI
+    CACHE_ILU.mkdir(parents=True, exist_ok=True)
+    r = I.Renderizador()
+    try:
+        for t in ilus:
+            if t["tipo"] == "ilustracao":
+                RI.camadas(RI.spec_da_cena(t["params"]), CACHE_ILU, r)
+            else:
+                for bloco in str(t["params"].get("paineis", "")).split("||"):
+                    pt = [x.strip() for x in bloco.split("/")]
+                    if pt and pt[0]:
+                        RI.camadas(RI.spec_da_cena({"cenario": pt[0], "pose": pt[1] if len(pt) > 1 else "em_pe",
+                                                    "expressao": pt[2] if len(pt) > 2 else "neutra",
+                                                    "extras": (pt[3] if len(pt) > 3 else "").replace("+", "|")}), CACHE_ILU, r)
+    finally:
+        r.fechar()
+    log(f"Ilustrações desenhadas/em cache: {len(ilus)} cenas")
+
+
 def renderizar_tarefas(tarefas: list):
+    preparar_ilustracoes(tarefas)
     pendentes = [t for t in tarefas if not (Path(t["saida"]).exists() and Path(t["saida"]).with_suffix(".ok").exists())]
     log(f"{len(tarefas)} segmentos ({len(tarefas) - len(pendentes)} em cache, {len(pendentes)} a renderizar, "
         f"{n_processos()} processos)")
@@ -183,20 +218,67 @@ def concatenar(segs: list, transicoes: list, saida_video: Path, audio_wav: Path 
 
 
 # ---------------------------------------------------------------- principal
-def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False) -> Path:
+PAUSA_ENTRE_CENAS = 0.7
+
+
+def alinhamento_estimado(rot: dict) -> dict:
+    """Sem narração: tempo de cada cena estimado pelo roteiro (~145 palavras/min + pausa)."""
+    cenas, t = [], 0.0
+    for ci, c in enumerate(rot["cenas"]):
+        if not c["narracao"]:
+            continue
+        d = max(3.0, c["n_palavras"] / roteiro.PALAVRAS_POR_MINUTO * 60 + PAUSA_ENTRE_CENAS)
+        cenas.append({"indice": ci, "id": c["id"], "ini_audio": round(t, 3), "fim_audio": round(t + d, 3)})
+        t += d
+    return {"taxa_correspondencia": None, "duracao_audio": round(t, 3), "cenas": cenas, "estimado": True}
+
+
+def guia_narracao(ep, rot, linha, saida_video: Path):
+    """Guia com minutagem para gravar acompanhando o vídeo sem narração (MD + SRT para exibir no player)."""
+    def tc(x):
+        return f"{int(x // 60)}:{x % 60:04.1f}"
+    md = [f"# Guia de narração — {ep['id']}: {rot['meta'].get('titulo', ep['titulo_provisorio'])}", "",
+          f"Vídeo: `{saida_video.name}` · duração {tc(linha['total'])}", "",
+          "Assista ao vídeo e leia cada trecho no intervalo indicado (ritmo calmo, ~145 palavras/min).",
+          "Não precisa acertar o tempo exato: depois de gravar, rode **Montar documentário final** e o sistema",
+          "reajusta os cortes à sua voz real.", "", "| Tempo | Cena | Narração |", "|---|---|---|"]
+    srt, n = [], 0
+    for it in linha["cenas"]:
+        if it["indice"] < 0:
+            continue
+        c = rot["cenas"][it["indice"]]
+        if not c["narracao"]:
+            md.append(f"| {tc(it['ini'])}–{tc(it['fim'])} | {c['id']} | *({c['visual']} — sem fala)* |")
+            continue
+        md.append(f"| {tc(it['ini'])}–{tc(it['fim'])} | {c['id']} | {c['narracao']} |")
+        n += 1
+        srt += [str(n), f"{transcricao._fmt(it['ini'])} --> {transcricao._fmt(it['fim'] - 0.1)}", f"[{c['id']}] {c['narracao']}", ""]
+    pasta = episodios.pasta(ep, "narracoes")
+    (pasta / "GUIA_DE_NARRACAO.md").write_text("\n".join(md), encoding="utf-8")
+    saida_video.with_suffix(".srt").write_text("\n".join(srt), encoding="utf-8")
+    return pasta / "GUIA_DE_NARRACAO.md"
+
+
+def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False, sem_narracao=False) -> Path:
     t_ini = time.time()
     ep = episodios.obter(ep_id)
     episodios.criar_pastas(ep)
     rot = roteiro.ler(caminho_roteiro(ep))
-    narr = episodios.narracao(ep)
-    if narr is None:
-        raise SystemExit(f"Nenhuma narração em {episodios.pasta(ep, 'narracoes')}. Grave e salve o áudio lá.")
-    episodios.avancar_status(ep["id"], "Em edição", "montagem iniciada")
     ed = episodios.pasta(ep, "edicao")
-    trans = obter_transcricao(ep, rot, narr, retranscrever, estimar)
-    alinh = transcricao.alinhar(rot, trans)
-    (ed / "alinhamento.json").write_text(json.dumps(alinh, ensure_ascii=False, indent=1), encoding="utf-8")
-    log(f"Correspondência roteiro↔narração: {alinh['taxa_correspondencia'] * 100:.0f}%")
+    if sem_narracao:
+        narr, trans = None, {"segmentos": [], "modelo": "sem narração"}
+        alinh = alinhamento_estimado(rot)
+        log(f"Modo SEM NARRAÇÃO: tempos estimados pelo roteiro ({alinh['duracao_audio'] / 60:.1f} min de fala prevista)")
+    else:
+        narr = episodios.narracao(ep)
+        if narr is None:
+            raise SystemExit(f"Nenhuma narração em {episodios.pasta(ep, 'narracoes')}. Grave e salve o áudio lá "
+                             f"(ou use --sem-narracao para gerar só as imagens).")
+        episodios.avancar_status(ep["id"], "Em edição", "montagem iniciada")
+        trans = obter_transcricao(ep, rot, narr, retranscrever, estimar)
+        alinh = transcricao.alinhar(rot, trans)
+        (ed / "alinhamento.json").write_text(json.dumps(alinh, ensure_ascii=False, indent=1), encoding="utf-8")
+        log(f"Correspondência roteiro↔narração: {alinh['taxa_correspondencia'] * 100:.0f}%")
     linha = construir_linha(rot, alinh)
 
     ex = cfg()["exportacao"]
@@ -241,11 +323,15 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False) -> Pa
     # ---------------- áudio
     log("Tratando narração e montando a mixagem…")
     audio.garantir_biblioteca()
-    narr_proc = ed / "narracao_tratada.wav"
-    if not narr_proc.exists() or narr_proc.stat().st_mtime < narr.stat().st_mtime:
-        audio.tratar_narracao(narr, narr_proc)
     narr_linha = ed / "narracao_linha.wav"
-    audio.montar_linha_narracao(narr_proc, linha["partes"], linha["total"], narr_linha)
+    if sem_narracao:
+        narr_linha = ed / "silencio_linha.wav"
+        ffmpeg(["-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo", "-t", f"{linha['total']:.3f}", str(narr_linha)])
+    else:
+        narr_proc = ed / "narracao_tratada.wav"
+        if not narr_proc.exists() or narr_proc.stat().st_mtime < narr.stat().st_mtime:
+            audio.tratar_narracao(narr, narr_proc)
+        audio.montar_linha_narracao(narr_proc, linha["partes"], linha["total"], narr_linha)
     humor = rot["meta"].get("trilha", "contemplativo")
     if humor.startswith("arquivo:"):
         trilha = BIBLIOTECA / "musica" / humor.split(":", 1)[1].strip()
@@ -271,17 +357,26 @@ def montar(ep_id: str, rascunho=False, estimar=False, retranscrever=False) -> Pa
                 arq = BIBLIOTECA / "sfx" / f"{s.strip()}.wav"
                 if arq.exists():
                     sfx.append((arq, max(0, it["ini"] - (0.5 if s == "whoosh" else 0)), a_cfg["sfx_db"]))
-    mix = ed / ("mix_rascunho.wav" if rascunho else "mix_final.wav")
+    mix = ed / ("mix_sem_narracao.wav" if sem_narracao else ("mix_rascunho.wav" if rascunho else "mix_final.wav"))
     audio.mixar(narr_linha, trilha, linha["total"], mix, sfx, mudos, extras)
 
     # ---------------- vídeo final
     fin = episodios.pasta(ep, "finalizados")
-    pref = f"{ep['id']}_{ep['slug']}" + ("_RASCUNHO" if rascunho else "")
+    pref = f"{ep['id']}_{ep['slug']}" + ("_SEM_NARRACAO" if sem_narracao else "") + ("_RASCUNHO" if rascunho else "")
     v = episodios.proxima_versao(fin, pref)
     saida = fin / f"{pref}_v{v:03d}_{hoje()}.mp4"
     segs = [(Path(t["saida"]), t["dur"]) for t in tarefas]
     log(f"Montando vídeo final ({len(segs)} cenas, {W}x{H}, {linha['total'] / 60:.1f} min)…")
     T = concatenar(segs, trans_lista, saida, mix, W, H, fps, crf_f, preset_f)
+
+    if sem_narracao:
+        g = guia_narracao(ep, rot, linha, saida)
+        (ed / "timeline_sem_narracao.json").write_text(json.dumps({"episodio": ep["id"], "video": saida.name, "estimado": True,
+            "duracao_total": round(linha["total"], 2), "cenas": linha["cenas"], "resolucao": [W, H], "fps": fps},
+            ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+        log(f"✔ Vídeo sem narração pronto: {saida}  ({time.time() - t_ini:.0f} s)")
+        log(f"✔ Guia de narração com minutagem: {g}")
+        return saida
 
     # ---------------- legendas
     desl = desloc_func(linha["partes"])

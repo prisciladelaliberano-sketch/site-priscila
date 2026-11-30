@@ -26,6 +26,11 @@ def _quadro(c, ep, idx):
         return quadro_preview("capitulo", W, H, params, dur * 0.6, dur, idx)
     if v == "texto":
         return quadro_preview("texto", W, H, params, dur * 0.7, dur, idx, c.get("texto_tela", ""), c.get("fonte", ""))
+    if v in ("ilustracao", "quadrinhos"):
+        from . import render_ilustracao as RI
+        from .montagem import CACHE_ILU
+        CACHE_ILU.mkdir(parents=True, exist_ok=True)
+        return RI.quadro_estatico(params, W, H, CACHE_ILU, quadrinhos=(v == "quadrinhos"))
     if v in ("broll", "imagem"):
         m = midias.resolver(c, episodios.pasta(ep, "midias"))
         if m is not None:
@@ -65,7 +70,7 @@ def gerar(ep_id: str):
         dur = max(c["n_palavras"] / roteiro.PALAVRAS_POR_MINUTO * 60, c["duracao"] if not c["narracao"] else 0)
         cap = f"<div class='cap'>CAPÍTULO · {html.escape(c['capitulo'])}</div>" if c.get("inicio_capitulo") else ""
         det = []
-        for rot_k, k in (("Visual", "visual"), ("Animação", "animacao"), ("Busca de b-roll", "busca"), ("Mídia", "midia"),
+        for rot_k, k in (("Visual", "visual"), ("Animação", "animacao"), ("Cenário", "cenario"), ("Busca de b-roll", "busca"), ("Mídia", "midia"),
                          ("Movimento", "movimento"), ("Texto na tela", "texto_tela"), ("Fonte na tela", "fonte"),
                          ("Efeito sonoro", "som"), ("Trilha", "trilha"), ("Transição", "transicao")):
             if c.get(k):

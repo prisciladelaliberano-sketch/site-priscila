@@ -33,6 +33,7 @@ ACOES = {
     "buscar_midias": (["midias", "buscar"], False, "Buscar b-roll (Pexels)"),
     "transcrever": (["transcrever"], False, "Transcrever narração"),
     "montar_rascunho": (["montar", "{ep}", "--rascunho"], True, "Montar rascunho"),
+    "montar_sem_narracao": (["montar", "{ep}", "--sem-narracao"], True, "Montar só as imagens (narrar depois)"),
     "montar_final": (["montar"], True, "Montar documentário final"),
     "sugerir_shorts": (["shorts", "sugerir"], False, "Sugerir Shorts"),
     "renderizar_shorts": (["shorts", "renderizar"], True, "Renderizar Shorts aprovados"),

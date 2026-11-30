@@ -31,6 +31,17 @@ Detalhes do que é instalado e por quê: [`16_AUTOMACOES/docs/INSTALACAO.md`](16
 | 5 | **Confere** o vídeo, aprova os Shorts sugeridos e escolhe a thumbnail | Renderiza Shorts 9:16 com edição própria, gera SEO com capítulos reais |
 | 6 | **Aprova e autoriza a publicação** (digitando `PUBLICAR EPxx`) | Envia como **privado**/agendado, com thumbnail, legenda e playlist |
 
+## 2b. Narrar depois (vídeo só com imagens)
+
+1. `python produtora.py montar EP01 --sem-narracao` (ou o botão **Montar só as imagens** no painel) gera o vídeo com
+   ilustrações, animações e trilha, no tempo estimado do roteiro, e o **`GUIA_DE_NARRACAO.md`** com a minutagem de cada fala
+   (também em `.srt` ao lado do vídeo — abra o vídeo no VLC e as falas aparecem como legenda, tipo teleprompter).
+2. Grave acompanhando o vídeo e salve o áudio em `04_NARRACOES/EP01_*/`.
+3. `montar EP01`: o sistema reajusta os cortes à sua voz real e gera legendas, Shorts e SEO.
+
+**Estilo visual:** ilustrações em cartum desenhadas pelo próprio sistema (personagem recorrente "Lia", cenários e quadrinhos,
+sem IA e sem custo) combinadas com as cartelas, dados e títulos na identidade do canal.
+
 ## 3. Comandos
 
 Abra o painel (recomendado): **Windows** `16_AUTOMACOES\abrir_painel.bat` · **Mac** `16_AUTOMACOES/abrir_painel.command`
@@ -45,6 +56,7 @@ python produtora.py storyboard EP01          # storyboard visual
 python produtora.py midias buscar EP01       # b-roll gratuito (requer PEXELS_API_KEY gratuita)
 python produtora.py montar EP01 --rascunho   # prévia rápida 960x540
 python produtora.py montar EP01              # documentário final 1920x1080
+python produtora.py montar EP01 --sem-narracao   # só as imagens + guia de narração cronometrado (narrar depois)
 python produtora.py shorts sugerir EP01      # candidatos (aguardam aprovação)
 python produtora.py shorts aprovar EP01 1 3  # aprova candidatos 1 e 3
 python produtora.py shorts renderizar EP01   # Shorts 1080x1920

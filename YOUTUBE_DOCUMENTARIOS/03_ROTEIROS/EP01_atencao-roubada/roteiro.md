@@ -1,7 +1,7 @@
 ---
 episodio: EP01
 titulo: Sua atenção está sendo roubada?
-versao: 1.0 (30/11/2026)
+versao: 1.1 (30/11/2026) — estilo ilustrado + identidade
 trilha: contemplativo
 descricao: Notificações, trocas de tarefa e um celular sempre por perto. O que a ciência realmente sabe sobre o que acontece com a nossa atenção — e o que ainda está em debate.
 ---
@@ -13,9 +13,11 @@ descricao: Notificações, trocas de tarefa e um celular sempre por perto. O que
 # CAPÍTULO: Abertura
 
 ## CENA 01 | Uma página inteira
-visual: broll
-busca: woman reading book by window soft light
-movimento: zoom_in
+visual: ilustracao
+param.cenario: sala
+param.pose: sentada_celular
+param.expressao: concentrada
+param.movimento: zoom_in
 trilha: normal
 transicao: corte
 duracao: 9
@@ -23,8 +25,11 @@ NARRAÇÃO:
 Pense na última vez em que você leu uma página inteira sem pegar o celular. Não um parágrafo. Uma página inteira, do começo ao fim, sem checar nada.
 
 ## CENA 02 | O impulso
-visual: animacao
-animacao: notificacoes
+visual: ilustracao
+param.cenario: sala
+param.pose: sentada_celular
+param.expressao: preocupada
+param.extras: notificacoes:3
 som: notificacao
 short: sim
 destaques: distraído, cotidiano
@@ -42,16 +47,18 @@ NARRAÇÃO:
 E daí surge uma pergunta que aparece em livros, manchetes e conversas: a nossa atenção está sendo roubada?
 
 ## CENA 04 | A promessa do episódio
-visual: broll
-busca: city crowd people using phones street slow motion
+visual: quadrinhos
+param.paineis: cozinha/segurando_celular/concentrada || escritorio/segurando_celular/preocupada || parque/segurando_celular/cansada
 duracao: 16
 NARRAÇÃO:
 Neste documentário, eu quero responder a essa pergunta com cuidado. Vamos ver o que os estudos mostram, onde eles discordam e o que ainda ninguém sabe. Porque, quando o assunto é atenção, há muita certeza circulando, e nem toda ela vem da ciência.
 
 ## CENA 05 | O experimento de 31 dias
-visual: animacao
-animacao: atmosfera
-param.palavra: 31 dias
+visual: ilustracao
+param.cenario: liso_mostarda
+param.pose: apontando
+param.expressao: sorriso
+param.extras: brilho
 duracao: 13
 NARRAÇÃO:
 Este é também o primeiro dia de um experimento. Durante trinta e um dias, vamos investigar como o cérebro, o ambiente e os hábitos moldam as nossas escolhas. E começamos pelo recurso que sustenta todos os outros.
@@ -116,8 +123,11 @@ NARRAÇÃO:
 Agora imagine que você está concentrado em uma tarefa, e algo interrompe.
 
 ## CENA 13 | O experimento de 2008
-visual: broll
-busca: office worker at computer interrupted
+visual: ilustracao
+param.cenario: escritorio
+param.pose: em_pe
+param.expressao: concentrada
+param.extras: alerta
 evidencia: E01
 duracao: 12
 NARRAÇÃO:
@@ -138,9 +148,11 @@ NARRAÇÃO:
 O resultado surpreendeu. Quem foi interrompido terminou as tarefas em menos tempo, e sem perda de qualidade. Mas pagou um preço: relatou mais estresse, mais frustração, mais pressão de tempo e mais esforço. A interpretação dos autores é que as pessoas compensam a interrupção acelerando. O trabalho sai. O custo fica com quem trabalha.
 
 ## CENA 15 | Nem precisa tocar no celular
-visual: animacao
-animacao: notificacoes
-param.itens: Nova mensagem | Lembrete | Alguém comentou | Atualização disponível | Nova mensagem
+visual: ilustracao
+param.cenario: escritorio
+param.pose: em_pe
+param.expressao: surpresa
+param.extras: notificacoes:2
 som: notificacao
 fonte: Stothart et al., 2015
 evidencia: E02
@@ -162,8 +174,10 @@ NARRAÇÃO:
 Só o aviso já prejudicou o desempenho. E o tamanho do efeito foi comparável ao observado quando as pessoas usavam o celular de fato, para ligações ou mensagens. Os autores sugerem que a notificação dispara pensamentos que não têm nada a ver com a tarefa. Quem será? O que será? Preciso responder?
 
 ## CENA 17 | Um cuidado
-visual: broll
-busca: smartphone face down on table coffee
+visual: ilustracao
+param.cenario: mesa_de_cima
+param.pose: nenhuma
+param.extras: celular_mesa:apagado | xicara | livro
 duracao: 13
 NARRAÇÃO:
 Vale o cuidado: são experimentos de laboratório, com tarefas específicas e duração curta. Eles mostram um mecanismo plausível, não o retrato completo da vida real. Mas esse mecanismo ajuda a entender o que vem a seguir.
@@ -214,8 +228,11 @@ NARRAÇÃO:
 Quão frequentes são essas trocas no dia a dia? Em um estudo de 2016, a equipe de Gloria Mark acompanhou quarenta trabalhadores durante duas semanas, registrando a atividade no computador. A mediana do tempo de foco em uma tela, antes de mudar para outra, foi de quarenta segundos.
 
 ## CENA 22 | O número em contexto
-visual: broll
-busca: laptop many windows screen night
+visual: ilustracao
+param.cenario: escritorio
+param.pose: pensando
+param.expressao: pensativa
+param.extras: interrogacao
 texto_tela: 40 pessoas · um tipo de trabalho · trocas entre janelas
 evidencia: E09
 duracao: 21
@@ -255,8 +272,11 @@ NARRAÇÃO:
 Agora, uma história que mostra como a ciência funciona, inclusive quando ela volta atrás.
 
 ## CENA 26 | A hipótese da drenagem
-visual: broll
-busca: smartphone on desk student studying
+visual: ilustracao
+param.cenario: mesa_de_cima
+param.pose: nenhuma
+param.extras: celular_mesa | livro | xicara
+param.movimento: zoom_in
 evidencia: E06
 duracao: 17
 NARRAÇÃO:
@@ -323,9 +343,11 @@ NARRAÇÃO:
 Aqui é preciso cuidado. É comum ouvir que cada notificação libera uma dose de dopamina e que, por isso, estamos viciados no celular. Os estudos que vimos não demonstram isso. A semelhança entre checar o celular e aprender com recompensas incertas é uma hipótese interessante, não um fato medido. Vamos voltar a esse tema no próximo episódio, com a profundidade que ele merece.
 
 ## CENA 33 | A distração que vem de dentro
-visual: animacao
-animacao: atmosfera
-param.palavra: de dentro
+visual: ilustracao
+param.cenario: quarto
+param.pose: em_pe
+param.expressao: pensativa
+param.extras: balao:interrogacao
 evidencia: E10
 duracao: 14
 NARRAÇÃO:
@@ -343,8 +365,12 @@ NARRAÇÃO:
 As pessoas estavam pensando em algo diferente do que faziam quase com a mesma frequência com que pensavam no que estavam fazendo. E, em geral, esses momentos estavam associados a menos felicidade. O título do artigo resume: uma mente que vagueia é uma mente infeliz.
 
 ## CENA 35 | Mas a mente que divaga também trabalha
-visual: broll
-busca: person walking alone in nature thinking
+visual: ilustracao
+param.cenario: parque
+param.pose: andando
+param.expressao: sorriso
+param.extras: brilho
+param.movimento: pan
 evidencia: E11
 duracao: 18
 NARRAÇÃO:
@@ -395,8 +421,8 @@ NARRAÇÃO:
 E, se uma parte é escolha, uma parte também pode ser ajustada.
 
 ## CENA 41 | Uma semana sem alertas
-visual: broll
-busca: hand turning off phone notifications
+visual: quadrinhos
+param.paineis: sala/sentada_celular/cansada/notificacoes:2 || sala/em_pe/neutra || parque/comemorando/sorriso/brilho
 texto_tela: Uma semana com alertas, outra sem
 fonte: Kushlev, Proulx & Dunn, 2016
 evidencia: E16
@@ -415,10 +441,8 @@ NARRAÇÃO:
 Outro estudo, de 2019, testou entregar as notificações em lotes, algumas vezes ao dia, em vez de uma a uma. Agrupar as notificações esteve associado a mais bem-estar. São estudos com limitações, baseados em autorrelato, mas apontam para uma direção prática: reduzir o número de interrupções está, em parte, sob o nosso controle.
 
 ## CENA 43 | Experimento — dia 1
-visual: animacao
-animacao: diagrama
-param.etapas: Escolha 24 horas | Desligue alertas não essenciais | Observe o que muda
-param.titulo: experimento · dia 1
+visual: quadrinhos
+param.paineis: mesa_de_cima/nenhuma/neutra/celular_mesa:apagado || sala/pensando/pensativa || parque/andando/sorriso/brilho
 short: sim
 destaques: notificações, atenção, observar
 duracao: 18
@@ -426,8 +450,12 @@ NARRAÇÃO:
 Então, aqui vai o primeiro dia do nosso experimento. Por vinte e quatro horas, desligue as notificações que não são essenciais. Não para provar nada, mas para observar: quantas vezes você ainda pega o celular por conta própria? E o que acontece com a sua atenção quando o mundo para de chamar?
 
 ## CENA 44 | Conclusão
-visual: broll
-busca: calm room window sunset reading
+visual: ilustracao
+param.cenario: sala
+param.pose: em_pe
+param.expressao: sorriso
+param.espelhar: sim
+param.movimento: zoom_out
 duracao: 15
 NARRAÇÃO:
 No começo, eu perguntei se a sua atenção está sendo roubada. A ciência não oferece uma resposta simples. Mas oferece algo talvez mais útil: a compreensão de que a atenção é limitada, disputada e, pelo menos em parte, nossa.

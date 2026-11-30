@@ -79,7 +79,7 @@ async function abrir(id){SEL=id;const d=await api("/api/episodio?id="+id);const 
  <h3>2 · Narração</h3><div class="drop" id="drop">${d.narracao?`Narração recebida: <b>${esc(d.narracao.split("/").pop())}</b><br><audio controls src="${arq(d.narracao)}"></audio><br>`:"Nenhuma narração ainda. "}
  Arraste um áudio aqui ou <input type="file" accept="audio/*" onchange="enviar(this.files[0])"><div class="meta">ou salve em ${esc(d.pasta_narracao)}</div></div>
  <div class="acoes" style="margin-top:10px">${botao("transcrever")}</div>
- <h3>3 · Mídias e edição</h3><div class="acoes">${botao("buscar_midias")}${botao("montar_rascunho")}${botao("montar_final")}${botao("qa")}</div>
+ <h3>3 · Mídias e edição</h3><div class="acoes">${botao("buscar_midias")}${botao("montar_sem_narracao")}${botao("montar_rascunho")}${botao("montar_final")}${botao("qa")}</div>
  <p class="meta">${d.midias.length} mídias na pasta do episódio. ⚡ = tarefa pesada (usa CPU por vários minutos).</p>
  <div class="grid">${d.videos.slice(-2).reverse().map(v=>`<div><video controls preload="metadata" src="${arq(v)}"></video><div class="meta">${esc(v.split("/").pop())}</div></div>`).join("")}</div>
  <h3>4 · Shorts</h3><div class="acoes">${botao("sugerir_shorts")}${botao("renderizar_shorts")}</div><div style="margin-top:10px">

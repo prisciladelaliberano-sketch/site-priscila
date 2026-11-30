@@ -20,7 +20,16 @@ ESTRUTURA NARRATIVA (use os capítulos como guia):
  9. Conclusão que retoma a pergunta inicial + pergunta final
 
 CAMPOS DE CADA CENA (todos opcionais, exceto o cabeçalho "## CENA"):
- visual:      broll | imagem | animacao | texto | capitulo | vinheta
+ visual:      ilustracao | quadrinhos | broll | imagem | animacao | texto | capitulo | vinheta
+ ILUSTRAÇÃO (personagem do canal, desenhada pelo sistema):
+   param.cenario:   sala | escritorio | quarto | parque | cozinha | mesa_de_cima | liso_creme | liso_azul | liso_mostarda | liso_rosa
+   param.pose:      em_pe | bracos_cruzados | segurando_celular | pensando | comemorando | andando | apontando | sentada | sentada_celular | nenhuma
+   param.expressao: neutra | sorriso | preocupada | cansada | surpresa | concentrada | pensativa
+   param.extras:    notificacoes:N | balao:interrogacao|celular|relogio|notificacoes | relogio | postit:TEXTO | livro | xicara |
+                    celular_mesa[:apagado] | interrogacao | brilho | zzz | alerta | linhas_movimento   (vários separados por " | ")
+   param.espelhar:  sim   ·   param.movimento: zoom_in | zoom_out | pan
+ QUADRINHOS (2 a 4 painéis que surgem em sequência):
+   param.paineis:   cenario/pose/expressao/extra1+extra2 || cenario/pose/expressao || ...
  animacao:    texto | capitulo | numero | citacao | pergunta | rede_neural | foco | notificacoes | troca_tarefas |
               linha_do_tempo | diagrama | comparacao | barras | atmosfera | ondas
  param.xxx:   parâmetros da animação (listas separadas por " | ")  — ver 00_IDENTIDADE_VISUAL/manual_identidade.html

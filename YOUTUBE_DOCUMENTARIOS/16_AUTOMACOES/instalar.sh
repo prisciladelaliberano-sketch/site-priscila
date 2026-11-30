@@ -27,6 +27,7 @@ $PY -m venv .venv
 python -m pip install --upgrade pip -q
 echo "Instalando: numpy, Pillow (imagens), faster-whisper (transcrição local)…"
 pip install -r requirements.txt -q
+python -m playwright install chromium
 read -p "Instalar também as bibliotecas de publicação no YouTube (opcional)? [s/N] " r
 [ "$r" = "s" ] && pip install -r requirements-youtube.txt -q
 python produtora.py diagnostico

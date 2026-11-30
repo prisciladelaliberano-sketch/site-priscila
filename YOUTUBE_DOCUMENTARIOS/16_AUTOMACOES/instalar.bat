@@ -34,6 +34,7 @@ call .venv\Scripts\activate.bat
 python -m pip install --upgrade pip -q
 echo Instalando: numpy, Pillow, faster-whisper (transcricao local)...
 pip install -r requirements.txt -q
+python -m playwright install chromium
 set "Y="
 set /p Y=Instalar tambem as bibliotecas de publicacao no YouTube (opcional)? [s/N] 
 if /i "%Y%"=="s" pip install -r requirements-youtube.txt -q

@@ -2,3 +2,4 @@
 numpy>=1.24
 Pillow>=10.0
 faster-whisper>=1.0      # transcrição local (baixa o modelo gratuitamente na 1ª execução)
+playwright>=1.40     # desenha as ilustrações (SVG → PNG) num navegador headless gratuito

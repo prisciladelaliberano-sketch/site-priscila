@@ -14,6 +14,7 @@ Comandos principais (detalhes: python produtora.py <comando> -h)
   midias registrar EP ARQ ...    registra origem/licença de uma mídia adicionada manualmente
   transcrever EP                 transcreve a narração com Whisper local
   montar EP [--rascunho]         monta o documentário completo (rascunho = 960x540 rápido)
+  montar EP --sem-narracao       só as imagens (para narrar depois) + guia de narração cronometrado
   shorts sugerir EP              sugere trechos para Shorts (aguardam aprovação)
   shorts aprovar EP 1 3          aprova candidatos
   shorts renderizar EP           renderiza Shorts aprovados (9:16, edição própria)
@@ -56,6 +57,7 @@ def main(argv=None):
     p = sub.add_parser("montar"); p.add_argument("ep"); p.add_argument("--rascunho", action="store_true")
     p.add_argument("--estimar", action="store_true", help="sem Whisper: distribui o texto pela duração do áudio")
     p.add_argument("--retranscrever", action="store_true")
+    p.add_argument("--sem-narracao", action="store_true", help="só imagens + trilha, com guia de narração cronometrado")
     p = sub.add_parser("shorts"); p.add_argument("acao", choices=["sugerir", "aprovar", "reprovar", "renderizar", "listar"])
     p.add_argument("ep"); p.add_argument("ids", nargs="*")
     p = sub.add_parser("thumbnails"); p.add_argument("ep")
@@ -137,7 +139,7 @@ def main(argv=None):
         print(f"✔ Transcrição pronta. Correspondência com o roteiro: {al['taxa_correspondencia'] * 100:.0f}%")
     elif a.cmd == "montar":
         from produtora import montagem
-        montagem.montar(a.ep, rascunho=a.rascunho, estimar=a.estimar, retranscrever=a.retranscrever)
+        montagem.montar(a.ep, rascunho=a.rascunho, estimar=a.estimar, retranscrever=a.retranscrever, sem_narracao=a.sem_narracao)
     elif a.cmd == "shorts":
         from produtora import shorts
         getattr(shorts, a.acao)(a.ep.upper(), *a.ids)

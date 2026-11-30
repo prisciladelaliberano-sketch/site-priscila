@@ -118,6 +118,29 @@ def conceito_dado(ep, c):
     return img
 
 
+def conceito_ilustrado(ep, c):
+    """Estilo ilustrado (mistura): personagem do canal à direita + título na tipografia/paleta da marca à esquerda."""
+    from . import render_ilustracao as RI
+    from .montagem import CACHE_ILU
+    CACHE_ILU.mkdir(parents=True, exist_ok=True)
+    spec = ep.get("thumbnail_ilustracao") or {"cenario": "sala", "pose": "segurando_celular", "expressao": "surpresa",
+                                               "extras": "notificacoes:3"}
+    cena = RI.quadro_estatico(spec, 1920, 1080, CACHE_ILU)
+    cena = cena.crop((560, 0, 1920, 1080)).resize((int(1360 * H / 1080), H), Image.LANCZOS)
+    img = Image.new("RGBA", (W, H), rgb("bordo"))
+    img.paste(cena, (W - cena.width, 0))
+    d = ImageDraw.Draw(img)
+    d.polygon([(0, 0), (560, 0), (470, H), (0, H)], fill=rgb("bordo"))
+    d.line([(560, 0), (470, H)], fill=rgb("creme"), width=8)
+    palavras = (c.get("texto") or "ATENÇÃO?").upper().split()
+    f = _ajustar(max(palavras, key=len), "titulo_black", 430, 150)
+    y = H / 2 - (len(palavras) - 1) * f.size * 0.55
+    for i, p_ in enumerate(palavras):
+        texto(d, (50, y + i * f.size * 1.08), p_, f, "creme", 255, "lm")
+    _marca(d, ep)
+    return img
+
+
 def _svg(png: Path, ep, c, saida: Path):
     """Template SVG editável (Inkscape/Figma, gratuitos): imagem de fundo + texto vivo nas fontes do canal."""
     b64 = base64.b64encode(png.read_bytes()).decode()
@@ -135,8 +158,9 @@ def _svg(png: Path, ep, c, saida: Path):
 def gerar(ep_id: str):
     ep = episodios.obter(ep_id)
     pasta = episodios.pasta(ep, "thumbnails")
-    funcs = [conceito_palavra, conceito_objeto, conceito_dado]
-    conceitos = ep.get("thumbnail_conceitos") or [{"conceito": "Palavra única", "texto": ep["titulo_provisorio"][:12]}] * 3
+    funcs = [conceito_palavra, conceito_objeto, conceito_dado, conceito_ilustrado]
+    conceitos = list(ep.get("thumbnail_conceitos") or [{"conceito": "Palavra única", "texto": ep["titulo_provisorio"][:12]}] * 3)
+    conceitos.append({"conceito": "Ilustrado", "texto": ep.get("thumbnail_texto_ilustrado") or "Atenção roubada?"})
     arquivos = []
     for i, (fn, c) in enumerate(zip(funcs, conceitos), 1):
         img = fn(ep, c).convert("RGB")
@@ -149,7 +173,7 @@ def gerar(ep_id: str):
         _svg(p, ep, c, p.with_suffix(".svg"))
         arquivos.append(p)
     # prancha de legibilidade: tamanho real, celular (320 px) e lista lateral (168 px)
-    prancha = Image.new("RGB", (W + 360, H * len(arquivos) // 2 + 40), rgb("marrom_noite"))
+    prancha = Image.new("RGB", (W + 360, (H // 2) * len(arquivos) + 40), rgb("marrom_noite"))
     d = ImageDraw.Draw(prancha)
     for i, p in enumerate(arquivos):
         im = Image.open(p).convert("RGB")
