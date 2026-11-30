@@ -1,0 +1,941 @@
+{
+ "episodio": "EP01",
+ "video": "EP01_atencao-roubada_SEM_NARRACAO_v001_2026-11-30.mp4",
+ "estimado": true,
+ "duracao_total": 776.08,
+ "cenas": [
+  {
+   "indice": 0,
+   "id": "01",
+   "nome": "Uma página inteira",
+   "visual": "ilustracao",
+   "capitulo": "Abertura",
+   "inicio_capitulo": true,
+   "capitulo_n": 1,
+   "ini": 0.0,
+   "fim": 12.286,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/01_2669ecb0f43b.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "corte"
+  },
+  {
+   "indice": 1,
+   "id": "02",
+   "nome": "O impulso",
+   "visual": "ilustracao",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 12.286,
+   "fim": 22.917,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/02_b28754151627.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 2,
+   "id": "03",
+   "nome": "A pergunta",
+   "visual": "texto",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 22.917,
+   "fim": 31.066,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/03_4ce5250a5431.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 3,
+   "id": "04",
+   "nome": "A promessa do episódio",
+   "visual": "quadrinhos",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 31.066,
+   "fim": 49.559,
+   "narrada": true,
+   "render": {
+    "tipo": "quadrinhos",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/04_80b22938e252.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 4,
+   "id": "05",
+   "nome": "O experimento de 31 dias",
+   "visual": "ilustracao",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 49.559,
+   "fim": 65.569,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/05_0b36943133f9.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 5,
+   "id": "06",
+   "nome": "Vinheta",
+   "visual": "vinheta",
+   "capitulo": "Abertura",
+   "inicio_capitulo": false,
+   "ini": 65.569,
+   "fim": 70.569,
+   "narrada": false,
+   "insercao": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "vinheta",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/06_28411625886c.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "preto"
+  },
+  {
+   "indice": 6,
+   "id": "07",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": true,
+   "capitulo_n": 2,
+   "ini": 70.569,
+   "fim": 77.89,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/07_d45a650c8f39.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "preto"
+  },
+  {
+   "indice": 7,
+   "id": "08",
+   "nome": "Redes de atenção",
+   "visual": "animacao",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": false,
+   "ini": 77.89,
+   "fim": 104.245,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "rede_neural",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/08_149ab61d32a1.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 8,
+   "id": "09",
+   "nome": "Foco seletivo",
+   "visual": "animacao",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": false,
+   "ini": 104.245,
+   "fim": 115.703,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "foco",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/09_652a49b60deb.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 9,
+   "id": "10",
+   "nome": "O gorila invisível",
+   "visual": "animacao",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": false,
+   "ini": 115.703,
+   "fim": 136.266,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "citacao",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/10_648f3cd17dea.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 10,
+   "id": "11",
+   "nome": "Um recurso que se distribui",
+   "visual": "texto",
+   "capitulo": "O que é atenção",
+   "inicio_capitulo": false,
+   "ini": 136.266,
+   "fim": 148.966,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/11_2331c0151d33.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 11,
+   "id": "12",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": true,
+   "capitulo_n": 3,
+   "ini": 148.966,
+   "fim": 154.631,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/12_127b99fcb3cf.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 12,
+   "id": "13",
+   "nome": "O experimento de 2008",
+   "visual": "ilustracao",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 154.631,
+   "fim": 168.572,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/13_c5b06d4a2a2e.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 13,
+   "id": "14",
+   "nome": "Mais rápido, mais estressado",
+   "visual": "animacao",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 168.572,
+   "fim": 191.617,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "comparacao",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/14_3501640ab6c9.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 14,
+   "id": "15",
+   "nome": "Nem precisa tocar no celular",
+   "visual": "ilustracao",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 191.617,
+   "fim": 210.11,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/15_e50bdae1a0aa.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 15,
+   "id": "16",
+   "nome": "Só o aviso",
+   "visual": "texto",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 210.11,
+   "fim": 232.328,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/16_bfe2c2f9d086.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 16,
+   "id": "17",
+   "nome": "Um cuidado",
+   "visual": "ilustracao",
+   "capitulo": "O preço da interrupção",
+   "inicio_capitulo": false,
+   "ini": 232.328,
+   "fim": 247.924,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/17_0a7f55d71b3b.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 17,
+   "id": "18",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "O custo de trocar de tarefa",
+   "inicio_capitulo": true,
+   "capitulo_n": 4,
+   "ini": 247.924,
+   "fim": 255.659,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/18_91b089bbad09.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 18,
+   "id": "19",
+   "nome": "Custo de troca",
+   "visual": "animacao",
+   "capitulo": "O custo de trocar de tarefa",
+   "inicio_capitulo": false,
+   "ini": 255.659,
+   "fim": 277.876,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "troca_tarefas",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/19_e29d36072d67.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 19,
+   "id": "20",
+   "nome": "Resíduo de atenção",
+   "visual": "texto",
+   "capitulo": "O custo de trocar de tarefa",
+   "inicio_capitulo": false,
+   "ini": 277.876,
+   "fim": 294.714,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/20_597f4eb902df.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 20,
+   "id": "21",
+   "nome": "Quarenta segundos",
+   "visual": "animacao",
+   "capitulo": "O custo de trocar de tarefa",
+   "inicio_capitulo": false,
+   "ini": 294.714,
+   "fim": 315.276,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "numero",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/21_64f6267b2854.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 21,
+   "id": "22",
+   "nome": "O número em contexto",
+   "visual": "ilustracao",
+   "capitulo": "O custo de trocar de tarefa",
+   "inicio_capitulo": false,
+   "ini": 315.276,
+   "fim": 339.976,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/22_39bdc31f1938.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 22,
+   "id": "23",
+   "nome": "Multitarefa com mídias",
+   "visual": "animacao",
+   "capitulo": "O custo de trocar de tarefa",
+   "inicio_capitulo": false,
+   "ini": 339.976,
+   "fim": 358.055,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "foco",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/23_812afb83bbc5.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 23,
+   "id": "24",
+   "nome": "O que ainda não sabemos",
+   "visual": "animacao",
+   "capitulo": "O custo de trocar de tarefa",
+   "inicio_capitulo": false,
+   "ini": 358.055,
+   "fim": 381.514,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "comparacao",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/24_7153670993c6.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 24,
+   "id": "25",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "O celular sobre a mesa",
+   "inicio_capitulo": true,
+   "capitulo_n": 5,
+   "ini": 381.514,
+   "fim": 388.007,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/25_df17cb64594b.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 25,
+   "id": "26",
+   "nome": "A hipótese da drenagem",
+   "visual": "ilustracao",
+   "capitulo": "O celular sobre a mesa",
+   "inicio_capitulo": false,
+   "ini": 388.007,
+   "fim": 406.914,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/26_0f929c640e6d.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 26,
+   "id": "27",
+   "nome": "O resultado de 2017",
+   "visual": "texto",
+   "capitulo": "O celular sobre a mesa",
+   "inicio_capitulo": false,
+   "ini": 406.914,
+   "fim": 427.476,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/27_b39a872e3963.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 27,
+   "id": "28",
+   "nome": "O que veio depois",
+   "visual": "animacao",
+   "capitulo": "O celular sobre a mesa",
+   "inicio_capitulo": false,
+   "ini": 427.476,
+   "fim": 461.279,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "linha_do_tempo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/28_021b9836923c.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 28,
+   "id": "29",
+   "nome": "A resposta honesta",
+   "visual": "texto",
+   "capitulo": "O celular sobre a mesa",
+   "inicio_capitulo": false,
+   "ini": 461.279,
+   "fim": 480.186,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/29_68f7ed0f970b.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 29,
+   "id": "30",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "Por que é tão difícil não olhar",
+   "inicio_capitulo": true,
+   "capitulo_n": 6,
+   "ini": 480.186,
+   "fim": 485.438,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/30_d4df0ce9968f.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 30,
+   "id": "31",
+   "nome": "Previsão e recompensa",
+   "visual": "animacao",
+   "capitulo": "Por que é tão difícil não olhar",
+   "inicio_capitulo": false,
+   "ini": 485.438,
+   "fim": 510.552,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "diagrama",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/31_42ea681696ac.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 31,
+   "id": "32",
+   "nome": "Hipótese não é conclusão",
+   "visual": "texto",
+   "capitulo": "Por que é tão difícil não olhar",
+   "inicio_capitulo": false,
+   "ini": 510.552,
+   "fim": 537.321,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/32_1660b87a6722.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 32,
+   "id": "33",
+   "nome": "A distração que vem de dentro",
+   "visual": "ilustracao",
+   "capitulo": "Por que é tão difícil não olhar",
+   "inicio_capitulo": false,
+   "ini": 537.321,
+   "fim": 555.4,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/33_fd3221e572f9.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 33,
+   "id": "34",
+   "nome": "Uma mente que vagueia",
+   "visual": "animacao",
+   "capitulo": "Por que é tão difícil não olhar",
+   "inicio_capitulo": false,
+   "ini": 555.4,
+   "fim": 574.721,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "citacao",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/34_8ca25685a06a.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 34,
+   "id": "35",
+   "nome": "Mas a mente que divaga também trabalha",
+   "visual": "ilustracao",
+   "capitulo": "Por que é tão difícil não olhar",
+   "inicio_capitulo": false,
+   "ini": 574.721,
+   "fim": 597.766,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/35_290a6dbfedfc.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 35,
+   "id": "36",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "Roubada ou entregue?",
+   "inicio_capitulo": true,
+   "capitulo_n": 7,
+   "ini": 597.766,
+   "fim": 600.948,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/36_6ce692499658.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 36,
+   "id": "37",
+   "nome": "O tamanho dos efeitos",
+   "visual": "animacao",
+   "capitulo": "Roubada ou entregue?",
+   "inicio_capitulo": false,
+   "ini": 600.948,
+   "fim": 629.372,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "ondas",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/37_1287dac75cb0.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 37,
+   "id": "38",
+   "nome": "Pequeno não é irrelevante",
+   "visual": "texto",
+   "capitulo": "Roubada ou entregue?",
+   "inicio_capitulo": false,
+   "ini": 629.372,
+   "fim": 645.383,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/38_590d20b456a6.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 38,
+   "id": "39",
+   "nome": "Talvez a pergunta seja outra",
+   "visual": "texto",
+   "capitulo": "Roubada ou entregue?",
+   "inicio_capitulo": false,
+   "ini": 645.383,
+   "fim": 664.29,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/39_32b773f9838c.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 39,
+   "id": "40",
+   "nome": "Abertura do capítulo",
+   "visual": "capitulo",
+   "capitulo": "O que fazer com isso",
+   "inicio_capitulo": true,
+   "capitulo_n": 8,
+   "ini": 664.29,
+   "fim": 669.955,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "capitulo",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/40_948fdbdc662b.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 40,
+   "id": "41",
+   "nome": "Uma semana sem alertas",
+   "visual": "quadrinhos",
+   "capitulo": "O que fazer com isso",
+   "inicio_capitulo": false,
+   "ini": 669.955,
+   "fim": 695.069,
+   "narrada": true,
+   "render": {
+    "tipo": "quadrinhos",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/41_569c73ee1dab.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 41,
+   "id": "42",
+   "nome": "Notificações em lotes",
+   "visual": "texto",
+   "capitulo": "O que fazer com isso",
+   "inicio_capitulo": false,
+   "ini": 695.069,
+   "fim": 718.114,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "texto",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/42_cc349ee75843.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 42,
+   "id": "43",
+   "nome": "Experimento — dia 1",
+   "visual": "quadrinhos",
+   "capitulo": "O que fazer com isso",
+   "inicio_capitulo": false,
+   "ini": 718.114,
+   "fim": 740.331,
+   "narrada": true,
+   "render": {
+    "tipo": "quadrinhos",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/43_2a494912d054.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 43,
+   "id": "44",
+   "nome": "Conclusão",
+   "visual": "ilustracao",
+   "capitulo": "O que fazer com isso",
+   "inicio_capitulo": false,
+   "ini": 740.331,
+   "fim": 757.169,
+   "narrada": true,
+   "render": {
+    "tipo": "ilustracao",
+    "animacao": null,
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/44_a7ca88e5c01d.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": 44,
+   "id": "45",
+   "nome": "Pergunta final",
+   "visual": "animacao",
+   "capitulo": "O que fazer com isso",
+   "inicio_capitulo": false,
+   "ini": 757.169,
+   "fim": 764.076,
+   "narrada": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "pergunta",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/45_6c1ad516cf7b.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "fade"
+  },
+  {
+   "indice": -1,
+   "id": "FIM",
+   "nome": "Encerramento",
+   "visual": "encerramento",
+   "ini": 764.076,
+   "fim": 776.076,
+   "narrada": false,
+   "insercao": true,
+   "render": {
+    "tipo": "animacao",
+    "animacao": "encerramento",
+    "midia": null,
+    "movimento": null,
+    "saida": "/home/user/site-priscila/YOUTUBE_DOCUMENTARIOS/07_PROJETOS_DE_EDICAO/EP01_atencao-roubada/segmentos/FIM_c0d1cfda20cb.mp4",
+    "nota": ""
+   },
+   "transicao_entrada": "preto"
+  }
+ ],
+ "resolucao": [
+  1920,
+  1080
+ ],
+ "fps": 30
+}

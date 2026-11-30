@@ -1,0 +1,92 @@
+{
+ "arquivo": "EP01_atencao-roubada_SEM_NARRACAO_v001_2026-11-30.mp4",
+ "aprovado": true,
+ "itens": [
+  {
+   "nivel": "OK",
+   "verificacao": "Integridade (decodificação completa)",
+   "detalhe": "sem erros"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Resolução",
+   "detalhe": "1920x1080 (padrão 1920x1080)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Taxa de quadros",
+   "detalhe": "30.00 fps"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Codec de vídeo",
+   "detalhe": "h264 High yuv420p"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Taxa de bits",
+   "detalhe": "9.0 Mbps (YouTube recomenda ~8–12 Mbps para 1080p30; 871 MB)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Áudio",
+   "detalhe": "aac 48000 Hz 2 canais"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Sincronia de durações A/V",
+   "detalhe": "vídeo 776.07s · áudio 776.06s"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Duração",
+   "detalhe": "776.07s (esperado 776.08s)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Cortes",
+   "detalhe": "46 cenas, nenhuma curta demais"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Mídias ausentes",
+   "detalhe": "todas as cenas têm visual"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Licenças de mídia",
+   "detalhe": "todas as mídias com origem e licença registradas"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Loudness integrado",
+   "detalhe": "-14.1 LUFS (alvo -14)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Pico real (true peak)",
+   "detalhe": "-1.2 dBTP (máx. -1.0)"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Tela preta (>1 s)",
+   "detalhe": "nenhuma"
+  },
+  {
+   "nivel": "AVISO",
+   "verificacao": "Imagem congelada (>6 s)",
+   "detalhe": "670.5s, 679.0s, 687.0s, 718.5s, 725.8s, 733.3s"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Silêncio (>3 s)",
+   "detalhe": "nenhum"
+  },
+  {
+   "nivel": "OK",
+   "verificacao": "Legendas",
+   "detalhe": "versão sem narração: legenda será gerada após a gravação (guia de narração em .srt ao lado do vídeo)"
+  }
+ ],
+ "data": "2026-11-30"
+}
