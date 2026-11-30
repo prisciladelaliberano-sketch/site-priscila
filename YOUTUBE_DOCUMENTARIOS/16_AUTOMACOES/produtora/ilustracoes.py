@@ -22,6 +22,19 @@ C = {  # paleta das ilustrações (mistura: cenas coloridas + acentos da marca)
     "branco": "#FFFFFF", "tela": "#BFE3F2",
 }
 K = 6  # espessura do contorno
+SOMBRA = False  # sombreamento em dois tons (estilo editorial)
+_SOMBRAS = {}
+
+
+def estilo_editorial():
+    """Estilo v2 (direção de arte aprovada): contorno marrom fino, cores mais sóbrias, sombreamento em dois tons."""
+    global K, SOMBRA
+    C.update({"contorno": "#3B2C26", "pele": "#C68E68", "pele_s": "#A6704E", "cabelo": "#2E211D", "cabelo_b": "#4C362C",
+              "blusa": "#D9A440", "blusa_s": "#B5832C", "calca": "#5F7FA6", "calca_s": "#4A6588", "tenis": "#EFE6D8",
+              "bordo": "#6F263D", "bordo_c": "#8E3A55"})
+    _SOMBRAS.update({C["blusa"]: C["blusa_s"], C["calca"]: C["calca_s"], C["pele"]: C["pele_s"]})
+    K = 4
+    SOMBRA = True
 
 
 def _p(x):
@@ -37,6 +50,9 @@ def membro(x, y, ang1, l1, ang2, l2, larg, cor, ponta=None):
     d = f"M{_p(x)},{_p(y)} L{_p(x1)},{_p(y1)} L{_p(x2)},{_p(y2)}"
     s = (f'<path d="{d}" fill="none" stroke="{C["contorno"]}" stroke-width="{larg + 2 * K}" stroke-linecap="round" stroke-linejoin="round"/>'
          f'<path d="{d}" fill="none" stroke="{cor}" stroke-width="{larg}" stroke-linecap="round" stroke-linejoin="round"/>')
+    if SOMBRA and cor in _SOMBRAS:  # sombra do lado oposto à luz (luz vem da esquerda)
+        s += (f'<path d="{d}" fill="none" stroke="{_SOMBRAS[cor]}" stroke-width="{larg * 0.38:.1f}" stroke-linecap="round" '
+              f'stroke-linejoin="round" opacity="0.85" transform="translate({larg * 0.26:.1f},0)"/>')
     return s, (x2, y2), math.degrees(a2)
 
 
@@ -129,6 +145,7 @@ POSES = {
     "apontando": dict(be=(12, -8), bd=(-95, -5), pe=(4, 0), pd=(-4, 0)),
     "sentada": dict(be=(18, -40), bd=(-18, 40), pe=(80, -80), pd=(75, -75), sentada=True),
     "sentada_celular": dict(be=(10, -95), bd=(-10, 95), pe=(80, -80), pd=(75, -75), sentada=True, celular="c"),
+    "sentada_livro": dict(be=(18, -100), bd=(-18, 100), pe=(80, -80), pd=(75, -75), sentada=True, celular="c", livro=True),
     "deitada_celular": dict(deitada=True),
 }
 
@@ -162,6 +179,9 @@ def personagem(x, y, pose="em_pe", expressao="neutra", escala=1.0, olhar=(0, 0),
               f'fill="{C["blusa"]}" stroke="{C["contorno"]}" stroke-width="{K}" stroke-linejoin="round"/>'
               f'<path d="M-62,{hip_y - 4} Q0,{hip_y + 10} 62,{hip_y - 4}" fill="none" stroke="{C["blusa_s"]}" stroke-width="6"/>'
               f'<path d="M-24,{sh_y - 2} Q0,{sh_y + 22} 24,{sh_y - 2}" fill="{C["pele"]}" stroke="{C["contorno"]}" stroke-width="{K - 1}"/>')
+    if SOMBRA:
+        tronco += (f'<path d="M30,{sh_y + 4} Q60,{sh_y + 6} 72,{sh_y + 10} L65,{hip_y + 8} Q45,{hip_y + 16} 28,{hip_y + 16} '
+                   f'Q40,{(sh_y + hip_y) / 2} 30,{sh_y + 4} Z" fill="{C["blusa_s"]}" opacity="0.8"/>')
     a1, a2 = pz["bd"]
     seg_d, mao_d, ang_d = membro(72, sh_y + 18, a1, 105, a2, 98, 32, C["blusa"])
     pescoco = f'<rect x="-18" y="{sh_y - 40}" width="36" height="46" fill="{C["pele"]}" stroke="{C["contorno"]}" stroke-width="{K}"/>'
@@ -175,7 +195,15 @@ def personagem(x, y, pose="em_pe", expressao="neutra", escala=1.0, olhar=(0, 0),
     if pz.get("celular") == "d":
         s.append(celular(mao_d[0] - 6, mao_d[1] - 30, -15, 1.0, celular_aceso))
         s.append(mao(*mao_d))
-    if pz.get("celular") == "c":
+    if pz.get("celular") == "c" and pz.get("livro"):
+        lx, ly = (mao_d[0] + mao_e[0]) / 2, (mao_d[1] + mao_e[1]) / 2 - 18
+        s.append(f'<g transform="translate({_p(lx)},{_p(ly)})">'
+                 f'<path d="M-95,-50 Q-48,-62 0,-46 L0,40 Q-48,26 -95,38 Z" fill="#F4ECDD" stroke="{C["contorno"]}" stroke-width="{K}" stroke-linejoin="round"/>'
+                 f'<path d="M95,-50 Q48,-62 0,-46 L0,40 Q48,26 95,38 Z" fill="#FBF6EC" stroke="{C["contorno"]}" stroke-width="{K}" stroke-linejoin="round"/>'
+                 + "".join(f'<path d="M{sx * 15},{-30 + k * 12} L{sx * 80},{-34 + k * 12}" stroke="#CDBFA8" stroke-width="3"/>' for sx in (-1, 1) for k in range(5))
+                 + '</g>')
+        s += [mao(*mao_e), mao(*mao_d)]
+    elif pz.get("celular") == "c":
         s.append(celular((mao_d[0] + mao_e[0]) / 2, (mao_d[1] + mao_e[1]) / 2 - 20, 0, 1.05, celular_aceso))
     return f'<g transform="{tr}">{"".join(s)}</g>'
 
