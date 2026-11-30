@@ -28,3 +28,5 @@ __pycache__/
 07_PROJETOS_DE_EDICAO/**/planos/
 07_PROJETOS_DE_EDICAO/**/planos_cine/
 07_PROJETOS_DE_EDICAO/**/*.mp4
+07_EDICAO_AUTOMATIZADA/**/profundidade/
+07_EDICAO_AUTOMATIZADA/**/planos_cine/
