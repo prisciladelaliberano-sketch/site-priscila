@@ -44,6 +44,14 @@ def ancora_x(spec) -> float:
     return x / I.W
 
 
+def _dentro(bx, iw, ih):
+    """Desloca o recorte para dentro da imagem (sem alterar o tamanho)."""
+    x0, y0, x1, y1 = bx
+    dx = -x0 if x0 < 0 else (iw - x1 if x1 > iw else 0)
+    dy = -y0 if y0 < 0 else (ih - y1 if y1 > ih else 0)
+    return (max(0, x0 + dx), max(0, y0 + dy), min(iw, x1 + dx), min(ih, y1 + dy))
+
+
 def _caixa(k, w, h, iw, ih, zoom0, zoom1, cx_rel=0.5, pan=0.0):
     ar = w / h
     bw, bh = (ih * ar, ih) if iw / ih > ar else (iw, iw / ar)
@@ -73,20 +81,20 @@ def render_ilustracao(saida: Path, params: dict, dur: float, w: int, h: int, fps
         t = i / fps
         k = ease_in_out(i / max(1, n - 1))
         cx_rel = cx
-        quadro = fundo.resize((w, h), Image.BICUBIC, box=_caixa(k, w, h, *fundo.size, z0, z1, cx_rel, pan)).convert("RGBA")
+        quadro = fundo.resize((w, h), Image.BICUBIC, box=_dentro(_caixa(k, w, h, *fundo.size, z0, z1, cx_rel, pan), *fundo.size)).convert("RGBA")
         if pers is not None:  # paralaxe: personagem se move um pouco mais que o fundo + respiração
             dz = 0.025
             bx = _caixa(k, w, h, *pers.size, z0 + dz * (1 if z0 > z1 else 0), z1 + dz * (1 if z1 >= z0 else 0), cx_rel, pan * 1.3)
             resp = math.sin(t * 1.7 + semente) * 0.0025 * pers.size[1]
             bx = (bx[0], bx[1] + resp, bx[2], bx[3] + resp)
-            quadro.alpha_composite(pers.resize((w, h), Image.BICUBIC, box=bx))
+            quadro.alpha_composite(pers.resize((w, h), Image.BICUBIC, box=_dentro(bx, *pers.size)))
         if extras is not None:
             a = ease_out(prog(t, 0.45, 0.6))
             if a > 0:
                 sobe = (1 - a) * 0.02 * extras.size[1]
                 bx = _caixa(k, w, h, *extras.size, z0, z1, cx_rel, pan)
                 bx = (bx[0], bx[1] - sobe, bx[2], bx[3] - sobe)
-                ex = extras.resize((w, h), Image.BICUBIC, box=bx)
+                ex = extras.resize((w, h), Image.BICUBIC, box=_dentro(bx, *extras.size))
                 if a < 1:
                     ex.putalpha(ex.getchannel("A").point(lambda v, a=a: int(v * a)))
                 quadro.alpha_composite(ex)
