@@ -335,6 +335,11 @@ textarea:focus{border-color:var(--accent-text);outline:none;box-shadow:0 0 0 3px
 @keyframes fade{from{opacity:0}}
 .modal{width:min(480px,100%);max-height:90vh;overflow:auto;background:var(--surface);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5);animation:rise .3s ease}
 .modal h2{font-size:1.6rem}
+.modal.wide{width:min(880px,100%)}
+.code-box{min-height:120px;font-size:.85rem;word-break:break-all}
+.mini-tiles{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;max-width:420px}
+.mini-tiles .tile{aspect-ratio:1;padding:6px}
+.mini-tiles .tile .n{font-size:1rem}
 .field{display:flex;flex-direction:column;gap:6px}
 .field label{font-size:.84rem;font-weight:600}
 .field input,.field select,.field textarea{padding:11px 12px;border-radius:8px;border:1px solid var(--line-strong);background:var(--bg);min-height:44px}
@@ -1626,6 +1631,7 @@ function vHome(){
       <div class="row">
         ${nd ? `<a class="btn btn-primary" href="#day-${nd.n}">${done||ndDone?"Continuar desafio":"Começar desafio"} ${I.arrowR}</a>` : `<a class="btn btn-primary" href="#achievements">Ver meu certificado ${I.arrowR}</a>`}
         <a class="btn btn-ghost" href="#challenges">Ver os 21 dias</a>
+        ${done ? `<button type="button" class="btn btn-ghost" data-action="share">Enviar progresso</button>` : ""}
       </div>
     </div>
     <div class="stats">
@@ -1781,6 +1787,10 @@ function vAchievements(){
   </div>
   <p class="muted" style="font-size:.88rem">Como funcionam os pontos: 10 por acerto na primeira tentativa, 20 por texto enviado ou speaking praticado, 10 por revisão de flashcards, 50 por missão concluída e 2 por palavra aprendida. As medalhas medem o seu progresso, sem ranking entre participantes.</p>
   <div class="badges">${BADGES.map((b,i)=>{ const on=b.test(); return `<div class="card badge ${on?"":"off"}">${medal(i,on)}<h3>${esc(b.title)}</h3><p>${esc(b.desc)}</p>${on?`<span class="chip gold">${I.check} Conquistada</span>`:`<span class="chip">${I.lock} A conquistar</span>`}</div>`; }).join("")}</div>
+  <section class="card pad" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
+    <div style="min-width:0;max-width:60ch"><h2 style="font-size:1.3rem">Enviar meu progresso</h2><p class="muted" style="font-size:.9rem;margin-top:4px">Gere um código com as suas missões, notas e textos e envie para a sua professora acompanhar.</p></div>
+    <button type="button" class="btn btn-primary" data-action="share">Enviar meu progresso</button>
+  </section>
   <section style="display:flex;flex-direction:column;gap:14px">
     <div class="section-head"><div><span class="eyebrow">Certificado</span><h2>Certificado de participação</h2></div>
       ${unlocked && RT.downloads ? `<button type="button" class="btn btn-primary" data-action="cert">Baixar certificado (PNG)</button>` : ""}</div>
@@ -1802,7 +1812,8 @@ function vAchievements(){
    8. ÁREA DA PROFESSORA (visível apenas para quem edita o artefato)
    ===================================================================== */
 let REG = ls.get(LS_REG) || [];
-let PROG = null; let PROG_ERR = "";
+let PROG = null; let PROG_ERR = ""; let PROG_LOADING = false; let confirmRep = null;
+const LS_REP = "dec-english-admin-reports-v1";
 let confirmDel = null;
 function vAdmin(){
   const tabs = [["overview","Visão geral"],["people","Participantes"],["progress","Progresso"],["days","Desafios"],["audio","Áudios"],["content","Atividades"]];
@@ -1811,7 +1822,7 @@ function vAdmin(){
   let body = "";
   if(t==="overview") body = `<div class="grid2">
       <div class="card pad" style="display:flex;flex-direction:column;gap:10px"><h3>O que já funciona de verdade</h3><ul class="prose" style="padding-left:1.2em">
-        <li>Bloquear e liberar dias para todas as participantes.</li><li>Liberação automática, um dia por vez, a partir de uma data.</li><li>Editar título e objetivo de cada dia.</li><li>Enviar os seus áudios de listening e speaking.</li><li>Ver o progresso de quem usou o app conectada à conta.</li></ul></div>
+        <li>Bloquear e liberar dias para todas as participantes.</li><li>Liberação automática, um dia por vez, a partir de uma data.</li><li>Editar título e objetivo de cada dia.</li><li>Enviar os seus áudios de listening e speaking.</li><li>Acompanhar o progresso de cada participante, com missões, notas e textos escritos.</li></ul></div>
       <div class="card pad" style="display:flex;flex-direction:column;gap:10px"><h3>O que é protótipo</h3><ul class="prose" style="padding-left:1.2em">
         <li>Cadastro de participantes: fica só neste navegador.</li><li>Pagamentos, login próprio e controle de acesso pago: precisam de uma plataforma independente.</li><li>Edição completa das atividades: o conteúdo está estruturado em dados, pronto para migrar para um banco.</li></ul></div>
     </div>
@@ -1833,9 +1844,13 @@ function vAdmin(){
       <td style="text-align:right">${confirmDel===p.id?`<span class="row" style="justify-content:flex-end"><button type="button" class="btn btn-sm btn-primary" data-action="regdel" data-id="${esc(p.id)}">Remover</button><button type="button" class="btn btn-sm btn-ghost" data-action="regcancel">Cancelar</button></span>`:`<button type="button" class="btn btn-sm btn-ghost" data-action="regask" data-id="${esc(p.id)}">Remover</button>`}</td></tr>`).join("")}</tbody></table></div>`
       : `<div class="card empty">${I.user.replace("<svg","<svg width='28' height='28'")}<b>Nenhuma participante cadastrada</b><span>Adicione a primeira pelo formulário acima.</span></div>`}`;
   if(t==="progress") body = `
-    <div class="notice">${I.info}<span>Progresso real de quem abriu o app conectada à conta e com permissão para salvar. Mostra o nome que cada participante digitou no app. Quem abre por link público só de leitura salva o progresso apenas no próprio navegador e não aparece aqui.</span></div>
-    <div class="row"><button type="button" class="btn btn-ghost btn-sm" data-action="loadprog">Atualizar lista</button></div>
-    <div id="progBox">${progTable()}</div>`;
+    <div class="notice">${I.info}<span>Há duas formas de receber o progresso. <b>Por código</b> (funciona para todas as participantes, inclusive quem abre pelo link): ela toca em "Enviar meu progresso", copia a mensagem e manda para você. Cole a mensagem abaixo. <b>Automático:</b> aparece aqui sozinho apenas para quem tem permissão de salvar dados neste app, como pessoas da sua organização no Claude.</span></div>
+    <div class="card pad" style="display:flex;flex-direction:column;gap:10px">
+      <div class="field"><label for="imp">Mensagem recebida da participante</label><textarea id="imp" placeholder="Cole aqui a mensagem com o código DEC1…"></textarea></div>
+      <div class="row"><button type="button" class="btn btn-primary btn-sm" data-action="import">Adicionar ao acompanhamento</button><button type="button" class="btn btn-ghost btn-sm" data-action="loadprog">Atualizar lista</button></div>
+      <p class="muted" style="font-size:.8rem">Se a mesma participante enviar um código novo, o relatório dela é atualizado. O código mostra o que ela fez no aparelho dela. Ele serve para acompanhamento pedagógico e não é à prova de fraude.</p>
+    </div>
+    <div id="progBox" style="display:flex;flex-direction:column;gap:12px">${progTable()}</div>`;
   if(t==="days") body = `
     <div class="card pad" style="display:flex;flex-direction:column;gap:12px">
       <div class="row" style="justify-content:space-between"><div><h3 style="font-family:var(--f-body);font-size:1rem;font-weight:700">Liberação diária automática</h3><p class="muted" style="font-size:.88rem">Libera um dia por vez a partir da data inicial. Desligada, todos os dias não bloqueados ficam disponíveis.</p></div>
@@ -1867,30 +1882,123 @@ function vAdmin(){
     <div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" aria-selected="${t===k}" data-action="admintab" data-t="${k}">${l}</button>`).join("")}</div>
     <div style="display:flex;flex-direction:column;gap:16px">${body}</div>`;
 }
+const fmtDT = ts => ts ? new Date(Number(ts)).toLocaleString("pt-BR",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}) : "—";
 function progTable(){
-  if(PROG_ERR) return `<div class="card empty">${esc(PROG_ERR)}</div>`;
   if(!PROG) return `<div class="card empty">Carregando…</div>`;
-  if(!PROG.length) return `<div class="card empty"><b>Ainda não há progresso registrado</b><span>Assim que participantes usarem o app conectadas à conta, elas aparecem aqui.</span></div>`;
-  return `<div class="tbl-wrap"><table><thead><tr><th>Participante</th><th>Missões</th><th>Progresso</th><th>Pontos</th><th>Última atividade</th></tr></thead><tbody>${PROG.map(p=>`<tr>
-    <td><b>${esc(p.name||"Sem nome")}</b>${p.me?` <span class="chip">você</span>`:""}</td><td class="num">${Number(p.completed)||0}/21</td>
-    <td style="min-width:120px"><div class="progress"><i style="width:${Math.round((Number(p.completed)||0)/21*100)}%"></i></div></td>
-    <td class="num">${Number(p.points)||0}</td><td class="muted num">${p.lastActive?new Date(Number(p.lastActive)).toLocaleString("pt-BR",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"—"}</td></tr>`).join("")}</tbody></table></div>`;
+  const err = PROG_ERR ? `<div class="notice">${I.info}<span>${esc(PROG_ERR)}</span></div>` : "";
+  if(!PROG.length) return err + `<div class="card empty"><b>Nenhum progresso recebido ainda</b><span>Quando uma participante enviar o código de progresso, cole a mensagem no campo acima.</span></div>`;
+  const n = PROG.length, cnt = r => Object.keys(r.sum.d).length;
+  const avg = (PROG.reduce((t,r)=>t+cnt(r),0)/n).toFixed(1).replace(".",","), fin = PROG.filter(r=>cnt(r)>=21).length;
+  return err + `<div class="row"><span class="chip num">${n} ${n===1?"participante":"participantes"}</span><span class="chip wine num">Média de ${avg} missões</span><span class="chip ok num">${fin} concluíram os 21 dias</span></div>
+  <div class="tbl-wrap"><table><thead><tr><th>Participante</th><th>Origem</th><th>Missões</th><th>Progresso</th><th>Pontos</th><th>Atualizado em</th><th></th></tr></thead><tbody>${PROG.map((r,i)=>{ const c = cnt(r); return `<tr>
+    <td><b>${esc(r.sum.n||"Sem nome")}</b>${r.me?' <span class="chip">você</span>':""}</td>
+    <td><span class="chip ${r.src==="sync"?"ok":""}">${r.src==="sync"?"Automático":"Código"}</span></td>
+    <td class="num">${c}/21</td><td style="min-width:110px"><div class="progress"><i style="width:${Math.round(c/21*100)}%"></i></div></td>
+    <td class="num">${r.sum.p}</td><td class="muted num">${fmtDT(r.sum.u)}</td>
+    <td style="text-align:right;white-space:nowrap"><button type="button" class="btn btn-ghost btn-sm" data-action="detail" data-i="${i}">Ver detalhes</button>${r.src==="code" ? (confirmRep===r.id ? ` <button type="button" class="btn btn-primary btn-sm" data-action="repdel" data-rid="${esc(r.id)}">Confirmar</button> <button type="button" class="btn btn-ghost btn-sm" data-action="repcancel">Cancelar</button>` : ` <button type="button" class="btn btn-ghost btn-sm" data-action="repask" data-rid="${esc(r.id)}">Remover</button>`) : ""}</td></tr>`; }).join("")}</tbody></table></div>`;
 }
+function paintProg(){ const b = document.getElementById("progBox"); if(b) b.innerHTML = progTable(); }
 async function loadProgress(){
-  PROG = null; PROG_ERR = "";
-  const box = document.getElementById("progBox"); if(box) box.innerHTML = progTable();
-  if(!RT.db){ PROG_ERR = "O armazenamento compartilhado não está disponível nesta visualização."; }
-  else{
+  if(PROG_LOADING) return; PROG_LOADING = true;
+  PROG = null; PROG_ERR = ""; paintProg();
+  const rows = [];
+  const addCode = (id, rec) => { try{ rows.push({key:"r:"+id, id, src:"code", sum:cleanSummary(rec.sum)}); }catch(e){} };
+  if(RT.db){
     try{
       const snap = await RT.db.collection("progress").get();
-      PROG = snap.docs.map(d=>({...(d.data()||{}), me: d.id===RT.uid})).map(p=>({name:p.name, completed:p.completed, points:p.points, lastActive:p.lastActive, me:p.me}))
-        .sort((a,b)=>(b.lastActive||0)-(a.lastActive||0));
-    }catch(e){ PROG_ERR = "Não foi possível carregar o progresso agora. Tente atualizar em instantes."; }
+      snap.docs.forEach(d => { const x = d.data() || {}; if(!x.state) return; try{ rows.push({key:"s:"+d.id, src:"sync", me:d.id===RT.uid, sum:cleanSummary(summarize(x.state))}); }catch(e){} });
+    }catch(e){ PROG_ERR = "Não foi possível carregar o progresso automático agora."; }
+    try{ const snap = await RT.db.collection("reports").get(); snap.docs.forEach(d => addCode(d.id, d.data() || {})); }
+    catch(e){ PROG_ERR = "Não foi possível carregar os relatórios recebidos agora. Tente atualizar em instantes."; }
+  }else{
+    (ls.get(LS_REP) || []).forEach(r => addCode(r.id, r));
   }
-  const b2 = document.getElementById("progBox"); if(b2) b2.innerHTML = progTable();
+  PROG = rows.sort((x,y)=>(y.sum.u||0)-(x.sum.u||0));
+  PROG_LOADING = false; paintProg();
+}
+async function importReport(){
+  const ta = document.getElementById("imp"); if(!ta) return;
+  let sum;
+  try{ sum = await decodeReport(ta.value); }
+  catch(e){ toast(e && e.message==="nodecomp" ? "Este navegador não consegue ler o código. Use uma versão atual do Chrome, Edge, Firefox ou Safari." : "Não encontrei um código válido. Cole a mensagem inteira que a participante enviou."); return; }
+  const slug = String(sum.n||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,60) || "sem-nome";
+  const id = "r-" + slug; const rec = {sum, receivedAt:Date.now()};
+  if(RT.db){ try{ await RT.db.doc("reports/"+id).set(rec); }catch(e){ toast("Não foi possível salvar o relatório. Tente de novo."); return; } }
+  else{ const L = (ls.get(LS_REP) || []).filter(r=>r.id!==id); L.push({id, ...rec}); ls.set(LS_REP, L); }
+  ta.value = ""; toast("Relatório de " + (sum.n || "participante") + " salvo."); loadProgress();
+}
+async function deleteReport(id){
+  if(RT.db){ try{ await RT.db.doc("reports/"+id).delete(); }catch(e){ toast("Não foi possível remover agora."); return; } }
+  else ls.set(LS_REP, (ls.get(LS_REP) || []).filter(r=>r.id!==id));
+  confirmRep = null; toast("Relatório removido."); loadProgress();
+}
+function detailModal(r){
+  const s = r.sum, done = new Set(Object.keys(s.d).map(Number)), k = new Set(s.k);
+  const grid = DAYS.map(d => { const st = done.has(d.n) ? "done" : (dayActs(d).some(a=>k.has(a.id)) ? "progress-st" : ""); return `<span class="tile ${st}" title="Dia ${d.n}: ${esc(dayTitle(d))}"><span class="n">${d.n}</span></span>`; }).join("");
+  const rows = DAYS.map(d => {
+    const acts = dayActs(d); const nd = acts.filter(a=>k.has(a.id)).length; if(!nd && !done.has(d.n)) return "";
+    const sc = acts.filter(a=>s.a[a.id]).map(a=>`${esc(a.title)}: <b class="num">${s.a[a.id][0]}/${s.a[a.id][1]}</b>`).join("<br>");
+    return `<tr><td class="num"><b>${d.n}</b></td><td>${esc(dayTitle(d))}</td><td class="num">${nd}/${acts.length}</td><td style="font-size:.84rem">${sc || '<span class="muted">—</span>'}</td><td>${done.has(d.n) ? '<span class="chip ok">Concluído</span>' : '<span class="chip wine">Em andamento</span>'}</td></tr>`;
+  }).join("");
+  const wr = Object.keys(s.w).map(id => { const x = actById(id); return `<div class="transcript"><span class="eyebrow">Dia ${x.day.n} · ${esc(x.act.title)}</span><p style="white-space:pre-wrap">${esc(s.w[id])}</p><span class="wc num">${words(s.w[id])} palavras</span></div>`; }).join("");
+  openModal(`<div class="row" style="justify-content:space-between"><div><span class="eyebrow">${r.src==="sync"?"Progresso automático":"Relatório por código"} · atualizado em ${esc(fmtDT(s.u))}</span><h2>${esc(s.n || "Sem nome")}</h2></div><button type="button" class="icon-btn" data-action="close" aria-label="Fechar">${I.x}</button></div>
+    <div class="stats" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr))">
+      <div class="card stat"><b class="num">${done.size}/21</b><span>missões</span></div><div class="card stat"><b class="num">${s.p}</b><span>pontos</span></div>
+      <div class="card stat"><b class="num">${s.l}</b><span>palavras aprendidas</span></div><div class="card stat"><b class="num">${s.sb}</b><span>maior sequência</span></div></div>
+    <div><b style="font-size:.9rem">Calendário</b><div class="mini-tiles" style="margin-top:8px">${grid}</div></div>
+    <div><b style="font-size:.9rem">Missões e notas (primeira tentativa)</b>${rows ? `<div class="tbl-wrap" style="margin-top:8px"><table><thead><tr><th>Dia</th><th>Tema</th><th>Atividades</th><th>Notas</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div>` : '<p class="muted" style="margin-top:6px">Nenhuma atividade feita ainda.</p>'}</div>
+    <div style="display:flex;flex-direction:column;gap:8px"><b style="font-size:.9rem">Textos escritos (${Object.keys(s.w).length})</b>${wr || '<p class="muted">Nenhum texto enviado ainda.</p>'}</div>`, true);
+}
+
+/* ---- Código de progresso: a participante gera, a professora importa ---- */
+function summarize(st){
+  const o = S; S = Object.assign(fresh(), st || {});
+  try{
+    const a = {}, w = {};
+    for(const {act} of ALL_ACTS){
+      const x = S.acts[act.id]; if(!x) continue;
+      if(x.first) a[act.id] = [x.first.c, x.first.t];
+      if(act.type === "writing" && x.text) w[act.id] = String(x.text).slice(0, 4000);
+    }
+    return {v:1, n:String(S.name || "").slice(0,40), d:{...S.done}, a, k:ALL_ACTS.filter(x=>isDone(x.act)).map(x=>x.act.id), w, l:Object.keys(S.learned).length, sb:streaks().best, p:points(), u:S.updatedAt || Date.now()};
+  }finally{ S = o; }
+}
+function cleanSummary(x){
+  if(!x || typeof x !== "object" || x.v !== 1) throw new Error("bad");
+  const ids = new Set(ALL_ACTS.map(y=>y.act.id));
+  const num = (v, max) => { v = Number(v); return Number.isFinite(v) && v >= 0 ? Math.min(Math.round(v), max) : 0; };
+  const d = {}; for(const key in (x.d || {})){ const n = +key; if(n >= 1 && n <= 21) d[n] = num(x.d[key], 8.64e15); }
+  const a = {}; for(const key in (x.a || {})){ if(ids.has(key) && Array.isArray(x.a[key])) a[key] = [num(x.a[key][0], 50), num(x.a[key][1], 50)]; }
+  const w = {}; for(const key in (x.w || {})){ if(ids.has(key)) w[key] = String(x.w[key]).slice(0, 4000); }
+  return {v:1, n:String(x.n || "").slice(0,40), d, a, k:(Array.isArray(x.k) ? x.k : []).filter(i=>ids.has(i)), w, l:num(x.l,10000), sb:num(x.sb,1000), p:num(x.p,1e7), u:num(x.u,8.64e15)};
+}
+const b64u = bytes => { let t = ""; for(let i=0;i<bytes.length;i+=0x8000) t += String.fromCharCode.apply(null, bytes.subarray(i, i+0x8000)); return btoa(t).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,""); };
+const unb64u = str => { str = str.replace(/-/g,"+").replace(/_/g,"/"); while(str.length % 4) str += "="; const bin = atob(str); const u = new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) u[i] = bin.charCodeAt(i); return u; };
+async function pipeBytes(bytes, stream){ return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer()); }
+async function encodeReport(sum){
+  const raw = new TextEncoder().encode(JSON.stringify(sum));
+  if(typeof CompressionStream === "function"){ try{ return "DEC1z." + b64u(await pipeBytes(raw, new CompressionStream("deflate-raw"))); }catch(e){} }
+  return "DEC1j." + b64u(raw);
+}
+async function decodeReport(text){
+  const m = String(text || "").replace(/\s+/g,"").match(/DEC1([zj])\.([A-Za-z0-9_-]+)/); if(!m) throw new Error("nocode");
+  let bytes = unb64u(m[2]);
+  if(m[1] === "z"){ if(typeof DecompressionStream !== "function") throw new Error("nodecomp"); bytes = await pipeBytes(bytes, new DecompressionStream("deflate-raw")); }
+  return cleanSummary(JSON.parse(new TextDecoder().decode(bytes)));
+}
+async function shareModal(){
+  openModal(`<span class="eyebrow">Enviar progresso</span><h2>Gerando o seu relatório…</h2>`);
+  let code;
+  try{ code = await encodeReport(summarize(S)); }catch(e){ openModal(`<h2>Não foi possível gerar o código</h2><p class="muted">Tente de novo em um navegador atualizado.</p><div class="row"><button type="button" class="btn btn-ghost" data-action="close">Fechar</button></div>`); return; }
+  const msg = `December English Challenge · ${S.name || "Participante"}: ${completedCount()}/21 missões, ${points()} pontos.\nCódigo de progresso: ${code}`;
+  openModal(`<span class="eyebrow">Enviar progresso</span><h2>Mostre o seu progresso para a professora</h2>
+    <p class="muted">Copie a mensagem abaixo e envie para a sua professora pelo canal que vocês usam, como WhatsApp ou e-mail.</p>
+    <label class="sr" for="shareText">Mensagem com o código</label><textarea id="shareText" class="code-box" readonly>${esc(msg)}</textarea>
+    <p class="muted" style="font-size:.8rem">O código inclui o seu nome, as missões concluídas, as notas e os textos que você escreveu. Envie um código novo sempre que quiser atualizar.</p>
+    <div class="row"><button type="button" class="btn btn-primary" data-action="copycode">Copiar mensagem</button><button type="button" class="btn btn-ghost" data-action="close">Fechar</button></div>`);
 }
 function afterAdminRender(){
-  if(RT.adminTab==="progress" && PROG===null && !PROG_ERR) loadProgress();
+  if(RT.adminTab==="progress" && PROG===null && !PROG_LOADING) loadProgress();
   const f = document.getElementById("regForm");
   if(f) f.addEventListener("submit", e=>{
     e.preventDefault();
@@ -1937,7 +2045,7 @@ async function uploadAudio(id, file){
 /* =====================================================================
    9. MODAIS: boas-vindas, perfil e celebração
    ===================================================================== */
-function openModal(html){ document.getElementById("layer").innerHTML = `<div class="overlay" data-action="closebg"><div class="modal" role="dialog" aria-modal="true">${html}</div></div>`; const f = document.querySelector(".modal input,.modal button"); if(f) f.focus(); }
+function openModal(html, wide){ document.getElementById("layer").innerHTML = `<div class="overlay" data-action="closebg"><div class="modal${wide?" wide":""}" role="dialog" aria-modal="true">${html}</div></div>`; const f = document.querySelector(".modal input,.modal button"); if(f) f.focus(); }
 function closeModal(){ document.getElementById("layer").innerHTML = ""; }
 function welcomeModal(first){
   openModal(`<span class="eyebrow">${first?"Boas-vindas":"Perfil"}</span><h2>${first?"21 dias para colocar o inglês em movimento":"Seu perfil"}</h2>
@@ -1949,6 +2057,7 @@ function welcomeModal(first){
   </form>
   ${first?"":`<hr style="border:0;border-top:1px solid var(--line);width:100%">
   <div style="display:flex;flex-direction:column;gap:8px"><b style="font-size:.9rem">Onde o progresso fica salvo</b><p class="muted" style="font-size:.84rem">${RT.remote==="synced"?"Neste navegador e na sua conta. Você pode continuar em outro dispositivo conectado à mesma conta.":"Neste navegador. Se limpar os dados do navegador ou trocar de aparelho, o progresso não acompanha."}</p></div>
+  <div style="display:flex;flex-direction:column;gap:8px"><b style="font-size:.9rem">Mostrar o progresso para a professora</b><p class="muted" style="font-size:.84rem">Gere um código com as suas missões, notas e textos e envie para a sua professora.</p><div><button type="button" class="btn btn-soft btn-sm" data-action="share">Enviar meu progresso</button></div></div>
   <div id="resetZone"><button type="button" class="btn btn-ghost btn-sm" data-action="askreset">Recomeçar o desafio do zero</button></div>`}`);
   document.getElementById("nameForm").addEventListener("submit", e=>{ e.preventDefault(); S.name = document.getElementById("nm").value.trim().slice(0,40); save(); closeModal(); render(); });
 }
@@ -2021,13 +2130,23 @@ document.addEventListener("click", e=>{
     case "vocm": VOC.mode = el.dataset.v; render(); return;
     case "complete": { const n = +el.dataset.n; const d = DAYS[n-1]; if(!dayActs(d).every(isDone)) return; S.done[n] = Date.now(); markStudy(); save(); render(); celebrate(d); return; }
     case "cert": downloadCert(); return;
-    case "admintab": RT.adminTab = el.dataset.t; if(el.dataset.t==="progress"){ PROG=null; PROG_ERR=""; } render(); return;
+    case "admintab": RT.adminTab = el.dataset.t; if(el.dataset.t==="progress" && !PROG_LOADING){ PROG=null; PROG_ERR=""; } render(); return;
     case "regtype": { const p = REG.find(x=>x.id===id); p.type = p.type==="free"?"paid":"free"; ls.set(LS_REG, REG); render(); return; }
     case "regactive": { const p = REG.find(x=>x.id===id); p.active = !p.active; ls.set(LS_REG, REG); render(); return; }
     case "regask": confirmDel = id; render(); return;
     case "regcancel": confirmDel = null; render(); return;
     case "regdel": REG = REG.filter(x=>x.id!==id); confirmDel = null; ls.set(LS_REG, REG); toast("Participante removida."); render(); return;
     case "loadprog": loadProgress(); return;
+    case "import": importReport(); return;
+    case "detail": { const r = PROG && PROG[+el.dataset.i]; if(r) detailModal(r); return; }
+    case "repask": confirmRep = el.dataset.rid; paintProg(); return;
+    case "repcancel": confirmRep = null; paintProg(); return;
+    case "repdel": deleteReport(el.dataset.rid); return;
+    case "share": shareModal(); return;
+    case "copycode": { const ta = document.getElementById("shareText"); if(!ta) return;
+      const fallback = () => { ta.focus(); ta.select(); toast("Texto selecionado. Use Copiar do seu aparelho."); };
+      try{ navigator.clipboard.writeText(ta.value).then(()=>toast("Mensagem copiada. Agora é só colar e enviar."), fallback); }catch(_){ fallback(); }
+      return; }
     case "daily": saveCfg({daily: !CFG.daily}, !CFG.daily ? "Liberação diária ativada." : "Liberação diária desativada."); return;
     case "lockday": { const n = el.dataset.n; const locked = {...(CFG.locked||{})}; if(locked[n]) delete locked[n]; else locked[n] = true; saveCfg({locked}, "Dia "+n+(locked[n]?" bloqueado.":" liberado.")); return; }
     case "resetday": { const edits = {...(CFG.edits||{})}; delete edits[el.dataset.n]; saveCfg({edits}, "Texto original restaurado."); return; }
