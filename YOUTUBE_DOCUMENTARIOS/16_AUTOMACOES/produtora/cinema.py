@@ -341,7 +341,8 @@ def _trabalho(args):
 XF = {"fusao": "fade", "dissolver": "dissolve", "preto": "fadeblack", "luz": "fadewhite", "wipe": "wipeleft"}
 
 
-def montar(arquivo_spec: Path, saida: Path, so: list | None = None):
+def montar(arquivo_spec: Path, saida: Path, so: list | None = None, refazer: list | None = None):
+    """refazer: renderiza só esses planos e reaproveita os demais já renderizados em planos_cine/."""
     from concurrent.futures import ProcessPoolExecutor
     from .config import n_processos
     spec = json.loads(Path(arquivo_spec).read_text(encoding="utf-8"))
@@ -359,7 +360,8 @@ def montar(arquivo_spec: Path, saida: Path, so: list | None = None):
         d_out = p.get("dur_transicao", 0.5) if tr != "corte" and k + 1 < len(planos) else 0
         p2 = dict(p, fim=p["fim"] + d_out)
         arq = pasta / f"{p['id']}.mp4"
-        tarefas.append((p2, str(base), str(cache), str(arq)))
+        if not (refazer and p["id"] not in refazer and arq.exists()):
+            tarefas.append((p2, str(base), str(cache), str(arq)))
         info.append((arq, p2["fim"] - p2["ini"], tr, d_out))
     with ProcessPoolExecutor(max_workers=n_processos()) as ex:
         for r in ex.map(_trabalho, tarefas):
