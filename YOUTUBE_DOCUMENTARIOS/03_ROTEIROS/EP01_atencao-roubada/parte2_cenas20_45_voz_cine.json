@@ -1,0 +1,1960 @@
+{
+ "sequencia": "EP01 cenas 20–45 com narração (voz clonada da autora)",
+ "pasta_imagens": "05_MIDIAS/EP01_atencao-roubada/cenarios_ia",
+ "planos": [
+  {
+   "id": "C20a",
+   "imagem": "S2_G20.png",
+   "ini": 0.0,
+   "fim": 20.7,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.45
+     ],
+     [
+      20.7,
+      0.6
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      20.7,
+      0.48
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.05
+     ],
+     [
+      20.7,
+      1.25
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "poeira",
+     "area": [
+      0,
+      0,
+      1920,
+      800
+     ],
+     "prof": [
+      0.3,
+      0.9
+     ],
+     "n": 40,
+     "raio": [
+      1.2,
+      3.0
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.4,
+     "ciclo": 8
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C21a",
+   "imagem": "S2_G21.png",
+   "ini": 20.7,
+   "fim": 40.62,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      19.92,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      19.92,
+      0.45
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      19.92,
+      1.25
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      960,
+      500
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 700,
+     "cor": "#7FB8FF",
+     "intens": 0.2,
+     "pulso": 1.3
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C22a",
+   "imagem": "S2_G22.png",
+   "ini": 40.62,
+   "fim": 55.14,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      14.52,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      14.52,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      14.52,
+      1.15
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      420,
+      300
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 380,
+     "cor": "#FFB45A",
+     "intens": 0.25,
+     "tremula": true
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C22b",
+   "imagem": "S2_G22.png",
+   "ini": 55.14,
+   "fim": 69.66,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.58
+     ],
+     [
+      14.52,
+      0.58
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.55
+     ],
+     [
+      14.52,
+      0.57
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.45
+     ],
+     [
+      14.52,
+      1.6
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      1150,
+      780
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 300,
+     "cor": "#FFC27A",
+     "intens": 0.3
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C23a",
+   "imagem": "S2_G23.png",
+   "ini": 69.66,
+   "fim": 89.82,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      20.16,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      20.16,
+      0.48
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      20.16,
+      1.25
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      1650,
+      450
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 500,
+     "cor": "#5C93FF",
+     "intens": 0.25,
+     "pulso": 1.1
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C24a",
+   "imagem": "S2_G24.png",
+   "ini": 89.82,
+   "fim": 101.63,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.45
+     ],
+     [
+      11.81,
+      0.6
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      11.81,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.2
+     ],
+     [
+      11.81,
+      1.2
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      420,
+      330
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 360,
+     "cor": "#FFB45A",
+     "intens": 0.25,
+     "tremula": true
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C24b",
+   "imagem": "S2_G24.png",
+   "ini": 101.63,
+   "fim": 113.44,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.72
+     ],
+     [
+      11.81,
+      0.72
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.6
+     ],
+     [
+      11.81,
+      0.62
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.8
+     ],
+     [
+      11.81,
+      2.0
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "preto",
+   "dur_transicao": 0.6
+  },
+  {
+   "id": "C25a",
+   "imagem": "S2_G25.png",
+   "ini": 113.44,
+   "fim": 120.96,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      7.52,
+      0.55
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      7.52,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      7.52,
+      1.15
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "poeira",
+     "area": [
+      500,
+      100,
+      1300,
+      700
+     ],
+     "prof": [
+      0.3,
+      0.9
+     ],
+     "n": 50,
+     "raio": [
+      1.2,
+      3.0
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.4,
+     "ciclo": 8
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C26a",
+   "imagem": "S2_G26.png",
+   "ini": 120.96,
+   "fim": 143.12,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      22.16,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.55
+     ],
+     [
+      22.16,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      22.16,
+      1.3
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C27a",
+   "imagem": "S2_G27.png",
+   "ini": 143.12,
+   "fim": 163.9,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.25
+     ],
+     [
+      20.78,
+      0.75
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      20.78,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.6
+     ],
+     [
+      20.78,
+      1.6
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C28a",
+   "imagem": "S2_G28a.png",
+   "ini": 163.9,
+   "fim": 182.61,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      18.71,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      18.71,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      18.71,
+      1.15
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "poeira",
+     "area": [
+      0,
+      0,
+      1920,
+      800
+     ],
+     "prof": [
+      0.3,
+      0.9
+     ],
+     "n": 40,
+     "raio": [
+      1.2,
+      3.0
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.4,
+     "ciclo": 8
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C28b",
+   "imagem": "S2_G28a.png",
+   "ini": 182.61,
+   "fim": 201.32,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.47
+     ],
+     [
+      18.71,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.45
+     ],
+     [
+      18.71,
+      0.45
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.45
+     ],
+     [
+      18.71,
+      1.6
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C29a",
+   "imagem": "S2_G29.png",
+   "ini": 201.32,
+   "fim": 226.46,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.45
+     ],
+     [
+      25.14,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.55
+     ],
+     [
+      25.14,
+      0.48
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      25.14,
+      1.3
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      810,
+      420
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 420,
+     "cor": "#FFB45A",
+     "intens": 0.35,
+     "tremula": true
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "preto",
+   "dur_transicao": 0.6
+  },
+  {
+   "id": "C30a",
+   "imagem": "S2_G30.png",
+   "ini": 226.46,
+   "fim": 231.58,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      5.12,
+      0.55
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.55
+     ],
+     [
+      5.12,
+      0.6
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.1
+     ],
+     [
+      5.12,
+      1.35
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      1450,
+      850
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 380,
+     "cor": "#5C93FF",
+     "intens": 0.4,
+     "pulso": 1.2
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C31a",
+   "imagem": "S2_G31a.png",
+   "ini": 231.58,
+   "fim": 247.8,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      16.22,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      16.22,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      16.22,
+      1.12
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C31b",
+   "imagem": "S2_G31a.png",
+   "ini": 247.8,
+   "fim": 264.02,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.32
+     ],
+     [
+      16.22,
+      0.35
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.6
+     ],
+     [
+      16.22,
+      0.58
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.7
+     ],
+     [
+      16.22,
+      1.9
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C32a",
+   "imagem": "S2_G32.png",
+   "ini": 264.02,
+   "fim": 278.84,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      14.82,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      14.82,
+      0.45
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      14.82,
+      1.15
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      250,
+      360
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 380,
+     "cor": "#FFB45A",
+     "intens": 0.25,
+     "tremula": true
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C32b",
+   "imagem": "S2_G32.png",
+   "ini": 278.84,
+   "fim": 293.66,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.53
+     ],
+     [
+      14.82,
+      0.53
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.32
+     ],
+     [
+      14.82,
+      0.3
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.8
+     ],
+     [
+      14.82,
+      2.0
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      1020,
+      350
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 200,
+     "cor": "#FFF0A0",
+     "intens": 0.5,
+     "pulso": 1.6
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C33a",
+   "imagem": "S2_G33.png",
+   "ini": 293.66,
+   "fim": 313.06,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      19.4,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      19.4,
+      0.42
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      19.4,
+      1.25
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C34a",
+   "imagem": "S2_G34.png",
+   "ini": 313.06,
+   "fim": 333.32,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.45
+     ],
+     [
+      20.26,
+      0.58
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      20.26,
+      0.45
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.05
+     ],
+     [
+      20.26,
+      1.2
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C35a",
+   "imagem": "S2_G35.png",
+   "ini": 333.32,
+   "fim": 358.06,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      24.74,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.6
+     ],
+     [
+      24.74,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.25
+     ],
+     [
+      24.74,
+      1.0
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "poeira",
+     "area": [
+      400,
+      300,
+      1500,
+      1000
+     ],
+     "prof": [
+      0.3,
+      0.9
+     ],
+     "n": 60,
+     "raio": [
+      1.2,
+      3.0
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.4,
+     "ciclo": 8
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "preto",
+   "dur_transicao": 0.6
+  },
+  {
+   "id": "C36a",
+   "imagem": "S2_G36.png",
+   "ini": 358.06,
+   "fim": 363.02,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      4.96,
+      0.45
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      4.96,
+      0.45
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      4.96,
+      1.15
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      310,
+      560
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 360,
+     "cor": "#FFC27A",
+     "intens": 0.3
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C37a",
+   "imagem": "S2_G37.png",
+   "ini": 363.02,
+   "fim": 376.16,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      13.14,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      13.14,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      13.14,
+      1.15
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C37b",
+   "imagem": "S2_G37.png",
+   "ini": 376.16,
+   "fim": 389.3,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      13.14,
+      0.52
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.55
+     ],
+     [
+      13.14,
+      0.55
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.7
+     ],
+     [
+      13.14,
+      1.9
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C38a",
+   "imagem": "S2_G38a.png",
+   "ini": 389.3,
+   "fim": 411.94,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      22.64,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.45
+     ],
+     [
+      22.64,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.25
+     ],
+     [
+      22.64,
+      1.05
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      640,
+      300
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 500,
+     "cor": "#FFB45A",
+     "intens": 0.25
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C39a",
+   "imagem": "S2_G39.png",
+   "ini": 411.94,
+   "fim": 434.44,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      22.5,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      22.5,
+      0.45
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      22.5,
+      1.25
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      1580,
+      420
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 600,
+     "cor": "#FFC27A",
+     "intens": 0.25
+    },
+    {
+     "tipo": "luz",
+     "xy": [
+      1150,
+      250
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 250,
+     "cor": "#FFB45A",
+     "intens": 0.3,
+     "tremula": true
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "preto",
+   "dur_transicao": 0.6
+  },
+  {
+   "id": "C40a",
+   "imagem": "S2_G40.png",
+   "ini": 434.44,
+   "fim": 440.32,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.55
+     ],
+     [
+      5.88,
+      0.6
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.4
+     ],
+     [
+      5.88,
+      0.35
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.1
+     ],
+     [
+      5.88,
+      1.3
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      1150,
+      280
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 500,
+     "cor": "#FFC27A",
+     "intens": 0.0,
+     "curva": [
+      [
+       0.0,
+       0.5
+      ],
+      [
+       5.88,
+       0.1
+      ]
+     ]
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C41a",
+   "imagem": "S2_G41a.png",
+   "ini": 440.32,
+   "fim": 448.64,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.4
+     ],
+     [
+      8.32,
+      0.38
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      8.32,
+      0.45
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.1
+     ],
+     [
+      8.32,
+      1.35
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      620,
+      280
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 300,
+     "cor": "#5C93FF",
+     "intens": 0.4,
+     "pulso": 0.9
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C41b",
+   "imagem": "S2_G41b.png",
+   "ini": 448.64,
+   "fim": 456.96,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.55
+     ],
+     [
+      8.32,
+      0.6
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      8.32,
+      0.55
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.1
+     ],
+     [
+      8.32,
+      1.3
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C41c",
+   "imagem": "S2_G41c.png",
+   "ini": 456.96,
+   "fim": 465.28,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      8.32,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.55
+     ],
+     [
+      8.32,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.3
+     ],
+     [
+      8.32,
+      1.0
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "poeira",
+     "area": [
+      200,
+      100,
+      1700,
+      900
+     ],
+     "prof": [
+      0.3,
+      0.9
+     ],
+     "n": 60,
+     "raio": [
+      1.2,
+      3.0
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.4,
+     "ciclo": 8
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C42a",
+   "imagem": "S2_G42.png",
+   "ini": 465.28,
+   "fim": 478.21,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      12.93,
+      0.5
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      12.93,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      12.93,
+      1.12
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C42b",
+   "imagem": "S2_G42.png",
+   "ini": 478.21,
+   "fim": 491.14,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.42
+     ],
+     [
+      12.93,
+      0.44
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.45
+     ],
+     [
+      12.93,
+      0.45
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.45
+     ],
+     [
+      12.93,
+      1.6
+     ]
+    ]
+   },
+   "efeitos": [],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C43a",
+   "imagem": "S2_G43a.png",
+   "ini": 491.14,
+   "fim": 502.94,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      11.8,
+      0.55
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      11.8,
+      0.45
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      11.8,
+      1.15
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      750,
+      390
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 160,
+     "cor": "#FFC27A",
+     "intens": 0.0,
+     "curva": [
+      [
+       0.0,
+       0.2
+      ],
+      [
+       10.489,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "corte"
+  },
+  {
+   "id": "C43b",
+   "imagem": "S2_G43a.png",
+   "ini": 502.94,
+   "fim": 514.74,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.42
+     ],
+     [
+      11.8,
+      0.4
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.38
+     ],
+     [
+      11.8,
+      0.37
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.9
+     ],
+     [
+      11.8,
+      2.2
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      750,
+      390
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 160,
+     "cor": "#FFC27A",
+     "intens": 0.7,
+     "pulso": 1.5
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C44a",
+   "imagem": "S2_G44.png",
+   "ini": 514.74,
+   "fim": 533.04,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.65
+     ],
+     [
+      18.3,
+      0.55
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      18.3,
+      0.5
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.35
+     ],
+     [
+      18.3,
+      1.0
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      1750,
+      350
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 700,
+     "cor": "#FFE2A8",
+     "intens": 0.3
+    },
+    {
+     "tipo": "poeira",
+     "area": [
+      1300,
+      100,
+      1900,
+      800
+     ],
+     "prof": [
+      0.3,
+      0.9
+     ],
+     "n": 50,
+     "raio": [
+      1.2,
+      3.0
+     ],
+     "cor": "#FFE6BF",
+     "intens": 0.4,
+     "ciclo": 8
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "dissolver",
+   "dur_transicao": 0.5
+  },
+  {
+   "id": "C45a",
+   "imagem": "S2_G45.png",
+   "ini": 533.04,
+   "fim": 544.48,
+   "camera": {
+    "cx": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      11.44,
+      0.45
+     ]
+    ],
+    "cy": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      11.44,
+      0.55
+     ]
+    ],
+    "zoom": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      11.44,
+      1.3
+     ]
+    ]
+   },
+   "efeitos": [
+    {
+     "tipo": "luz",
+     "xy": [
+      870,
+      560
+     ],
+     "z": 0.5,
+     "faixa_z": 1.0,
+     "raio": 300,
+     "cor": "#FFB45A",
+     "intens": 0.4,
+     "tremula": true
+    }
+   ],
+   "bloom": 0.4,
+   "camadas": [],
+   "transicao_saida": "preto",
+   "dur_transicao": 0.8
+  },
+  {
+   "id": "C99",
+   "gerador": "monograma",
+   "ini": 544.48,
+   "fim": 549.48,
+   "intencao": "assinatura de luz"
+  }
+ ]
+}
